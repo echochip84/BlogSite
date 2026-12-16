@@ -169,7 +169,7 @@ disclaimer_type: "medical_info"
 - [에어컨 겨울철 방치, 곰팡이·냄새 없이 넘기는 관리법](https://plainpedia.com/tidylab/posts/aircon-offseason-mold-care/)
 - [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
 - [전기장판·온수매트 보관, 열선 고장과 화재 막는 법](https://plainpedia.com/tidylab/posts/electric-mat-storage-safe/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

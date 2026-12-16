@@ -157,6 +157,6 @@ disclaimer_type: "none"
 - [곰팡이 또 생겼다면, 재점검할 원인 3가지](https://plainpedia.com/homesense/posts/mold-recurrence-recheck-causes/)
 - [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
 - [바닥 타일 들뜸, 원인 갈리는 기준과 대응 3단계](https://plainpedia.com/homesense/posts/floor-tile-lifting-causes/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->

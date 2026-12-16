@@ -143,7 +143,7 @@ A씨의 주방은 다른 문제였습니다. 건전지가 주방 서랍, 거실 
 - [물건이 자꾸 쌓이는 식탁·소파, 정리 사각지대 3곳](https://plainpedia.com/tidylab/posts/clutter-hotspot-drop-zone/)
 - [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
 - [가족이 안 치우는 집, 혼자 애쓰지 않는 규칙 4가지](https://plainpedia.com/tidylab/posts/family-wont-tidy-rules/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

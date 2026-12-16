@@ -157,7 +157,7 @@ disclaimer_type: "legal_info"
 - [원룸 월세 vs 전세, 사회초년생 유리한 기준 5가지](https://plainpedia.com/soloroom/posts/wolse-jeonse-compare-guide/)
 - [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
 - [전입신고·확정일자 차이, 이 순서 3단계면 안전](https://plainpedia.com/soloroom/posts/move-in-report-fixed-date-order/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [자취 초기비용 & 월 고정생활비 시뮬레이터](https://plainpedia.com/soloroom/tools/solo-budget-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

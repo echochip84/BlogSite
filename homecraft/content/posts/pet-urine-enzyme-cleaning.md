@@ -182,7 +182,7 @@ disclaimer_type: "none"
 - [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
 - [새집 냄새 정체, 포름알데히드·VOC 발생 원인과 줄이는 원칙 3가지](https://plainpedia.com/homecraft/posts/new-home-formaldehyde-voc-cause/)
 - [반려동물 키우는 집 냄새, 원인 3곳부터 잡는 관리법](https://plainpedia.com/homecraft/posts/pet-odor-three-sources/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

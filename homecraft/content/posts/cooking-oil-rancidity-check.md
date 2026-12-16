@@ -164,7 +164,7 @@ disclaimer_type: "none"
 - [조리도구 교체 시기 판단표, 소재별 수명과 교체 신호 6항목](https://plainpedia.com/homecraft/posts/cookware-replacement-signs/)
 - [잎채소가 이틀 만에 시드는 집, 키친타월·밀폐·온도 3가지 점검](https://plainpedia.com/homecraft/posts/leafy-greens-keep-fresh/)
 - [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

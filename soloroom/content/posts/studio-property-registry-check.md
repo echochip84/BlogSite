@@ -150,7 +150,7 @@ disclaimer_type: "legal_info"
 - [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
 - [원룸 계약 당일 사기, 대항력 무력화 막는 특약 2줄](https://plainpedia.com/soloroom/posts/contract-day-lien-clause/)
 - [원룸 vs 오피스텔 vs 고시원, 첫 자취 예산별 선택](https://plainpedia.com/soloroom/posts/oneroom-officetel-gosiwon-cost/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [부동산 중개수수료(복비) 계산기 — 2026년 매매·전세·월세 상한요율](https://plainpedia.com/soloroom/tools/brokerage-fee-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

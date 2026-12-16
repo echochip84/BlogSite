@@ -158,7 +158,7 @@ disclaimer_type: "none"
 - [무선청소기 vs 유선청소기, 평수와 사용 빈도에서 답이 달라지는 조건](https://plainpedia.com/homecraft/posts/cordless-vs-corded-vacuum/)
 - [렌탈 vs 구매, 정수기·공기청정기·비데 3종 비용 분기점 비교](https://plainpedia.com/homecraft/posts/rental-vs-buy-appliance-breakeven/)
 - [가전 소비전력 W로 월 전기료 계산, 누진 3구간 반영](https://plainpedia.com/homecraft/posts/appliance-watt-electricity-cost/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -157,7 +157,7 @@ disclaimer_type: "none"
 - [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
 - [커피·와인·카레 색소 얼룩, 소재에 따라 대응이 달라지는 3가지 조건](https://plainpedia.com/homecraft/posts/pigment-stain-material-guide/)
 - [오래돼 굳은 얼룩, 되살려 빼는 3단계와 포기 기준](https://plainpedia.com/homecraft/posts/revive-old-set-stains/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

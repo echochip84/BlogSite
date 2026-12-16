@@ -231,7 +231,7 @@ disclaimer_type: "none"
 - [도마·행주·수세미, 주방 3대 세균원의 관리 주기와 교체 신호](https://plainpedia.com/homecraft/posts/kitchen-tool-replacement-cycle/)
 - [세탁기 냄새, 원인 3가지와 냄새 유형별 해결 순서](https://plainpedia.com/homecraft/posts/washing-machine-odor-by-type/)
 - [첫 살림 시작 전 갖춰야 할 청소도구 9가지 체크리스트](https://plainpedia.com/homecraft/posts/starter-cleaning-toolkit-checklist/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

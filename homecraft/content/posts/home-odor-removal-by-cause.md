@@ -204,7 +204,7 @@ disclaimer_type: "none"
 - [옷장·신발장 퀴퀴한 냄새, 습기 원인부터 잡는 탈취 순서 4단계](https://plainpedia.com/homecraft/posts/closet-shoe-odor-humidity/)
 - [하수구 냄새가 올라오는 집, 트랩 건조·배관 틈 원인별 차단법 3가지](https://plainpedia.com/homecraft/posts/drain-odor-block-by-cause/)
 - [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

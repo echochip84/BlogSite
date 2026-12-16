@@ -170,7 +170,7 @@ disclaimer_type: "none"
 - [좁은 집이 더 잘 어질러지는 이유와 해결 순서](https://plainpedia.com/tidylab/posts/small-home-organizing-order/)
 - [수납과 정리의 차이, 순서를 알아야 안 무너진다](https://plainpedia.com/tidylab/posts/declutter-before-storage/)
 - [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

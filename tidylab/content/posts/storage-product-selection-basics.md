@@ -214,6 +214,6 @@ PP 수납함의 하중 한도는 소재 두께와 설계 구조에 따라 달라
 - [소재별 수납함 차이, PP·부직포·스틸 기초](https://plainpedia.com/tidylab/posts/storage-box-material-types/)
 - [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
 - [정리수납전문가 자격증, 등급·비용·활용처 기준](https://plainpedia.com/tidylab/posts/organizer-certification-cost-guide/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->

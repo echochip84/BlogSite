@@ -171,7 +171,7 @@ disclaimer_type: "none"
 - [세탁소 vs 집세탁, 비용·품질 기준으로 판단이 갈리는 옷 5종](https://plainpedia.com/homecraft/posts/laundry-shop-vs-home-wash/)
 - [분리세탁 기준 4가지, 색상·소재·오염도·용도로 나누는 원칙](https://plainpedia.com/homecraft/posts/laundry-sorting-four-rules/)
 - [건조기에 넣으면 안 되는 옷 12가지, 라벨 기호와 소재별 판단 기준](https://plainpedia.com/homecraft/posts/dryer-unsafe-clothes-check/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

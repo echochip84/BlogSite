@@ -146,6 +146,6 @@ disclaimer_type: "none"
 - [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
 - [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
 - [인테리어 디자인 vs 시공, 업체 역할 갈리는 기준](https://plainpedia.com/homesense/posts/design-vs-construction-roles-basics/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->

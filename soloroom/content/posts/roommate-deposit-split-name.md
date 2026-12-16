@@ -175,7 +175,7 @@ disclaimer_type: "legal_info"
 - [룸메이트 중도 퇴거, 보증금 떼일 때 대처 3가지](https://plainpedia.com/soloroom/posts/roommate-leave-deposit-liability/)
 - [셰어하우스 vs 원룸 독립, 비용만 보면 안 되는 이유](https://plainpedia.com/soloroom/posts/share-house-vs-oneroom-cost/)
 - [룸메이트 갈등, 손절 부르는 5가지와 해결 순서](https://plainpedia.com/soloroom/posts/roommate-conflict-rule-reset/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [전세 vs 월세 손익분기 계산기 — 대출금리·세액공제 반영 비교](https://plainpedia.com/soloroom/tools/jeonse-vs-wolse-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

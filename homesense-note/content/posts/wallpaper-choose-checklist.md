@@ -168,7 +168,7 @@ sources:
 - [바닥재 고를 때, 후회 안 하려면 확인할 5가지](https://plainpedia.com/homesense/posts/flooring-selection-checklist/)
 - [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
 - [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

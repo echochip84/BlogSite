@@ -189,7 +189,7 @@ disclaimer_type: "none"
 - [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
 - [붙박이 가구, 맞추기 전 놓치기 쉬운 점 4가지](https://plainpedia.com/homesense/posts/built-in-furniture-order-mistakes/)
 - [벽지 고를 때, 후회 안 하려면 확인할 5가지](https://plainpedia.com/homesense/posts/wallpaper-choose-checklist/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

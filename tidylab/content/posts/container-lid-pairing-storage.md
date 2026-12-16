@@ -159,7 +159,7 @@ disclaimer_type: "none"
 - [밀폐용기 유리 vs 플라스틱, 주방엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/glass-plastic-container-pick/)
 - [양념·소스 뒤엉킴, 소분과 라벨로 찾는 법](https://plainpedia.com/tidylab/posts/sauce-spice-portion-labels/)
 - [냉동실이 뒤죽박죽, 세워 파일링하는 법](https://plainpedia.com/tidylab/posts/freezer-standing-filing/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

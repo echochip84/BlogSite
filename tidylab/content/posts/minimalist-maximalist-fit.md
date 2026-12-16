@@ -159,7 +159,7 @@ disclaimer_type: "none"
 - [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
 - [종이책 vs 전자책, 미니멀 집에 맞는 선택은](https://plainpedia.com/tidylab/posts/paper-ebook-minimal-choice/)
 - [SNS 속 미니멀 집과 내 집이 다른 진짜 이유](https://plainpedia.com/tidylab/posts/minimal-home-vs-sns/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

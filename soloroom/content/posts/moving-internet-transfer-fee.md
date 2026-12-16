@@ -169,6 +169,6 @@ disclaimer_type: "none"
 - [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
 - [퇴거 보증금 안 주는 집주인, 돌려받는 절차 5단계](https://plainpedia.com/soloroom/posts/deposit-return-legal-steps/)
 - [이사 관리비 정산, 2년치 장기수선충당금 돌려받는 법](https://plainpedia.com/soloroom/posts/moving-out-management-fee-refund/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [자취 초기비용 & 월 고정생활비 시뮬레이터](https://plainpedia.com/soloroom/tools/solo-budget-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->

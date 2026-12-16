@@ -170,7 +170,7 @@ disclaimer_type: "legal_info"
 - [바닥 타일 들뜸, 원인 갈리는 기준과 대응 3단계](https://plainpedia.com/homesense/posts/floor-tile-lifting-causes/)
 - [벽에 금 가면 위험할까? 균열 폭 기준 3가지로 구분](https://plainpedia.com/homesense/posts/wall-crack-danger-level-check/)
 - [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [집 결로·곰팡이·누수 원인 자가진단기](https://plainpedia.com/homesense/tools/mold-leak-diagnosis/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

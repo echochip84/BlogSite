@@ -175,7 +175,7 @@ A씨의 보관 대상은 거위털 롱패딩 2벌(각 15만 원), 캐시미어 �
 - [옷 압축팩 vs 부직포 커버, 패딩엔 답이 갈린다](https://plainpedia.com/tidylab/posts/compression-bag-vs-cover/)
 - [행거 vs 서랍장, 원룸 옷 수납엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/clothes-rack-vs-drawer/)
 - [스탠드 행거 vs 붙박이 옷장, 전셋집이면 선택은](https://plainpedia.com/tidylab/posts/hanger-vs-built-in-closet/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

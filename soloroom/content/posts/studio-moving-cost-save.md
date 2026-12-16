@@ -180,7 +180,7 @@ disclaimer_type: "none"
 - [이사 관리비 정산, 2년치 장기수선충당금 돌려받는 법](https://plainpedia.com/soloroom/posts/moving-out-management-fee-refund/)
 - [포장이사 vs 반포장 vs 용달, 원룸은 뭐가 이득일까](https://plainpedia.com/soloroom/posts/studio-moving-type-compare/)
 - [청년 이사비 지원, 중개보수까지 최대 40만원 받는 법](https://plainpedia.com/soloroom/posts/youth-moving-cost-subsidy/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [자취 초기비용 & 월 고정생활비 시뮬레이터](https://plainpedia.com/soloroom/tools/solo-budget-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

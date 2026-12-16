@@ -238,6 +238,6 @@ Q. 여름 이불과 겨울 이불은 압축팩에 보관해도 괜찮은가요?
 - [전기장판·온수매트 보관, 열선 고장과 화재 막는 법](https://plainpedia.com/tidylab/posts/electric-mat-storage-safe/)
 - [제습기·가습기 비수기 보관, 곰팡이 냄새 막는 관리](https://plainpedia.com/tidylab/posts/dehumidifier-humidifier-storage-care/)
 - [현관 우산·우비, 장마철 안 젖고 안 쓰러지게 두는 법](https://plainpedia.com/tidylab/posts/wet-umbrella-entrance-care/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->

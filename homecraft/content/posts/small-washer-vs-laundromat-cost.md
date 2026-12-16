@@ -158,7 +158,7 @@ disclaimer_type: "none"
 - [원룸 에어컨, 벽걸이·이동식·창문형 뭐가 맞을까](https://plainpedia.com/homecraft/posts/studio-aircon-type-comparison/)
 - [원룸 관리비 폭탄, 원인 4가지부터 점검하기](https://plainpedia.com/homecraft/posts/studio-maintenance-fee-causes/)
 - [자취 보증금 안 돌려줄 때, 순서대로 대응 3단계](https://plainpedia.com/homecraft/posts/deposit-return-delay-steps/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

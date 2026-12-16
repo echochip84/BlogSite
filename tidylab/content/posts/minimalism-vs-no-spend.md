@@ -160,7 +160,7 @@ disclaimer_type: "none"
 - [곤마리 정리법 vs 미니멀리즘, 무엇이 다를까](https://plainpedia.com/tidylab/posts/konmari-vs-minimalism/)
 - [미니멀 vs 맥시멀, 나에게 맞는 삶은](https://plainpedia.com/tidylab/posts/minimalist-maximalist-fit/)
 - [한 달 비우기 챌린지, 주차별 체크리스트](https://plainpedia.com/tidylab/posts/monthly-declutter-challenge/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -163,7 +163,7 @@ disclaimer_type: "none"
 - [물건을 자꾸 못 찾는 집, 정리 규칙 없는 탓 3가지](https://plainpedia.com/tidylab/posts/cant-find-things-at-home/)
 - [정리하고 또 사게 되는 집, 빈 공간이 부른 소비 3가지](https://plainpedia.com/tidylab/posts/declutter-rebuy-empty-space/)
 - [정리가 끝없이 반복되는 집, 총량을 못 줄인 3가지](https://plainpedia.com/tidylab/posts/endless-tidying-reduce-volume/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

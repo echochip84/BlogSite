@@ -153,7 +153,7 @@ disclaimer_type: "legal_info"
 - [전입신고·확정일자 차이, 이 순서 3단계면 안전](https://plainpedia.com/soloroom/posts/move-in-report-fixed-date-order/)
 - [원룸 계약 전 확인 체크리스트, 사기 막는 8가지](https://plainpedia.com/soloroom/posts/rental-contract-checklist/)
 - [임대인 신분 확인, 대리인 계약 사기 막는 법 3가지](https://plainpedia.com/soloroom/posts/landlord-identity-proxy-check/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [부동산 중개수수료(복비) 계산기 — 2026년 매매·전세·월세 상한요율](https://plainpedia.com/soloroom/tools/brokerage-fee-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -193,6 +193,6 @@ A씨의 냉장고는 어떻게 처리할까요? 10년 된 냉장고도 함께 �
 - [안 쓰는 가구·가전 버리기, 대형폐기물 신고 순서](https://plainpedia.com/tidylab/posts/bulk-waste-disposal-report-steps/)
 - [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
 - [계절가전 보관 기초, 다음 해 바로 쓰는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-basics/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->

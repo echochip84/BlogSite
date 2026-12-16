@@ -178,7 +178,7 @@ K-DST 발달선별검사에서 자조 영역이 별도로 평가되며, 만 3세
 - [오픈 수납 원리, 뚜껑 없애야 아이가 치운다](https://plainpedia.com/tidylab/posts/kids-open-storage-no-lid/)
 - [아이가 안 치우는 습관, 잔소리 없이 바꾸는 법](https://plainpedia.com/tidylab/posts/kids-tidy-habit-no-nagging/)
 - [블록·레고 쏟아지는 방, 조각 안 잃는 수납](https://plainpedia.com/tidylab/posts/lego-block-piece-storage/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

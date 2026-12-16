@@ -201,7 +201,7 @@ disclaimer_type: "legal_info"
 - [곰팡이 닦아도 3일이면 다시 생기는 집의 공통 원인 2가지](https://plainpedia.com/homesense/posts/wall-mold-cause-response/)
 - [벽에 금 가면 위험할까? 균열 폭 기준 3가지로 구분](https://plainpedia.com/homesense/posts/wall-crack-danger-level-check/)
 - [창호 틈새 바람, 원인별 대처법 3가지](https://plainpedia.com/homesense/posts/window-draft-causes-fixes/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [집 결로·곰팡이·누수 원인 자가진단기](https://plainpedia.com/homesense/tools/mold-leak-diagnosis/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -163,7 +163,7 @@ disclaimer_type: "none"
 - [정리 잘하는 사람의 공통 습관 5가지, 의지가 아니다](https://plainpedia.com/tidylab/posts/organized-people-habits/)
 - [몰아서 정리하다 지치는 사람, 분산하는 법](https://plainpedia.com/tidylab/posts/binge-cleaning-distribute/)
 - [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

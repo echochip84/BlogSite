@@ -145,7 +145,7 @@ disclaimer_type: "none"
 - [샤워부스 유리문 물때, 구연산 농도·시간·도구 조건별 제거 3단계](https://plainpedia.com/homecraft/posts/shower-glass-limescale-citric/)
 - [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
 - [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

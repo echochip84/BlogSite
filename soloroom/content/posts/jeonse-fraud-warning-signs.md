@@ -155,7 +155,7 @@ disclaimer_type: "legal_info"
 - [깡통전세, 보증금 떼일 집 걸러내는 계산 3단계](https://plainpedia.com/soloroom/posts/underwater-jeonse-deposit-check/)
 - [임차권등기명령, 보증금 안 줄 때 쓰는 법 4단계](https://plainpedia.com/soloroom/posts/lease-registration-order-steps/)
 - [원룸 계약 전 확인 체크리스트, 사기 막는 8가지](https://plainpedia.com/soloroom/posts/rental-contract-checklist/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [부동산 중개수수료(복비) 계산기 — 2026년 매매·전세·월세 상한요율](https://plainpedia.com/soloroom/tools/brokerage-fee-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

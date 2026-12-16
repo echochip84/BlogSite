@@ -170,7 +170,7 @@ B씨가 "인테리어비는 다 경비"라고 믿고 5,000만 원 전부를 신�
 - [인테리어 증빙 놓쳤어도, 양도세 5년 내 돌려받는 법](https://plainpedia.com/homesense/posts/capital-gains-reassessment-claim/)
 - [집수리 전 건축 규제, 꼭 확인할 허가 기준 5가지](https://plainpedia.com/homesense/posts/home-repair-permit-rules/)
 - [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

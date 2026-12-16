@@ -151,7 +151,7 @@ disclaimer_type: "none"
 - [기름때는 알칼리, 물때는 산성 — 오염 종류별 세제 선택 기준 5가지](https://plainpedia.com/homecraft/posts/detergent-by-stain-type/)
 - [면·합성·울·린넨, 소재별 세탁 온도와 세제가 다른 이유](https://plainpedia.com/homecraft/posts/fabric-care-wash-temperature/)
 - [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -152,7 +152,7 @@ disclaimer_type: "legal_info"
 - [룸메이트 계약서, 서명 전 볼 조항 7가지](https://plainpedia.com/soloroom/posts/roommate-contract-clause-check/)
 - [룸메이트 계약, 공동명의와 전대차 차이 3가지](https://plainpedia.com/soloroom/posts/roommate-cosign-vs-sublease/)
 - [룸메이트 보증금, 1/n로 나누면 생기는 문제 2가지](https://plainpedia.com/soloroom/posts/roommate-deposit-split-name/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [전세 vs 월세 손익분기 계산기 — 대출금리·세액공제 반영 비교](https://plainpedia.com/soloroom/tools/jeonse-vs-wolse-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

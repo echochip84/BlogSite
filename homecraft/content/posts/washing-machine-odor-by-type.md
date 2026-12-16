@@ -159,7 +159,7 @@ disclaimer_type: "none"
 - [빨래 건조 후에도 냄새나는 4가지 원인과 해결 순서](https://plainpedia.com/homecraft/posts/laundry-smell-causes-fix/)
 - [곰팡이 제거 후 재발하는 집, 원인은 환기가 아닐 수 있다](https://plainpedia.com/homecraft/posts/mold-recurrence-root-cause/)
 - [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

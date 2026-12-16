@@ -145,7 +145,7 @@ disclaimer_type: "legal_info"
 - [소액임차인 최우선변제, 보증금 지키는 조건 3가지](https://plainpedia.com/soloroom/posts/small-deposit-priority-refund/)
 - [자취 초기비용, 보증금 말고 더 드는 5가지 항목](https://plainpedia.com/soloroom/posts/solo-startup-hidden-costs/)
 - [깡통전세, 보증금 떼일 집 걸러내는 계산 3단계](https://plainpedia.com/soloroom/posts/underwater-jeonse-deposit-check/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [부동산 중개수수료(복비) 계산기 — 2026년 매매·전세·월세 상한요율](https://plainpedia.com/soloroom/tools/brokerage-fee-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

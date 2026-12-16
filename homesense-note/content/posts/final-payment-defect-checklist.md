@@ -184,7 +184,7 @@ disclaimer_type: "legal_info"
 - [붙박이장 vs 시스템옷장, 수납 효율 갈리는 기준](https://plainpedia.com/homesense/posts/builtin-vs-system-wardrobe/)
 - [철거 공사 전 반드시 확인할 원칙 4가지](https://plainpedia.com/homesense/posts/demolition-basics-check-principles/)
 - [인테리어 시작 전, 놓치면 후회하는 준비물 7가지](https://plainpedia.com/homesense/posts/pre-start-interior-prep-checklist/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [집 결로·곰팡이·누수 원인 자가진단기](https://plainpedia.com/homesense/tools/mold-leak-diagnosis/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

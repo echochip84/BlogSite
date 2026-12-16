@@ -153,7 +153,7 @@ disclaimer_type: "financial_info"
 - [원룸 등기부등본 보는 법, 근저당 80%면 위험](https://plainpedia.com/soloroom/posts/studio-property-registry-check/)
 - [소액임차인 최우선변제, 보증금 지키는 조건 3가지](https://plainpedia.com/soloroom/posts/small-deposit-priority-refund/)
 - [원룸 계약 당일 사기, 대항력 무력화 막는 특약 2줄](https://plainpedia.com/soloroom/posts/contract-day-lien-clause/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [전세 vs 월세 손익분기 계산기 — 대출금리·세액공제 반영 비교](https://plainpedia.com/soloroom/tools/jeonse-vs-wolse-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -155,7 +155,7 @@ J씨가 택한 순서는 **내용증명 → 신고 병행 → 지급명령**이�
 - [실내건축공사업 면허, 1500만원 넘으면 무면허 처벌](https://plainpedia.com/homesense/posts/interior-construction-license/)
 - [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
 - [집수리 세금, 돌려받는 절세·증빙 원리 5가지](https://plainpedia.com/homesense/posts/home-repair-tax-saving/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [집 결로·곰팡이·누수 원인 자가진단기](https://plainpedia.com/homesense/tools/mold-leak-diagnosis/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

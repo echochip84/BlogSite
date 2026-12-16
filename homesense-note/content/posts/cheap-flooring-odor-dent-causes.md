@@ -154,7 +154,7 @@ PVC는 원래 딱딱한 소재라, 장판처럼 유연하게 만들려면 가소
 - [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
 - [수납가구 사이즈, 잘못 재면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/furniture-size-measuring-mistakes/)
 - [자재는 저렴한 걸 써도 될까? 후회하는 사례 3가지](https://plainpedia.com/homesense/posts/cheap-material-regret-cases/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

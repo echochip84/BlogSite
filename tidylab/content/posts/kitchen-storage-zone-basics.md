@@ -211,6 +211,6 @@ disclaimer_type: "none"
 - [냉장고 칸별 배치, 문칸에 두면 안 되는 것](https://plainpedia.com/tidylab/posts/fridge-zone-food-placement/)
 - [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
 - [주방 벽면 수납, 못 안 박고 자리 늘리는 법](https://plainpedia.com/tidylab/posts/kitchen-wall-storage-no-drill/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->

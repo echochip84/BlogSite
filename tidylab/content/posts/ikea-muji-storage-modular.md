@@ -176,6 +176,6 @@ disclaimer_type: "none"
 - [트롤리 vs 붙박이 선반, 좁은 집 이동 수납](https://plainpedia.com/tidylab/posts/trolley-vs-shelf-storage/)
 - [리빙박스 투명 vs 불투명, 뭘 골라야 하나](https://plainpedia.com/tidylab/posts/living-box-clear-vs-opaque/)
 - [플라스틱 vs 부직포 수납함, 습기·내구 비교](https://plainpedia.com/tidylab/posts/plastic-vs-nonwoven-storage-box/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->

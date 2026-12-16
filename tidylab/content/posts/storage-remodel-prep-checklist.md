@@ -171,7 +171,7 @@ disclaimer_type: "none"
 - [이사 집 수납 설계, 배치 순서 체크리스트](https://plainpedia.com/tidylab/posts/moving-storage-layout-order/)
 - [붙박이장 시공 후 하자 점검, 보수 받는 6가지](https://plainpedia.com/tidylab/posts/built-in-wardrobe-defect-check/)
 - [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

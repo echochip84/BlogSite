@@ -164,7 +164,7 @@ disclaimer_type: "none"
 - [패딩 집에서 세탁, 충전재 뭉침 없이 마무리하는 5단계 순서](https://plainpedia.com/homecraft/posts/down-jacket-home-wash-steps/)
 - [드럼 vs 통돌이, 세탁력·물 사용량·옷감 손상 기준 비교](https://plainpedia.com/homecraft/posts/drum-vs-toploader-washer/)
 - [셀프 탈취 vs 전문 업체, 비용·효과 기준으로 판단이 갈리는 조건](https://plainpedia.com/homecraft/posts/odor-removal-diy-vs-pro/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

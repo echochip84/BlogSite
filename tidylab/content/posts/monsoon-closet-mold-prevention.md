@@ -151,7 +151,7 @@ disclaimer_type: "none"
 - [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
 - [옷이 많아도 입을 게 없는 이유와 해결법](https://plainpedia.com/tidylab/posts/closet-full-nothing-to-wear/)
 - [안 입는 옷 판별법, 1년 규칙의 함정](https://plainpedia.com/tidylab/posts/one-year-rule-clothes-trap/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

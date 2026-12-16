@@ -207,7 +207,7 @@ disclaimer_type: "none"
 - [에어컨 청소 셀프 vs 업체, 7만원 차이가 합리적인 조건 3가지](https://plainpedia.com/homecraft/posts/aircon-cleaning-diy-vs-pro/)
 - [로봇청소기 vs 무선청소기, 반려동물 가정에서 답이 달라지는 이유](https://plainpedia.com/homecraft/posts/robot-vs-cordless-pet-hair/)
 - [레인지후드 기름때, 필터까지 녹이는 순서 3단계](https://plainpedia.com/homecraft/posts/range-hood-grease-filter-cleaning/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

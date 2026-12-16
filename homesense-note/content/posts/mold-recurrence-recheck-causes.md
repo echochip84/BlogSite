@@ -153,7 +153,7 @@ EPA와 환경보건포털은 상대습도 60퍼센트 미만, 이상적으로는
 - [균열 보수 후 재발, 확인할 점 3가지](https://plainpedia.com/homesense/posts/crack-repair-recurrence-check/)
 - [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
 - [곰팡이 닦아도 3일이면 다시 생기는 집의 공통 원인 2가지](https://plainpedia.com/homesense/posts/wall-mold-cause-response/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [집 결로·곰팡이·누수 원인 자가진단기](https://plainpedia.com/homesense/tools/mold-leak-diagnosis/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

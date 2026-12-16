@@ -163,7 +163,7 @@ disclaimer_type: "legal_info"
 - [하자보수 지연될 때, 지체상금 청구하는 절차 3단계](https://plainpedia.com/homesense/posts/defect-repair-delay-claim/)
 - [누수 곰팡이 vs 결로 곰팡이, 해결법이 갈리는 3가지](https://plainpedia.com/homesense/posts/leak-mold-vs-condensation-mold/)
 - [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

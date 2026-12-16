@@ -188,7 +188,7 @@ disclaimer_type: "none"
 - [OTT 구독료, 안 보고 새는 4만원 끊는 순서](https://plainpedia.com/soloroom/posts/ott-subscription-cost-cut/)
 - [알뜰폰 vs 통신3사, 자취생에게 남는 요금제](https://plainpedia.com/soloroom/posts/mvno-vs-carrier-solo-choice/)
 - [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [자취 초기비용 & 월 고정생활비 시뮬레이터](https://plainpedia.com/soloroom/tools/solo-budget-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

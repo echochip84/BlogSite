@@ -157,7 +157,7 @@ B씨는 남은 도약계좌 만기가 30개월이고 월 70만원 납입에 무�
 - [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
 - [자취 실비보험, 20대 1인 가구 필요한 경우 3가지](https://plainpedia.com/soloroom/posts/solo-health-insurance-need-check/)
 - [체크카드 vs 신용카드, 자취 첫 카드 뭐가 이득](https://plainpedia.com/soloroom/posts/check-vs-credit-first-card/)
-- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **무료 도구**: [자취 초기비용 & 월 고정생활비 시뮬레이터](https://plainpedia.com/soloroom/tools/solo-budget-calculator/)
 - **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

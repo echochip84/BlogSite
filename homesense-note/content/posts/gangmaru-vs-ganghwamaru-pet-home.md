@@ -183,7 +183,7 @@ disclaimer_type: "none"
 - [롤스크린 vs 블라인드, 공간에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/roll-screen-vs-blind-choice/)
 - [발포벽지 vs 합지벽지, 벽 상태에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/foam-paper-wallpaper-by-wall/)
 - [ABS도어 vs 멤브레인, 욕실문은 답이 바뀐다](https://plainpedia.com/homesense/posts/abs-vs-membrane-bathroom-door/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [도배 롤 수·장판·강마루 소요량 및 시공비 계산기](https://plainpedia.com/homesense/tools/wallpaper-flooring-calculator/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

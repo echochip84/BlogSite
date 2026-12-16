@@ -157,7 +157,7 @@ disclaimer_type: "none"
 - [샤워 후 2분 루틴 체크리스트 6항목, 물때·곰팡이 동시에 막는 습관](https://plainpedia.com/homecraft/posts/shower-drying-routine-check/)
 - [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
 - [욕실 트랩 건조 냄새, 장기 부재 후 하수 냄새 차단 3단계](https://plainpedia.com/homecraft/posts/trap-seal-dry-sewer-odor/)
-- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [얼룩별 제거법 & 옷감별 세탁 처방기 — 소재별 안전 세제 확인하기](https://plainpedia.com/homecraft/tools/laundry-stain-guide/)
 - **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

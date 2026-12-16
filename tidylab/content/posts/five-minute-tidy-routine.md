@@ -168,7 +168,7 @@ disclaimer_type: "none"
 - [저녁 리셋 타임, 자기 전 10분 정리 루틴](https://plainpedia.com/tidylab/posts/evening-reset-tidy-routine/)
 - [완벽주의 때문에 정리 못 시작하는 사람의 해법](https://plainpedia.com/tidylab/posts/perfectionism-cant-start-tidying/)
 - [야근 잦은 직장인, 시간 없이 정리 유지하는 3규칙](https://plainpedia.com/tidylab/posts/no-time-tidy-three-rules/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -152,7 +152,7 @@ disclaimer_type: "legal_info"
 - [공동주택 하자판정기준, 하자로 인정되는 4가지 조건](https://plainpedia.com/homesense/posts/defect-recognition-criteria/)
 - [하자분쟁조정 vs 소송, 시간·비용으로 고르는 기준](https://plainpedia.com/homesense/posts/defect-mediation-vs-lawsuit/)
 - [도배지 들뜸·터짐, 하자로 인정되는 기준 3가지](https://plainpedia.com/homesense/posts/wallpaper-lifting-defect-check/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [집 결로·곰팡이·누수 원인 자가진단기](https://plainpedia.com/homesense/tools/mold-leak-diagnosis/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 

@@ -184,6 +184,6 @@ disclaimer_type: "legal_info"
 - [하자보수 책임 기간, 공정마다 다른 이유 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-by-trade/)
 - [화장실 냄새 역류, 원인별 해결 순서 3단계](https://plainpedia.com/homesense/posts/bathroom-odor-backflow-fix/)
 - [배관 누수 의심될 때, 확인 순서 4단계로 정리](https://plainpedia.com/homesense/posts/pipe-leak-check-4-steps/)
-- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **무료 도구**: [집 결로·곰팡이·누수 원인 자가진단기](https://plainpedia.com/homesense/tools/mold-leak-diagnosis/)
 - **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
 <!-- AUTO_INTERNAL_LINKS_END -->

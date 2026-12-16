@@ -156,7 +156,7 @@ disclaimer_type: "none"
 - [플라스틱 vs 부직포 수납함, 습기·내구 비교](https://plainpedia.com/tidylab/posts/plastic-vs-nonwoven-storage-box/)
 - [서랍형 vs 뚜껑형 정리함, 물건별 선택 기준](https://plainpedia.com/tidylab/posts/drawer-vs-lid-storage-box/)
 - [무타공 선반 vs 타공 선반, 전월세엔 뭐가](https://plainpedia.com/tidylab/posts/no-drill-vs-drill-shelf/)
-- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **무료 도구**: [옷장·행거 수납 용량 & 비우기 목표 계산기 — 80% 적정 수납 진단하기](https://plainpedia.com/tidylab/tools/closet-storage-calculator/)
 - **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
 <!-- AUTO_INTERNAL_LINKS_END -->
 
