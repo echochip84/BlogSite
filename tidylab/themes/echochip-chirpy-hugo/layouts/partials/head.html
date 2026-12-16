@@ -40,8 +40,8 @@
     {{/* 태그 페이지는 개별 글보다 얇고, 태그 수가 많아 사이트맵·색인 예산을 잠식한다
          (실측: 글 118개 대비 태그 페이지 212개) — 존재는 허용(내부 탐색용)하되 색인에서만 뺀다. */}}
     <meta name="robots" content="noindex,follow">
-  {{ else if eq .Type "archives" }}
-    {{/* 아카이브 목록도 태그와 같은 이유(고유 콘텐츠 없는 목록 페이지)로 색인에서 뺀다. */}}
+  {{ else if or (eq .Type "archives") (strings.Contains .RelPermalink "/page/") }}
+    {{/* 아카이브·페이지네이션(/page/2/ 등)은 고유 콘텐츠 없는 목록 페이지이므로 색인에서 제외(링크 탐색은 follow 유지). */}}
     <meta name="robots" content="noindex,follow">
   {{ else }}
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">

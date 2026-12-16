@@ -47,6 +47,7 @@ sources:
     publisher: "한국소비자원"
     checked_at: "2026-07-11"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 브랜드 인테리어 vs 로컬 업체, 가격 차이만큼 다를까?

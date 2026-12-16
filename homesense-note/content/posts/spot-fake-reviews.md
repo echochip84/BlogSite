@@ -45,6 +45,7 @@ sources:
     publisher: "한국소비자원"
     checked_at: "2026-07-11"
 disclaimer_type: "legal_info"
+noindex: true
 ---
 
 인테리어 업체를 고를 때 가장 먼저 눈이 가는 곳이 후기입니다. 별점 4.9에 후기가 300개 넘게 쌓여 있으면, 그 숫자만으로 "여긴 검증된 곳"이라고 마음이 놓이지요. 그런데 정말 그럴까요?

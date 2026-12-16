@@ -43,6 +43,7 @@ sources:
     publisher: "법률 전문 칼럼"
     checked_at: "2026-08-07"
 disclaimer_type: "legal_info"
+noindex: true
 ---
 
 업체가 하자보수를 미루거나 대놓고 거부하면, 많은 분들이 곧장 이렇게 결심합니다.

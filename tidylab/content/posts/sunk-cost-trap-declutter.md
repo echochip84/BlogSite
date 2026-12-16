@@ -47,6 +47,7 @@ sources:
     publisher: "하버드비즈니스리뷰 코리아"
     checked_at: "2026-07-11"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 비싸게 산 물건 못 버릴 때, 매몰비용 함정

@@ -47,6 +47,7 @@ sources:
     publisher: "리빙센스"
     checked_at: "2026-07-14"
 disclaimer_type: "none"
+noindex: true
 ---
 
 수납함을 살 때마다 우리는 이렇게 기대합니다.

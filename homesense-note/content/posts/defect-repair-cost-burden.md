@@ -49,6 +49,7 @@ sources:
     publisher: "한국아파트신문"
     checked_at: "2026-08-11"
 disclaimer_type: "legal_info"
+noindex: true
 ---
 
 거실 천장에 물이 번지거나 벽지가 들뜨는 하자를 발견했을 때, 많은 분이 가장 먼저 떠올리는 생각이 있습니다.

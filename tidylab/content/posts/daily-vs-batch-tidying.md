@@ -45,6 +45,7 @@ sources:
     publisher: "European Journal of Social Psychology"
     checked_at: "2026-07-22"
 disclaimer_type: "none"
+noindex: true
 ---
 
 평일엔 대충 두고 주말에 한 번에 몰아서 끝내는 편이 시간도 아끼고 효율적이라고들 합니다. 결론부터 말씀드리면, 집 상태를 **계속 유지하는 목적에서는 매일 소량 정리가 주말 몰아치기보다 유리**합니다. 이유는 단순합니다. 정리에서 우리가 진짜 싸우는 상대는 '한 번에 드는 일의 양'이 아니라 '치워도 며칠 만에 다시 쌓이는 되돌림'이기 때문입니다.

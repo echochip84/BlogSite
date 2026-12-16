@@ -49,6 +49,7 @@ sources:
     publisher: "Kahneman & Tversky, Econometrica (1979)"
     checked_at: "2026-07-21"
 disclaimer_type: "none"
+noindex: true
 ---
 
 수납함부터 사면 집이 정리된다는 말은 순서가 거꾸로입니다. **정리는 물건을 줄이는 빼기 작업이고, 수납은 남은 물건을 배치하는 더하기 작업**이며, 반드시 정리가 먼저입니다. 이 순서를 바꾸면 아무리 예쁜 수납함을 채워 넣어도 몇 주 만에 다시 무너집니다. 지금 이 글을 여신 분이라면 이미 한 번쯤 겪어 보셨을 겁니다.

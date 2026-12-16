@@ -54,6 +54,7 @@ sources:
     source_type: "official"
     checked_at: "2026-07-09"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 안 쓰는 가구·가전 버리기, 대형폐기물 신고 순서

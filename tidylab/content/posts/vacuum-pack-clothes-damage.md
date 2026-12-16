@@ -51,6 +51,7 @@ sources:
     publisher: "International Down and Feather Bureau"
     checked_at: "2026-08-05"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 진공압축팩 부피는 주는데, 옷 상하는 경우

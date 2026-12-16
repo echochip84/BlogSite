@@ -43,6 +43,7 @@ sources:
     publisher: "국토교통부·대한건축학회"
     checked_at: "2026-07-16"
 disclaimer_type: "legal_info"
+noindex: true
 ---
 
 바닥을 밟을 때마다 어딘가에서 통통, 빈 소리가 올라옵니다. 자세히 보면 타일 한 장이 미세하게 떠 있는 것 같기도 합니다. 이럴 때 가장 먼저 드는 생각은 아마 이것일 겁니다.

@@ -49,6 +49,7 @@ sources:
     publisher: "서울특별시"
     checked_at: "2026-07-08"
 disclaimer_type: "financial_info"
+noindex: true
 ---
 
 정리를 하다 보면 결국 한 무더기의 "안 쓰는 물건"이 남습니다. 옷장에서 나온 코트, 몇 년째 방치된 소파, 새로 사서 밀려난 냉장고까지 종류도 제각각입니다. 그런데 많은 분이 이 마지막 단계에서 이렇게 생각하십니다.

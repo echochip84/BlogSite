@@ -49,6 +49,7 @@ sources:
     publisher: "국토교통부"
     checked_at: "2026-07-14"
 disclaimer_type: "none"
+noindex: true
 ---
 
 주말 내내 락스를 뿌리고 솔로 문질러 겨우 지운 곰팡이가, 다음 장마철이면 정확히 같은 자리에 다시 올라온 경험이 있으실 겁니다. 많은 분이 이렇게 생각합니다.

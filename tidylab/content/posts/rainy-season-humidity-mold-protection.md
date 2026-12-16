@@ -54,6 +54,7 @@ sources:
     source_type: "official"
     checked_at: "2026-07-09"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 장마철 습기·곰팡이, 집안 물건 지키는 법

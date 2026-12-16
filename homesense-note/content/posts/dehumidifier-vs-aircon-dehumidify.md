@@ -43,6 +43,7 @@ sources:
     publisher: "환경보건종합정보시스템"
     checked_at: "2026-07-11"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택

@@ -43,6 +43,7 @@ sources:
     publisher: "European Journal of Social Psychology"
     checked_at: "2026-07-20"
 disclaimer_type: "medical_info"
+noindex: true
 ---
 
 오늘은 손 하나 까딱하기 싫은 날이 있습니다. 이런 날 집을 통째로 놓아버리면, 며칠 뒤 몇 시간짜리 복구 작업이 기다립니다. 의욕이 바닥인 날의 정답은 **전부 치우기도 전부 포기하기도 아니라, 무너짐만 막는 최소 유지선 세 곳을 지키는 것**입니다. 세 곳이란 눈에 가장 잘 띄는 평면 한 곳, 싱크대 설거지, 그리고 바닥 동선과 쓰레기입니다.

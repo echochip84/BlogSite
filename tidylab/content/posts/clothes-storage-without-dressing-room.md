@@ -47,6 +47,7 @@ sources:
     publisher: "디알코디"
     checked_at: "2026-07-20"
 disclaimer_type: "none"
+noindex: true
 ---
 
 옷방이 없는 집에 사는 분들이 옷 정리 앞에서 가장 먼저 떠올리는 생각이 있습니다.

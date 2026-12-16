@@ -47,6 +47,7 @@ sources:
     publisher: "서울아산병원"
     checked_at: "2026-07-11"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 저장강박, 혼자 못 치울 때 받는 지자체 지원

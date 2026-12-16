@@ -54,6 +54,7 @@ sources:
     source_type: "report"
     checked_at: "2026-07-09"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 인테리어 업체 vs 개인 시공팀, 30평 넘으면 답이 갈린다

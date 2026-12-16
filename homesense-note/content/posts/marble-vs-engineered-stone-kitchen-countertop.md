@@ -43,6 +43,7 @@ sources:
     publisher: "부동산모아"
     checked_at: "2026-07-10"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 대리석 vs 인조대리석, 주방 상판 갈리는 기준 3가지

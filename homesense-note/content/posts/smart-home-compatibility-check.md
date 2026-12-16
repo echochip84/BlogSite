@@ -43,6 +43,7 @@ sources:
     publisher: "ITWorld"
     checked_at: "2026-08-10"
 disclaimer_type: "none"
+noindex: true
 ---
 
 스마트 플러그, 스마트 조명, 스마트 도어락을 큰맘 먹고 샀는데 앱에서 아무리 눌러도 "기기를 찾을 수 없습니다"만 뜬 경험, 한 번쯤 있으실 겁니다. 그리고 대부분 이렇게 생각하고 넘어갑니다.

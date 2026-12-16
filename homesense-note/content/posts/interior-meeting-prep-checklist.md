@@ -43,6 +43,7 @@ sources:
     publisher: "공정거래위원회"
     checked_at: "2026-07-11"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 인테리어 업체 미팅 전, 준비 안 하면 손해 보는 5가지

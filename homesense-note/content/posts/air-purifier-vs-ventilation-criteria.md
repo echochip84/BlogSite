@@ -51,6 +51,7 @@ sources:
     publisher: "한국가정관리학회지"
     checked_at: "2026-08-05"
 disclaimer_type: "none"
+noindex: true
 ---
 
 # 공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준

@@ -49,6 +49,7 @@ sources:
     publisher: "복지로"
     checked_at: "2026-07-11"
 disclaimer_type: "financial_info"
+noindex: true
 ---
 
 # 노후주택 개보수 지원사업, 신청 절차 4단계
