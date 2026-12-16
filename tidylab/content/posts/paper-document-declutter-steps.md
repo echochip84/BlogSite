@@ -168,3 +168,14 @@ Microsoft Lens, Adobe Scan 등 무료 앱의 자동 테두리 인식과 PDF 변�
 - [개인정보의 파기](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1257&ccfNo=2&cciNo=2&cnpClsNo=3) — 법제처 찾기쉬운 생활법령정보
 - [택배 운송장 제거로 개인정보 보호](https://www.korea.kr/news/reporterView.do?newsId=148934239) — 대한민국 정책브리핑
 - [지출증빙서류 보관기한](https://taxly.kr/post/1269-%EC%A7%80%EC%B6%9C%EC%A6%9D%EB%B9%99%EC%9D%98-%EB%B3%B4%EA%B4%80%EB%B0%A9%EB%B2%95%EA%B3%BC-%EB%B3%B4%EA%B4%80%EA%B8%B0%ED%95%9C) — TAXLY
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [물건이 자꾸 쌓이는 식탁·소파, 정리 사각지대 3곳](https://plainpedia.com/tidylab/posts/clutter-hotspot-drop-zone/)
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [집 정리 어디부터? 초보는 이 3곳부터 시작한다](https://plainpedia.com/tidylab/posts/where-to-start-organizing-3-spots/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

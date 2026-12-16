@@ -4,7 +4,7 @@ slug: "revive-old-set-stains"
 description: "오래돼 굳은 얼룩은 벗겨내는 게 아니라 되살려 빼야 합니다. 재수화로 불린 뒤 유형별로 처리하는 3단계와, 더 시도하면 원단만 상하는 포기 기준까지 정리했습니다."
 summary: "굳은 얼룩은 마른 채로 문지르면 안 빠지고 섬유만 상합니다. 재수화(불림)로 다시 부드럽게 만든 뒤 얼룩 유형에 맞춰 처리하고, 손상 신호가 보이면 포기하는 것이 옷을 지키는 판단입니다."
 date: 2026-11-25T02:49:33+09:00
-lastmod: 2026-08-08
+lastmod: 2026-11-25
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림", "세탁관리"]
@@ -141,6 +141,17 @@ disclaimer_type: "none"
 
 **Q. 세탁소에 맡겼다가 얼룩이 안 빠지거나 옷이 상하면 보상받을 수 있나요?**
 세탁업 표준약관과 소비자분쟁해결기준상 세탁물의 손상·탈색·얼룩 하자에 대해 원상회복이나 손해배상을 청구할 수 있습니다. 배상액은 구입가격에 배상비율을 곱해 산정하므로 구입 시기와 영수증을 함께 보관해 두는 것이 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- [옷장·신발장 퀴퀴한 냄새, 습기 원인부터 잡는 탈취 순서 4단계](https://plainpedia.com/homecraft/posts/closet-shoe-odor-humidity/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

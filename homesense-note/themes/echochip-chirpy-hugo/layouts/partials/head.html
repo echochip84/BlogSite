@@ -34,7 +34,7 @@
   {{ with site.Params.bingSiteVerification }}
     <meta name="msvalidate.01" content="{{ . }}">
   {{ end }}
-  {{ if site.Params.noindexSite }}
+  {{ if or site.Params.noindexSite .Params.noindex }}
     <meta name="robots" content="noindex,follow">
   {{ else if and (in (slice "taxonomy" "term") .Kind) (eq .Data.Plural "tags") }}
     {{/* 태그 페이지는 개별 글보다 얇고, 태그 수가 많아 사이트맵·색인 예산을 잠식한다
@@ -127,6 +127,21 @@
     }}
     {{ if $image }}{{ $schema = merge $schema (dict "image" $image) }}{{ end }}
     {{ $schema | jsonify | safeJS | printf "<script type=\"application/ld+json\">%s</script>" | safeHTML }}
+
+    {{ $bcItems := slice
+      (dict "@type" "ListItem" "position" 1 "name" "Plainpedia" "item" "https://plainpedia.com/")
+      (dict "@type" "ListItem" "position" 2 "name" site.Title "item" site.BaseURL)
+    }}
+    {{ if and (eq .Section "posts") .Params.categories }}
+      {{ $catName := index .Params.categories 0 }}
+      {{ $catURL := printf "%scategories/%s/" site.BaseURL ($catName | urlize) }}
+      {{ $bcItems = $bcItems | append (dict "@type" "ListItem" "position" 3 "name" $catName "item" $catURL) }}
+      {{ $bcItems = $bcItems | append (dict "@type" "ListItem" "position" 4 "name" .Title "item" .Permalink) }}
+    {{ else }}
+      {{ $bcItems = $bcItems | append (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink) }}
+    {{ end }}
+    {{ $bcSchema := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $bcItems }}
+    {{ $bcSchema | jsonify | safeJS | printf "<script type=\"application/ld+json\">%s</script>" | safeHTML }}
 
     {{ with .Params.faq }}
       {{ $faqEntities := slice }}

@@ -4,7 +4,7 @@ slug: "five-minute-tidy-routine"
 description: "긴 정리는 엄두가 안 나 자꾸 미루는 분들을 위해, 하루 5분 루틴이 왜 큰맘 먹고 하는 대청소보다 오래 남는지 습관 연구로 설명합니다. 어느 구역부터 5분을 쓸지 정하는 점수표와 1년 누적 효과 계산, 흔들릴 때 되돌리는 법까지 담았습니다."
 summary: "하루 5분 정리는 의지가 아니라 시작 마찰을 줄이는 설계여서 큰맘 정리보다 오래 지속됩니다. 시야에 자주 걸리는 한 구역을 타이머로 고정하면 5분이 누적되며 집의 기본 상태가 바뀝니다."
 date: 2026-07-30T07:07:00+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-30
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초", "미니멀라이프"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 **5분을 자꾸 넘기게 되는데 괜찮나요?** 타이머가 울리면 미완이어도 멈추는 편이 낫습니다. 5분의 핵심은 완결이 아니라 매일 반복할 수 있을 만큼 부담을 낮추는 것이라, 매번 20분씩 하면 오히려 며칠 만에 그만두기 쉽습니다. 정리량이 많으면 시간을 늘리지 말고 구역을 절반으로 쪼개십시오.
 
 **며칠 빠뜨리면 습관이 다 무너지나요?** 그렇지 않습니다. 습관 형성을 추적한 연구에서 하루 정도 거른 것은 자동화 진행에 의미 있는 타격을 주지 않았습니다. 무너지는 건 하루 걸렀을 때가 아니라 그걸 핑계로 완전히 손을 놓을 때이므로, 놓친 날은 벌충하지 말고 다음 날 평소대로 5분만 하시면 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [저녁 리셋 타임, 자기 전 10분 정리 루틴](https://plainpedia.com/tidylab/posts/evening-reset-tidy-routine/)
+- [완벽주의 때문에 정리 못 시작하는 사람의 해법](https://plainpedia.com/tidylab/posts/perfectionism-cant-start-tidying/)
+- [야근 잦은 직장인, 시간 없이 정리 유지하는 3규칙](https://plainpedia.com/tidylab/posts/no-time-tidy-three-rules/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

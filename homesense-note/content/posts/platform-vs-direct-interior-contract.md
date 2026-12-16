@@ -183,3 +183,14 @@ disclaimer_type: "none"
 - [용역 중개 플랫폼 소비자 피해구제 현황 (2022~2024)](https://www.kca.go.kr/home/sub.do?menukey=4005&mode=view&no=1001512840) — 한국소비자원
 - 민법 제667조·제668조 (수급인의 담보책임) — 국가법령정보센터
 - [오늘의집 시공책임보장 서비스 안내](https://o2o.ohou.se/) — 버킷플레이스
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [반셀프 vs 풀시공, 30평 기준 비용 차이](https://plainpedia.com/homesense/posts/semi-diy-vs-full-contractor-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

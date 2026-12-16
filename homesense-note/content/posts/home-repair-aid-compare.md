@@ -4,7 +4,7 @@ slug: "home-repair-aid-compare"
 description: "집수리 지원은 보조금·세액공제·저리융자 세 갈래로 나뉩니다. 내 상황에 유리한 방식을 상환 여부와 현금흐름 축으로 나눠 실제 수치로 비교하고 판단 순서를 제시합니다."
 summary: "집수리 지원은 무상 보조금, 사후 절세, 상환형 저리융자로 성격이 완전히 다릅니다. 목돈 여력·매도 계획·소득 요건 세 질문으로 갈라 자신에게 맞는 트랙을 먼저 정하는 것이 이득의 출발점입니다."
 date: 2026-08-22T15:18:44+09:00
-lastmod: 2026-08-10
+lastmod: 2026-08-22
 draft: false
 categories: ["최신 정보"]
 tags: ["비용·견적", "정부지원"]
@@ -130,6 +130,17 @@ disclaimer_type: "financial_info"
 **그린리모델링 이자지원은 공사비를 주는 건가요?** 아닙니다. 공사비를 은행에서 대출받으면 그 이자를 정부가 대신 부담해 주는 방식입니다. 원금은 최장 60개월에 걸쳐 본인이 상환합니다. 보조금처럼 돌려받지 않는 돈이 아니라, 이자 부담만 크게 줄여 주는 상환형 지원입니다.
 
 **매도 예정인데 인테리어 영수증을 챙겨야 하나요?** 집을 팔 계획이라면 새시·확장·보일러 교체 같은 자본적지출 증빙을 반드시 보관하시기 바랍니다. 세금계산서·카드전표·계좌이체 기록이 있어야 양도소득세 필요경비로 인정돼 양도차익이 줄어듭니다. 도배·장판·수리성 지출은 인정되지 않는 점도 함께 확인하셔야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 세금, 돌려받는 절세·증빙 원리 5가지](https://plainpedia.com/homesense/posts/home-repair-tax-saving/)
+- [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

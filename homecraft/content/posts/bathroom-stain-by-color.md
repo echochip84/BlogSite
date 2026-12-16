@@ -4,7 +4,7 @@ slug: "bathroom-stain-by-color"
 description: "욕실 물때가 안 지워진다면 세제가 문제입니다. 흰색·분홍·검정 색깔별로 정체가 다르니 구연산·염소계 세제를 나눠 써야 하는 이유와 순서, 세제 값까지 정리했습니다."
 summary: "욕실의 흰색·분홍·검정 얼룩은 각각 석회질·세균·곰팡이로 정체가 완전히 다릅니다. 흰색은 산성 세제, 분홍은 염소계와 건조, 검정은 밀착시킨 염소계로 나눠 대응해야 지워집니다."
 date: 2026-08-01T15:48:13+09:00
-lastmod: 2026-07-15
+lastmod: 2026-08-01
 draft: false
 categories: ["청소 노하우"]
 tags: ["기초살림", "청소루틴"]
@@ -152,6 +152,17 @@ disclaimer_type: "none"
 
 **실리콘 이음매의 검은 곰팡이는 왜 락스를 뿌려도 남나요?**
 실리콘 내부는 미세한 기공 구조라 곰팡이 균사가 수 밀리미터 깊이까지 뿌리를 내립니다. 표면에 뿌린 락스는 흘러내려 뿌리까지 닿지 못합니다. 휴지나 키친타월에 세제를 적셔 밀착시킨 뒤 방치하는 팩 방식이라야 깊은 균사까지 닿습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- [타일 줄눈 곰팡이, 락스로 안 빠질 때 시도할 3가지 단계별 방법](https://plainpedia.com/homecraft/posts/tile-grout-mold-removal-steps/)
+- [가스레인지 기름때, 묵은 정도에 따라 달라지는 세제와 순서 3단계](https://plainpedia.com/homecraft/posts/gas-stove-grease-by-age/)
+- [바닥 재질별 청소법, 원목·타일·대리석에 쓰면 안 되는 세제가 다르다](https://plainpedia.com/homecraft/posts/floor-cleaning-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

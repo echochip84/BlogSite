@@ -4,7 +4,7 @@ slug: "own-vs-subscribe-minimalism"
 description: "소유와 구독·렌탈 중 미니멀에 유리한 쪽을 총비용·감가·유지보수로 따집니다. 진부화 속도·고장 위험·사용 지속성 세 기준과 정수기·안마의자·OTT 5년 손익 계산까지 담았습니다."
 summary: "구독·렌탈이 저절로 미니멀을 만들어 주지는 않습니다. 물건의 진부화 속도, 고장 위험, 사용 지속성 세 가지로 소유와 구독의 유불리가 갈립니다."
 date: 2026-08-11T05:38:17+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 **Q. 안 쓰는 구독을 방치하면 어떤 문제가 생기나요?**
 
 자동결제가 계속 빠져나가 실제로 안 쓰는 서비스에 매달 비용이 새어 나갑니다. 서울시 조사에서 구독 월평균 지출이 4만530원으로 나타난 만큼, 방치된 구독 한두 개만으로도 연 수십만 원이 사라질 수 있어 분기별 점검이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [미니멀 vs 맥시멀, 나에게 맞는 삶은](https://plainpedia.com/tidylab/posts/minimalist-maximalist-fit/)
+- [SNS 속 미니멀 집과 내 집이 다른 진짜 이유](https://plainpedia.com/tidylab/posts/minimal-home-vs-sns/)
+- [곤마리 정리법 vs 미니멀리즘, 무엇이 다를까](https://plainpedia.com/tidylab/posts/konmari-vs-minimalism/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

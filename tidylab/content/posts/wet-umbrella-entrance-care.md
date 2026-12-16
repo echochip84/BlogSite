@@ -4,7 +4,7 @@ slug: "wet-umbrella-entrance-care"
 description: "장마철 젖은 우산과 우비가 현관에 쌓여 바닥이 눅눅하고 지저분해지나요? 습기가 곰팡이로 번지기 전에, 우산을 말리는 순서와 현관 구조별 보관 해법을 비용까지 비교해 정리했습니다."
 summary: "젖은 우산은 접지 말고 펼쳐 손잡이를 아래로 세워 말린 뒤 보관해야 합니다. 현관 습도가 60%를 넘지 않게 물받이·흡수 매트·제습제를 구조에 맞게 배치하는 것이 핵심입니다."
 date: 2026-12-14T01:12:42+09:00
-lastmod: 2026-11-16
+lastmod: 2026-12-14
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -140,6 +140,17 @@ disclaimer_type: "none"
 **좁은 현관인데 우산꽂이를 둘 자리가 없어요. 어떻게 하나요?**
 
 바닥을 차지하지 않는 벽걸이형이나 현관문에 붙이는 자석형 우산걸이가 대안입니다. 물받이가 달린 제품을 고르거나, 아래에 빠른 흡수 매트를 깔아 떨어지는 물을 받으면 좁은 공간에서도 바닥 오염을 줄일 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [김장·제철식품 몰릴 때 냉장고 자리 만드는 법](https://plainpedia.com/tidylab/posts/kimjang-fridge-space-reset/)
+- [명절 후 남은 음식·선물, 다시 쌓이지 않게 정리하는 법](https://plainpedia.com/tidylab/posts/holiday-leftover-reset/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

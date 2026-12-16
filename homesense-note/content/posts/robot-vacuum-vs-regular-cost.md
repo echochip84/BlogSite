@@ -167,3 +167,14 @@ disclaimer_type: "none"
 - [주택용 전기요금표](https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp) — 한국전력공사
 
 최종 확인일: 2026년 7월 11일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [지역난방 vs 개별난방, 난방비로 갈리는 선택](https://plainpedia.com/homesense/posts/district-vs-individual-heating-cost/)
+- [공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준](https://plainpedia.com/homesense/posts/air-purifier-vs-ventilation-criteria/)
+- [빌트인 vs 스탠드형 가전, 공간 활용 갈리는 기준](https://plainpedia.com/homesense/posts/builtin-vs-standing-appliance-comparison/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

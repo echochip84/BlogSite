@@ -4,7 +4,7 @@ slug: "interior-construction-noise-complaint"
 description: "인테리어 공사 소음 민원은 층간소음 규정으로 제재받지 않습니다. 법이 정한 층간소음 범위와 공동주택관리법·관리규약이라는 실제 규율, 이웃 항의를 줄이는 공사 전 준비 4가지를 근거와 함께 정리했습니다."
 summary: "인테리어 공사 소음은 「공동주택 층간소음의 범위와 기준에 관한 규칙」에서 명시적으로 제외되어 층간소음 신고 대상이 아닙니다. 대신 공동주택관리법과 각 단지 관리규약의 공사시간·동의·안내 규율로 접근해야 합니다."
 date: 2026-10-30T09:09:40+09:00
-lastmod: 2026-08-16
+lastmod: 2026-10-30
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "시공업체"]
@@ -149,6 +149,17 @@ disclaimer_type: "legal_info"
 소음이 일상생활을 어렵게 하는 수인한도를 넘으면 공사금지 가처분이나 민사 손해배상 청구가 가능합니다. 다만 그 전에 관리사무소를 통한 시간·방법 조정과 환경분쟁조정 신청이 현실적인 1차 절차입니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 공사 중 자재 변경, 추가비 커지는 순간 4가지](https://plainpedia.com/homesense/posts/material-change-extra-cost/)
+- [인테리어 공사 전 이웃 통보, 민원 막는 항목 5가지](https://plainpedia.com/homesense/posts/renovation-neighbor-notice/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

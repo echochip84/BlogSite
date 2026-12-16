@@ -4,7 +4,7 @@ slug: "cut-ac-cooling-cost-on"
 description: "에어컨을 끄지 않고도 냉방비를 줄이는 4가지 방법을 설정온도·연속운전·필터·실외기 순으로 정리하고, 한 달 전기료가 실제로 얼마나 달라지는지 요금표로 계산해 보여드립니다."
 summary: "냉방비의 핵심 레버는 설정온도이고, 인버터 에어컨은 짧은 외출에 끄지 않는 편이 유리합니다. 필터 청소와 실외기 통풍까지 더하면 냉방 전력을 눈에 띄게 줄일 수 있습니다."
 date: 2026-12-07T01:47:55+09:00
-lastmod: 2026-11-15
+lastmod: 2026-12-07
 draft: false
 categories: ["기타"]
 tags: ["가전제품", "비용·견적"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 
 **실외기에 차양막을 씌우면 무조건 전기가 절약되나요?**
 실외기가 하루 종일 직사광선을 받는 위치일 때만 효과가 있습니다. 이미 그늘진 곳에 있거나 차양막이 공기 흐름을 막으면 오히려 열 배출을 방해해 역효과가 날 수 있습니다. 통풍 공간 확보가 먼저입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [실내 미세먼지, 줄이는 인테리어 방법 4가지](https://plainpedia.com/homesense/posts/reduce-indoor-dust-interior/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [난방비, 설정 온도 1도로 갈리는 절감법 5가지](https://plainpedia.com/homesense/posts/heating-cost-cut-one-degree/)
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

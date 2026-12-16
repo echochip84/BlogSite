@@ -133,3 +133,14 @@ disclaimer_type: "none"
 - 공사의 공종별 하자담보책임기간 — 건축 실무 자료
 - 아파트 하자보수기간 총정리 — 모두싸인
 - 공사 후 하자보수 처리법 — LX Z:IN
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [인테리어 계약 해지, 계약금 다 날릴까? 환불 기준 3가지](https://plainpedia.com/homesense/posts/interior-contract-cancellation-refund/)
+- [오늘 계약하면 할인? 인테리어 계약 압박 대처 3가지](https://plainpedia.com/homesense/posts/interior-contract-pressure/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -206,6 +206,17 @@ disclaimer_type: "none"
 
 자재비, 인건비, 폐기물 처리비, 관리비가 개별 항목으로 분리돼 있는지 확인하십시오. 여러 비용을 일식으로 묶은 견적은 추후 추가 비용 분쟁의 원인이 됩니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [반셀프 vs 풀시공, 30평 기준 비용 차이](https://plainpedia.com/homesense/posts/semi-diy-vs-full-contractor-cost/)
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [브랜드 인테리어 vs 로컬 업체, 가격 차이만큼 다를까?](https://plainpedia.com/homesense/posts/brand-vs-local-interior-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [인테리어 관련 소비자 피해 주의보](https://www.kca.go.kr/home/sub.do?menukey=4005&mode=view&no=1001512840) — 한국소비자원

@@ -4,7 +4,7 @@ slug: "small-habit-vs-big-cleanup"
 description: "큰맘 먹고 한 번에 끝내야 정리가 된다는 통념을 습관 연구로 검증합니다. 결심이 아니라 계기가 유지를 만드는 이유와, 초기 리셋과 일상 유지를 분리해 판단하는 기준을 비용까지 계산해 정리했습니다."
 summary: "정리가 오래가지 못하는 원인은 의지가 약해서가 아니라 유지를 결심에 맡겼기 때문입니다. 한 번의 큰 정리와 매일의 작은 습관은 서로 다른 문제를 푸는 도구이며, 섞어 쓰면 리바운드만 반복됩니다."
 date: 2026-08-11T19:12:16+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -151,6 +151,17 @@ sources:
 
 **Q. 정리 대행 업체를 부르는 건 돈 낭비인가요?**
 초기 리셋 용도로는 합리적인 선택일 수 있습니다. 다만 유지 습관이 없으면 몇 달 뒤 같은 비용을 다시 치르게 됩니다. 대행은 출발선을 당겨 줄 뿐 유지를 대신해 주지는 못한다는 점을 전제로 판단하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 잘하는 사람의 공통 습관 5가지, 의지가 아니다](https://plainpedia.com/tidylab/posts/organized-people-habits/)
+- [정해진 자리 vs 유동 수납, 유지 쉬운 방식은](https://plainpedia.com/tidylab/posts/fixed-vs-flexible-storage/)
+- [매일 조금 vs 몰아서 정리, 유지되는 습관은](https://plainpedia.com/tidylab/posts/daily-vs-batch-tidying/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 참고자료
 

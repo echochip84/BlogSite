@@ -4,7 +4,7 @@ slug: "grout-mold-or-stain"
 description: "욕실 타일 줄눈이 검거나 하얗게 변했을 때, 곰팡이인지 백화·물때·오염인지 색과 위치, 질감, 락스 반응 네 가지로 가려내는 판별법과 원인별 세제·재시공 판단 기준을 정리했습니다. 곰팡이가 아니면 락스가 왜 안 듣는지까지 짚었습니다."
 summary: "줄눈 변색은 곰팡이·백화현상·물때·단순 오염 네 가지로 나뉘며, 검고 번지면 곰팡이, 하얀 가루면 백화, 미끈한 막이면 물때일 확률이 높습니다. 곰팡이가 아니면 락스는 산화시킬 색소 자체가 없어 효과가 없고, 무기물 변색은 산성 세제로 접근해야 합니다."
 date: 2026-12-14T02:57:17+09:00
-lastmod: 2026-07-22
+lastmod: 2026-12-14
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["곰팡이습기", "청소루틴", "기초살림"]
@@ -178,3 +178,14 @@ disclaimer_type: "none"
 - [곰팡이에 대해 꼭 알아야 할 10가지](https://www.epa.gov/lep/gompangie-daehae-kkog-aladueoya-hal-10gaji) — 미국 환경보호청(EPA)
 
 이 글의 수치·기준은 위 자료를 이 글 최종 확인일인 2026년 7월 22일 기준으로 교차 확인한 것입니다. 시공 비용은 공개된 시장 견적 자료를 종합한 범위로, 개별 견적은 현장 조건에 따라 달라질 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- [욕실 환풍기 교체 셀프 vs 업체, 비용 판단 기준 3가지](https://plainpedia.com/homecraft/posts/bathroom-fan-diy-vs-pro-cost/)
+- [욕실 소모품 교체 주기표, 실리콘부터 환풍기까지 7개 항목 판단 기준](https://plainpedia.com/homecraft/posts/bathroom-parts-replacement-cycle/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->

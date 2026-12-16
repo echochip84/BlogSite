@@ -212,3 +212,14 @@ disclaimer_type: "none"
 - [정리정돈 습관이 학습능력과 직결된다](http://www.koreatimes.com/article/20230305/1455786) — 미주한국일보
 
 이 글의 최종 확인일 기준 정보입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [연령별 아이방 정리, 3살과 7살이 다른 이유](https://plainpedia.com/tidylab/posts/kids-room-organizing-by-age/)
+- [오픈 수납 원리, 뚜껑 없애야 아이가 치운다](https://plainpedia.com/tidylab/posts/kids-open-storage-no-lid/)
+- [그림책·전집 넘치는 방, 아이 책장 정리법](https://plainpedia.com/tidylab/posts/kids-bookshelf-rotation/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

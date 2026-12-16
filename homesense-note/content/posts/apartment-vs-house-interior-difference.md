@@ -127,3 +127,14 @@ disclaimer_type: "none"
 - 국토부 층간소음 예방과 분쟁조정을 위한 관리규약 준칙안 — 대한주택관리사협회
 - 건축법 시행령 (대수선의 범위) — 국가법령정보센터
 - 집수리사업 지원 가이드라인(2023.2) — 국토교통부
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [정액제가 항상 안전할까? 실비정산제와 갈리는 조건](https://plainpedia.com/homesense/posts/flat-fee-vs-cost-plus-contract/)
+- [리모델링 vs 인테리어, 공사 범위로 갈리는 차이](https://plainpedia.com/homesense/posts/remodeling-vs-interior-difference/)
+- [인테리어 디자인 vs 시공, 업체 역할 갈리는 기준](https://plainpedia.com/homesense/posts/design-vs-construction-roles-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

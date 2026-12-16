@@ -4,7 +4,7 @@ slug: "withhold-balance-payment-defect"
 description: "하자가 남았는데 업체가 잔금을 독촉합니다. 준공하면 무조건 줘야 할까요? 동시이행 항변권으로 보류할 수 있는 금액과 전액 보류가 위험한 이유를 판례·소비자분쟁해결기준으로 정리했습니다."
 summary: "하자가 남았다면 그 보수비에 상응하는 금액만큼은 동시이행 항변권으로 잔금 지급을 미룰 수 있습니다. 다만 잔금 전액 보류는 권리남용·지연이자 위험이 있어 금액 산정이 핵심입니다."
 date: 2026-11-30T03:24:47+09:00
-lastmod: 2026-11-08
+lastmod: 2026-11-30
 draft: false
 categories: ["업체 견적"]
 tags: ["계약·분쟁", "비용·견적", "시공업체"]
@@ -149,6 +149,17 @@ B씨는 먼저 하자보수비를 추정했습니다. 방수 재시공에 약 12
 시공자에게는 공사대금을 받을 때까지 목적물 점유를 유지하는 유치권(민법 제320조)이 있습니다. 다만 발주자가 집을 점유하고 있는 리모델링에서는 성립이 제한적입니다. 일방적 점유 주장에는 전문가 상담으로 대응하시기 바랍니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [시공 중 다른 자재 발견, 확인할 점 3가지](https://plainpedia.com/homesense/posts/material-mismatch-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

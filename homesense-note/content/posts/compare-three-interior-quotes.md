@@ -4,7 +4,7 @@ slug: "compare-three-interior-quotes"
 description: "인테리어 견적을 세 곳에서 받아도 총액만 비교하면 오히려 손해를 봅니다. 세 견적을 같은 조건으로 맞추는 다섯 가지 비교 기준과 실제 세 곳을 나란히 계산한 정규화 표를 정리했습니다."
 summary: "견적 비교의 핵심은 가장 싼 곳을 찾는 것이 아니라 세 견적을 같은 조건으로 맞춘 뒤 드러나는 차이를 읽는 것입니다. 물량·자재 등급·누락 항목·보증·계약 구조 다섯 기준으로 정렬한 뒤 총액은 맨 마지막에 봐야 합니다."
 date: 2026-07-17T09:43:04+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-17
 draft: false
 categories: ["업체 견적"]
 tags: ["비용·견적"]
@@ -154,6 +154,17 @@ disclaimer_type: "none"
 
 **Q. 견적서에서 가장 잘 빠지는 항목은 무엇인가요?**
 철거비, 폐기물 처리비, 전기 증설비, 욕실 방수 공사비가 대표적입니다. 이 항목들이 빠진 견적은 총액이 낮아 보여도 공사 도중 추가 청구로 이어지는 경우가 많습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [반셀프 vs 풀시공, 30평 기준 비용 차이](https://plainpedia.com/homesense/posts/semi-diy-vs-full-contractor-cost/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [공사 지연돼도 어쩔 수 없을까? 위약금 청구 기준 정리](https://plainpedia.com/homesense/posts/construction-delay-penalty-claim/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

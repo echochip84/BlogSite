@@ -4,7 +4,7 @@ slug: "home-repair-tax-saving"
 description: "집수리·인테리어에 쓴 돈이 세금으로 돌아오는 조건은 따로 있습니다. 집수리 세금 절세의 자본적지출 판별, 적격증빙, 경정청구까지 유주택자가 놓치기 쉬운 5가지 원리를 계산 예시로 정리합니다."
 summary: "집수리비가 세금으로 돌아오려면 자본적지출에 해당하고 적격증빙이 남아 있어야 합니다. 도배·장판은 증빙이 있어도 인정되지 않고, 새시·확장·보일러 교체는 세율만큼 양도세가 줄어듭니다."
 date: 2026-10-29T14:16:34+09:00
-lastmod: 2026-08-11
+lastmod: 2026-10-29
 draft: false
 categories: ["최신 정보"]
 tags: ["비용·견적", "정부지원"]
@@ -178,6 +178,17 @@ disclaimer_type: "financial_info"
 금액의 크기가 아니라 그 공사가 자산의 내용연수를 늘리거나 가치를 실질적으로 높였는지를 기준으로 판단합니다. 국세청은 이 정의를 명확히 두고 있으며, 새시 교체나 확장처럼 없던 기능·면적을 더한 공사는 자본적지출, 낡은 것을 같은 수준으로 되돌리는 수리는 수익적지출로 봅니다.
 
 > 본 글은 일반적인 정보 제공을 목적으로 하며, 특정 금융상품의 권유나 투자·대출 자문이 아닙니다. 개별 사안은 반드시 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 증빙 놓쳤어도, 양도세 5년 내 돌려받는 법](https://plainpedia.com/homesense/posts/capital-gains-reassessment-claim/)
+- [집수리 보조금 vs 세액공제 vs 저리대출, 뭐가 이득](https://plainpedia.com/homesense/posts/home-repair-aid-compare/)
+- [새시는 되고 도배는 안 되는 양도세 필요경비 기준](https://plainpedia.com/homesense/posts/interior-transfer-tax-expense/)
+- [집수리 전 건축 규제, 꼭 확인할 허가 기준 5가지](https://plainpedia.com/homesense/posts/home-repair-permit-rules/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

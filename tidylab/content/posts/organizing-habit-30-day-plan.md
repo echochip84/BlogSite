@@ -134,6 +134,17 @@ disclaimer_type: "none"
 
 권하지 않습니다. 여러 정리 행동을 동시에 시작하면 의지력에 의존하게 되어 대부분 3일을 넘기지 못합니다. 2분 안에 끝나는 행동 하나를 먼저 앵커로 고정하고 매주 하나씩 늘리는 방식이 자동성 정착에 훨씬 유리합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [이사 전 정리 체크리스트, 버릴 물건 9곳 점검](https://plainpedia.com/tidylab/posts/moving-declutter-checklist/)
+- [주말 2시간 정리 플랜, 초보용 순서 체크리스트](https://plainpedia.com/tidylab/posts/weekend-2hour-tidy-plan/)
+- [수납용품 사기 전, 집에 있는 걸로 하는 체크리스트](https://plainpedia.com/tidylab/posts/declutter-before-buying-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [How are habits formed: Modelling habit formation in the real world](https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674) — European Journal of Social Psychology (Lally et al., 2010)

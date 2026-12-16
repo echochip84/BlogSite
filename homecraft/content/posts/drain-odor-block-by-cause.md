@@ -4,7 +4,7 @@ slug: "drain-odor-block-by-cause"
 description: "하수구 냄새는 락스로 덮는다고 사라지지 않습니다. 봉수 마름, 배관 관통부 틈, 트랩 없는 배수구라는 세 가지 원인을 진단 신호로 구분하고, KDS 봉수 깊이 기준과 실리콘 트랩 비용까지 원인별로 차단하는 순서를 공식 자료로 정리했습니다."
 summary: "하수구 냄새의 원인은 봉수(트랩의 고인 물) 증발, 배관 관통부·연결부 실리콘 틈, 트랩 없는 배수구 세 가지로 좁혀집니다. 냄새가 언제 세지는지로 원인을 먼저 가려낸 뒤 물 붓기·실링 재시공·방취트랩으로 원인에 맞게 막아야 재발하지 않습니다."
 date: 2026-07-25T11:01:27+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-25
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -120,6 +120,17 @@ disclaimer_type: "none"
 
 **Q. 세대에서 손봤는데도 냄새가 남으면 하자로 볼 수 있나요?**
 신축 공동주택에서 배수구 악취·역류가 반복되면 국토교통부 「공동주택 하자판정기준」상 하자 판정 대상이 될 수 있습니다. 세대 내 봉수·실링을 조치했는데도 공용 배관·통기 문제로 냄새가 남으면 관리사무소와 시공사에 하자보수를 요청하는 절차를 검토합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- [새집 냄새 정체, 포름알데히드·VOC 발생 원인과 줄이는 원칙 3가지](https://plainpedia.com/homecraft/posts/new-home-formaldehyde-voc-cause/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

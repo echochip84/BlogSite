@@ -4,7 +4,7 @@ slug: "interior-estimate-checklist"
 description: "인테리어 견적서를 받으면 총액부터 보게 되지만, 부가세 포함 여부와 항목 명시 상태를 먼저 확인해야 손해를 막습니다. 견적서 체크리스트 5가지와 30평 기준 실제 계산 예시로 정리했습니다."
 summary: "인테리어 견적서에서 먼저 볼 것은 총액이 아니라 부가세·항목·자재·대금 조건입니다. 받자마자 점검할 5가지를 순서대로 정리했습니다."
 date: 2026-07-28T22:13:11+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-28
 draft: false
 categories: ["업체 견적"]
 tags: ["비용·견적", "인테리어기초"]
@@ -145,6 +145,17 @@ disclaimer_type: "legal_info"
 
 **Q. 대금은 어떤 비율로 나눠 내는 것이 안전한가요?**
 계약금 10퍼센트 안팎, 착수금 30~40퍼센트, 중도금, 잔금으로 나누는 방식이 표준에 가깝습니다. 계약 직후 절반 이상을 선지급해 달라는 요구는 자금난 신호일 수 있으므로 지급 시점을 공정 진척에 맞춰 재조정하는 것이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [평당 단가 낮으면 저렴할까? 포함 범위 따져야 하는 이유](https://plainpedia.com/homesense/posts/per-pyeong-price-comparison-pitfall/)
+- [인테리어 업체 검증, 계약 전 확인할 5가지](https://plainpedia.com/homesense/posts/verify-interior-contractor/)
+- [인테리어 표준계약서, 서명 전 확인할 조항 5가지](https://plainpedia.com/homesense/posts/standard-contract-clauses-check/)
+- [준공 후 정산 전, 잔금 치르기 전 확인할 6가지](https://plainpedia.com/homesense/posts/interior-final-payment-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

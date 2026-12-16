@@ -4,7 +4,7 @@ slug: "youth-moving-cost-subsidy"
 description: "이사비 지원은 전세·수급자만 된다는 오해와 달리, 월세 청년도 소득과 거래금액 요건만 맞으면 신청할 수 있습니다. 서울시 청년 이사비·중개보수 지원의 자격 요건과 중개보수 요율 계산, 40만 원을 실비로 채우는 청구 순서를 공식 공고 기준으로 정리했습니다."
 summary: "서울시 청년 이사비·중개보수 지원은 월세로 사는 무주택 청년도 소득·거래금액 요건만 맞으면 신청 대상입니다. 중개보수와 이사비 실비를 합쳐 최대 40만 원을 계좌로 돌려받으며, 선착순이 아니라 소득이 낮은 순으로 선정합니다."
 date: 2026-11-28T03:21:32+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-28
 draft: false
 categories: ["이사 준비 체크"]
 tags: ["방구하기·이사", "자취기초"]
@@ -163,6 +163,17 @@ disclaimer_type: "none"
 
 **신청하면 언제 돈을 받나요?**
 지원금은 선정과 증빙 심사를 거쳐 개인별 계좌로 입금됩니다. 미리 받는 방식이 아니라 실제 지출을 증빙한 뒤 정산해 지급하는 구조이므로, 이사와 계약 단계에서 영수증을 빠짐없이 모아 두는 것이 지급 지연을 막는 방법입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 이사 비용, 30만원 아끼는 절약 포인트 6가지](https://plainpedia.com/soloroom/posts/studio-moving-cost-save/)
+- [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
+- [이사 인터넷, 해지하면 위약금 이전하면 0원인 기준](https://plainpedia.com/soloroom/posts/moving-internet-transfer-fee/)
+- [퇴거 보증금 안 주는 집주인, 돌려받는 절차 5단계](https://plainpedia.com/soloroom/posts/deposit-return-legal-steps/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

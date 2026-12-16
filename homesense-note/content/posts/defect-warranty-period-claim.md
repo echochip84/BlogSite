@@ -4,7 +4,7 @@ slug: "defect-warranty-period-claim"
 description: "공동주택 하자는 발견 즉시 신고해야 인정되는 것이 아니라, 공종별 담보기간 안에 청구했는지가 인정 여부를 가릅니다. 2·3·5·10년 기간 구분과 청구 절차, 기간 만료 전 권리 보전 방법을 공식 기준으로 정리했습니다."
 summary: "공동주택 하자보수는 발견 시점이 아니라 공종별 담보기간 안에 서면으로 청구했는지가 인정 여부를 가릅니다. 기간이 지나면 수리비 부담이 입주민에게 넘어오므로, 종료 전 서면 청구로 권리를 보전하는 것이 핵심입니다."
 date: 2026-07-16T09:19:16+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-16
 draft: false
 categories: ["하자 대응"]
 tags: ["인테리어기초", "정부지원", "하자보수"]
@@ -194,6 +194,18 @@ disclaimer_type: "legal_info"
 
 **Q. 담보기간이 지나면 하자보수는 완전히 못 받나요?**
 담보기간 안에 서면 등으로 청구해 권리행사를 해 두었다면, 그 권리는 기간 만료 뒤에도 소멸시효(만료일로부터 5년) 안에서 유지됩니다. 아무 조치 없이 기간만 넘기면 보수 의무가 사라집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 책임 기간, 공정마다 다른 이유 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-by-trade/)
+- [바닥 타일 들뜸, 원인 갈리는 기준과 대응 3단계](https://plainpedia.com/homesense/posts/floor-tile-lifting-causes/)
+- [벽에 금 가면 위험할까? 균열 폭 기준 3가지로 구분](https://plainpedia.com/homesense/posts/wall-crack-danger-level-check/)
+- [결로 원인 3가지, 근본적으로 해결하는 법](https://plainpedia.com/homesense/posts/condensation-causes-root-solution/)
+- [화장실 냄새 역류, 원인별 해결 순서 3단계](https://plainpedia.com/homesense/posts/bathroom-odor-backflow-fix/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

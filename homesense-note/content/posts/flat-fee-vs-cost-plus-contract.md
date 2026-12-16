@@ -232,3 +232,14 @@ disclaimer_type: "none"
 - [홈 인테리어 소비자문제 조사](https://www.kca.go.kr/smartconsumer/board/download.do?menukey=7301&fno=10033944&bid=00000146&did=1003311738) — 한국소비자원
 - [용역 중개 플랫폼 소비자 피해 실태조사](https://marketin.edaily.co.kr/News/ReadE?newsId=01823686642230256) — 한국소비자원·이데일리
 - [인테리어 계약서 작성 시 주의사항 10가지](https://www.qplace.kr/guide/13%ED%8E%B8-%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4-%EA%B3%84%EC%95%BD%EC%84%9C-%EC%9E%91%EC%84%B1%EC%8B%9C-10%EA%B0%80%EC%A7%80-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD) — 큐플레이스
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [인테리어 플랫폼 vs 직접 계약, 수수료로 갈리는 차이](https://plainpedia.com/homesense/posts/platform-vs-direct-interior-contract/)
+- [분리발주 vs 일괄도급, 30평대에서 갈리는 선택](https://plainpedia.com/homesense/posts/split-order-vs-turnkey/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

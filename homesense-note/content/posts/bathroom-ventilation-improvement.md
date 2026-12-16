@@ -140,6 +140,17 @@ disclaimer_type: "none"
 
 평균 교체 주기는 7~10년으로 봅니다. 소음이 커지거나, 켜도 휴지가 흡입되지 않거나, 결로·곰팡이가 다시 생기면 풍량이 떨어졌다는 신호이므로 주기와 무관하게 점검하는 것이 좋습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 분리형 구조, 만드는 방법 3가지](https://plainpedia.com/homesense/posts/studio-room-divider-methods/)
+- [다용도실 인테리어, 공간 활용법 3가지](https://plainpedia.com/homesense/posts/utility-room-space-ideas/)
+- [좁은 거실, 넓어 보이게 만드는 배치 3가지](https://plainpedia.com/homesense/posts/narrow-living-room-layout-tips/)
+- [채광 부족한 방, 밝게 만드는 방법 4가지](https://plainpedia.com/homesense/posts/brighten-dark-room-lighting/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [건축물의 설비기준 등에 관한 규칙 제11조(공동주택 및 다중이용시설의 환기설비기준 등)](https://www.law.go.kr/lsLinkProc.do?ancYd=20161207&lsClsCd=L&lsNm=%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%9D%98%EC%84%A4%EB%B9%84%EA%B8%B0%EC%A4%80%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99&lsId=2021897&joNo=001100002&mode=4) — 국가법령정보센터

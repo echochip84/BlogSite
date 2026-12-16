@@ -4,7 +4,7 @@ slug: "home-odor-removal-by-cause"
 description: "환기와 방향제로도 사라지지 않는 집안 냄새는 대개 발생원과 표면 흡착이 원인입니다. 곰팡이·하수·섬유·기름 냄새를 성질별로 진단하고, 향으로 덮기 전에 발생원부터 잡는 공간·원인별 탈취 순서 5단계를 공식 자료로 정리했습니다."
 summary: "집안 냄새가 환기로 안 빠지는 이유는 냄새 분자가 섬유·벽지 같은 다공성 표면에 흡착돼 계속 재방출되기 때문입니다. 향으로 덮기 전에 발생원 제거, 표면 세척, 습도·봉수 차단, 흡착제 배치, 환기의 순서로 접근해야 냄새가 다시 올라오지 않습니다."
 date: 2026-07-23T08:31:53+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-23
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -195,6 +195,18 @@ disclaimer_type: "none"
 
 **오래된 카펫이나 소파 냄새는 세척과 교체 중 무엇이 나은가요?**
 냄새가 표면에만 배었다면 전문 스팀 세척으로 상당 부분 회복되지만, 습기와 냄새가 속심까지 수년간 배었다면 세척을 반복해도 재발합니다. 세척 비용이 교체가의 절반을 넘고 두세 번 반복해도 재발한다면 교체가 더 경제적일 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- [옷장·신발장 퀴퀴한 냄새, 습기 원인부터 잡는 탈취 순서 4단계](https://plainpedia.com/homecraft/posts/closet-shoe-odor-humidity/)
+- [하수구 냄새가 올라오는 집, 트랩 건조·배관 틈 원인별 차단법 3가지](https://plainpedia.com/homecraft/posts/drain-odor-block-by-cause/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

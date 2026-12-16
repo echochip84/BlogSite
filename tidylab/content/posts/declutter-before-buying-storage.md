@@ -4,7 +4,7 @@ slug: "declutter-before-buying-storage"
 description: "정리하려면 수납용품부터 사야 한다는 생각은 오히려 물건을 늘립니다. 집에 있는 상자·바구니로 7일 검증하고, 구매는 분류 뒤로 미루는 비용 절약 체크리스트를 정리했습니다."
 summary: "수납용품은 정리의 시작이 아니라 마지막 단계입니다. 먼저 비우고 치수를 잰 뒤, 집에 있는 물건으로 7일 대체해 보고도 부족할 때만 구매하세요."
 date: 2026-12-07T03:08:28+09:00
-lastmod: 2026-11-09
+lastmod: 2026-12-07
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["수납용품", "정리기초"]
@@ -126,6 +126,17 @@ disclaimer_type: "none"
 
 **Q. 수납용품은 아예 사면 안 되나요?**
 그렇지 않습니다. 남길 물건을 다 꺼내 분류하고, 둘 자리의 가로·세로·높이를 재고, 집에 있는 상자로 7일 써 봐도 부족했다면 그때는 정확한 치수에 맞춰 구매하는 것이 맞습니다. 금지가 아니라 순서의 문제입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [버리기 먼저 vs 수납 먼저, 순서 바꾸면 결과가 갈린다](https://plainpedia.com/tidylab/posts/declutter-before-storage-order/)
+- [정리 대행 vs 셀프 정리, 어떤 집에 맞을까](https://plainpedia.com/tidylab/posts/organizing-service-vs-self/)
+- [이사 전 정리 체크리스트, 버릴 물건 9곳 점검](https://plainpedia.com/tidylab/posts/moving-declutter-checklist/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

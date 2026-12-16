@@ -4,7 +4,7 @@ slug: "laundry-smell-causes-fix"
 description: "빨래 냄새 원인 해결의 핵심은 세제 추가가 아닙니다. 세탁조·세제 잔류·건조 지연·저온 세탁 4가지를 냄새 시점으로 역추적해 순서대로 잡는 진단법을 수치와 사례로 정리했습니다."
 summary: "빨래에서 나는 쉰내는 세제가 부족해서가 아니라 섬유에 남은 유기물을 세균이 분해하며 생기는 대사물질 때문입니다. 세탁조·세제 잔류·건조 지연·저온 세탁 네 가지를 냄새가 나는 시점으로 역추적하면 해결 순서가 잡힙니다."
 date: 2026-12-03T02:45:05+09:00
-lastmod: 2026-07-19
+lastmod: 2026-12-03
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림", "세탁관리"]
@@ -147,6 +147,17 @@ disclaimer_type: "none"
 
 **Q. 섬유유연제를 많이 쓰면 냄새를 덮을 수 있지 않나요?**
 향으로 잠시 덮을 수는 있어도 원인은 그대로 남습니다. 유연제를 과하게 쓰면 잔류물이 섬유에 남아 오히려 냄새 물질을 붙잡아 둘 수 있습니다. 냄새 해결은 향 추가가 아니라 먹이(유기물·잔류물)와 수분을 줄이는 방향이어야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- [면·합성·울·린넨, 소재별 세탁 온도와 세제가 다른 이유](https://plainpedia.com/homecraft/posts/fabric-care-wash-temperature/)
+- [세탁기 냄새, 원인 3가지와 냄새 유형별 해결 순서](https://plainpedia.com/homecraft/posts/washing-machine-odor-by-type/)
+- [곰팡이 제거 후 재발하는 집, 원인은 환기가 아닐 수 있다](https://plainpedia.com/homecraft/posts/mold-recurrence-root-cause/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

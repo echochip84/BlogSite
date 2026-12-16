@@ -177,3 +177,15 @@ disclaimer_type: "none"
 - 홈 인테리어 소비자문제 조사 — 한국소비자원
 - 가정집 인테리어 평균 비용과 방별 비용 분배 기준 — 업계 시공 사례 종합
 - 인테리어 비용 절약 팁과 숨은 비용 사례 — 업계 시공 사례 종합
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- [인테리어 예산, 견적서 금액만 믿으면 놓치는 항목 5가지](https://plainpedia.com/homesense/posts/interior-budget-items-checklist-basics/)
+- [인테리어 A/S 기간, 계약 전 확인할 보증 범위 3가지](https://plainpedia.com/homesense/posts/interior-as-warranty-basics/)
+- [친환경 자재 등급 표시, 헷갈리는 기호 3가지 읽는 법](https://plainpedia.com/homesense/posts/eco-friendly-material-grade-basics/)
+- [집수리 계약서, 서명 전 반드시 볼 조항 5가지](https://plainpedia.com/homesense/posts/repair-contract-clause-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

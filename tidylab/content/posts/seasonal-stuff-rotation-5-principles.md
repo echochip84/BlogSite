@@ -223,3 +223,15 @@ Q. 장마철에 옷장 안 습기가 걱정되는데 제습제만으로 충분�
 - [Capsule wardrobes: sustainability, stress reduction & self-expression](https://www.acloset.app/magazine/the-science-of-capsule-wardrobes-sustainability-stress-red/) — aCloset(Bardey et al. 2022 인용)
 
 최종 확인일: 이 글 최종 확인일 기준
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [겨울 이불·패딩 보관, 부피 줄여 넣는 법](https://plainpedia.com/tidylab/posts/down-bedding-storage-compression/)
+- [선풍기·히터 보관, 고장 없이 넣어두는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-care/)
+- [김장·제철식품 몰릴 때 냉장고 자리 만드는 법](https://plainpedia.com/tidylab/posts/kimjang-fridge-space-reset/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

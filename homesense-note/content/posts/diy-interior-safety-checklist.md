@@ -4,7 +4,7 @@ slug: "diy-interior-safety-checklist"
 description: "셀프 인테리어 안전 체크리스트를 사다리·전기·유해물질·전동공구 5개 영역으로 정리했습니다. 공식 통계와 보호구 비용 계산까지 담아, 작업 시작 전 딱 10분으로 큰 사고를 줄이는 기준을 알려드립니다."
 summary: "셀프 시공 사고의 대부분은 실력이 아니라 준비 부족에서 나옵니다. 사다리·보호구·전기·유해물질·전동공구 5가지를 시작 전에 확인하면 다치는 경우의 상당수를 미리 걷어낼 수 있습니다."
 date: 2026-07-21T09:09:28+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-21
 draft: false
 categories: ["입문 교실"]
 tags: ["셀프수리", "하자보수", "인테리어기초"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 **Q. 안전 장비를 다 갖추기 부담스러운데, 우선순위가 있을까요?**
 
 가장 먼저 보안경과 작업에 맞는 마스크, 그리고 안정적인 사다리를 갖추시길 권합니다. 눈 손상과 추락, 호흡기 노출은 흔하면서도 후유증이 큰 사고이기 때문입니다. 회전공구를 쓰지 않는 작업이라면 나머지는 그다음에 채워도 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 업체 연락 두절, 대응 순서 4단계](https://plainpedia.com/homesense/posts/contractor-disappearance-response-steps/)
+- [인테리어 업체 미팅 전, 준비 안 하면 손해 보는 5가지](https://plainpedia.com/homesense/posts/interior-meeting-prep-checklist/)
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

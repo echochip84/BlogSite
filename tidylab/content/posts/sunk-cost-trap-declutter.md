@@ -174,3 +174,14 @@ B씨 부부는 작년에 실내자전거를 45만 원에 샀습니다. 두 달 �
 - [매몰 비용의 오류를 피하는 방법](https://www.hbrkorea.com/article/view/atype/di/category_id/1_1/article_no/464) — 하버드비즈니스리뷰 코리아
 
 이 글의 최종 확인일: 2026년 7월 11일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

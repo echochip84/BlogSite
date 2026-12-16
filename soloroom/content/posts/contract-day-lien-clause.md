@@ -4,7 +4,7 @@ slug: "contract-day-lien-clause"
 description: "원룸 계약 당일 대항력 특약이 없으면 잔금 다음 날까지의 하루 시차를 노린 근저당 사기에 보증금이 후순위로 밀립니다. 특약이 막는 것과 막지 못하는 것을 판례·배당 계산으로 나눠 정리했습니다."
 summary: "계약서에 도장을 찍어도 대항력은 잔금 다음 날 0시에야 생기고, 그 하루 시차에 임대인이 근저당을 걸면 보증금이 후순위로 밀립니다. 이를 막는 특약 2줄과 그 특약조차 못 막는 부분까지 짚습니다."
 date: 2026-11-10T09:29:57+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-10
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["자취기초", "안전·사기예방"]
@@ -145,6 +145,17 @@ disclaimer_type: "legal_info"
 임대인이 체납한 당해세는 등기부에 드러나지 않으면서도 경매 배당에서 임차인보다 앞설 수 있기 때문입니다. 보증금이 1천만 원을 넘으면 임대차 시작일까지 임대인 동의 없이 세무서에서 미납국세를 열람할 수 있으니, 특약과 열람을 함께 활용하시기 바랍니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전입신고·확정일자 차이, 이 순서 3단계면 안전](https://plainpedia.com/soloroom/posts/move-in-report-fixed-date-order/)
+- [원룸 계약 전 확인 체크리스트, 사기 막는 8가지](https://plainpedia.com/soloroom/posts/rental-contract-checklist/)
+- [임대인 신분 확인, 대리인 계약 사기 막는 법 3가지](https://plainpedia.com/soloroom/posts/landlord-identity-proxy-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

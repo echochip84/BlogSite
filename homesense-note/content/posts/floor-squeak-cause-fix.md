@@ -4,7 +4,7 @@ slug: "floor-squeak-cause-fix"
 description: "마루에서 나는 삐걱 소리는 완충재·접착 불량·습도 팽창 세 원인으로 갈립니다. 국토부 하자판정기준과 전국 하자 데이터를 근거로 마루 삐걱거림 원인을 진단하고, 셀프 보수·하자보수 청구·환경 관리 중 무엇이 맞는지 대응법을 정리했습니다."
 summary: "마루 삐걱거림은 집이 오래돼서가 아니라 완충재·바닥 단차, 접착 불량, 습도에 의한 팽창·수축 세 가지 중 하나에서 시작됩니다. 소리가 나는 위치와 시점을 보면 셀프 보수로 끝낼지, 담보기간 안에 하자보수를 청구할지가 갈립니다."
 date: 2026-07-30T07:06:58+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-30
 draft: false
 categories: ["하자 대응"]
 tags: ["자재선택", "하자보수"]
@@ -165,6 +165,17 @@ disclaimer_type: "legal_info"
 
 **Q. 겨울마다 삐걱 소리가 심해지는 건 왜 그런가요?**
 난방을 켜면 실내가 건조해져 목재가 수분을 내보내고 수축하기 때문입니다. 판재 사이 틈이 벌어지며 마찰음이 커지는 것으로, 실내 습도를 40~60%로 유지하면 계절성 소음을 상당히 줄일 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [바닥 타일 들뜸, 원인 갈리는 기준과 대응 3단계](https://plainpedia.com/homesense/posts/floor-tile-lifting-causes/)
+- [결로 원인 3가지, 근본적으로 해결하는 법](https://plainpedia.com/homesense/posts/condensation-causes-root-solution/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "electric-mat-storage-safe"
 description: "봄에 접어 넣은 전기장판·온수매트가 다음 겨울 화재의 씨앗이 됩니다. 소방청 통계로 본 위험과 두루마리 보관·조절기 분리 원칙, 봄철 자가진단법까지 정리했습니다."
 summary: "전기장판과 온수매트는 접어서 보관하면 열선이 손상돼 국소 과열과 화재로 이어집니다. 두루마리로 말아 세워 보관하고 조절기를 분리하는 것이 핵심입니다."
 date: 2026-10-31T09:29:08+09:00
-lastmod: 2026-08-13
+lastmod: 2026-10-31
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "수납용품", "습기관리"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 
 **Q. 보관 장소는 어디가 좋나요?**
 직사광선과 습기가 없는 실내가 좋습니다. 베란다·창고처럼 온도차가 크고 습한 곳은 결로와 곰팡이를 부릅니다. 두루마리로 말아 세워 두고 제습제를 함께 넣으면 습기 관리에 도움이 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [제습기·가습기 비수기 보관, 곰팡이 냄새 막는 관리](https://plainpedia.com/tidylab/posts/dehumidifier-humidifier-storage-care/)
+- [계절가전 보관 기초, 다음 해 바로 쓰는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-basics/)
+- [겨울 이불·패딩 보관, 부피 줄여 넣는 법](https://plainpedia.com/tidylab/posts/down-bedding-storage-compression/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 확인일
 

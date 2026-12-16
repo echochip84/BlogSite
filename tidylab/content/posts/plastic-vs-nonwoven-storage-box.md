@@ -154,6 +154,17 @@ PP 자체는 수분을 거의 흡수하지 않는 소수성 물질입니다. 한
 **부직포 수납함은 물세탁이 되나요?**
 대부분 스펀본드 부직포는 접착·압착으로 형태를 잡기 때문에 물세탁이나 강한 마찰에 약합니다. 젖은 행주로 겉면을 닦는 정도가 안전하며, 완전히 젖으면 형태가 무너지고 마르는 과정에서 곰팡이가 생길 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [소재별 수납함 차이, PP·부직포·스틸 기초](https://plainpedia.com/tidylab/posts/storage-box-material-types/)
+- [다이소 vs 브랜드 수납함, 가격값 하는 기준](https://plainpedia.com/tidylab/posts/daiso-vs-brand-storage-box/)
+- [수납함 샀는데 안 맞는 집, 실패 줄이는 법](https://plainpedia.com/tidylab/posts/storage-box-fit-mistakes/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 확인일
 
 - [곰팡이에 대해 꼭 알아두어야 할 10가지](https://www.epa.gov/lep/gompangie-daehae-kkog-aladueoya-hal-10gaji) — 미국 환경보호청(US EPA)

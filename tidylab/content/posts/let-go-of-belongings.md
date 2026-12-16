@@ -150,6 +150,17 @@ disclaimer_type: "none"
 **선물 받은 물건을 버리면 죄책감이 드는데 어떻게 놓아주나요?**
 선물의 역할은 받은 순간의 마음을 전한 것으로 이미 끝났다고 보면 죄책감이 줄어듭니다. 물건에 짧게 감사를 표하고 보내는 종결 의식은 관계가 아니라 물건과 작별하는 절차입니다. 팔기보다 기부·나눔으로 보내면 심리적으로 훨씬 수월합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- [못 버리는 심리 4가지, 감정별 놓아주는 법](https://plainpedia.com/tidylab/posts/cant-declutter-psychology/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [Keeping the Memory but Not the Possession: Memory Preservation Mitigates Identity Loss from Product Disposition](https://journals.sagepub.com/doi/abs/10.1509/jm.16.0311) — Journal of Marketing (Winterich·Reczek·Irwin, 2017)

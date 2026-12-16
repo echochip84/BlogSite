@@ -4,7 +4,7 @@ slug: "hanger-vs-built-in-closet"
 description: "전세 2년 거주자가 붙박이장 견적 500만 원과 무타공 행거 사이에서 어떻게 결정했는지, 원상복구 부담과 실제 비용을 따라가며 정리한 선택 기준입니다."
 summary: "전셋집 옷 수납은 초기 가격이 아니라 원상복구 부담과 이사 시 재활용까지 합친 총비용으로 판단해야 합니다. 거주 기간·벽 상태·옷 구성 세 가지로 행거와 붙박이장이 갈립니다."
 date: 2026-08-12T11:57:27+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-12
 draft: false
 categories: ["옷장 정리실"]
 tags: ["공간활용", "수납용품", "옷장정리"]
@@ -134,6 +134,17 @@ disclaimer_type: "legal_info"
 이미 붙박이장이 갖춰진 집을 골랐다면 추가 비용 없이 수납력을 얻으므로 당연히 유리합니다. 문제는 없는 집에 새로 시공하는 경우인데, 2년 거주라면 수백만 원의 시공비와 원상복구 부담을 2년에 나눠 부담하는 셈이라 회수가 어렵습니다. 거주 기간이 짧을수록 이동·재활용이 되는 행거 쪽으로 기웁니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [행거 vs 서랍장, 원룸 옷 수납엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/clothes-rack-vs-drawer/)
+- [압축팩 vs 수납상자, 계절옷 보관 비교](https://plainpedia.com/tidylab/posts/seasonal-clothes-storage-compare/)
+- [옷 압축팩 vs 부직포 커버, 패딩엔 답이 갈린다](https://plainpedia.com/tidylab/posts/compression-bag-vs-cover/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

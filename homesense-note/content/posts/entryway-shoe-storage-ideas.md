@@ -4,7 +4,7 @@ slug: "entryway-shoe-storage-ideas"
 description: "현관 신발 수납 부족은 신발 개수보다 신발장 데드스페이스가 원인인 경우가 많습니다. 내부 재구성·틈새 신발장·수직 활용·순환 보관 4단계와 실제 수납 켤레 계산법을 비용과 함께 정리했습니다."
 summary: "현관 수납 부족은 신발이 많아서가 아니라 신발장 빈 공간을 못 써서 생기는 경우가 많습니다. 돈이 덜 드는 순서대로 내부 재구성→틈새 신발장→수직 활용→순환 보관 4단계를 적용하는 것이 핵심입니다."
 date: 2026-08-07T11:40:33+09:00
-lastmod: 2026-07-21
+lastmod: 2026-08-07
 draft: false
 categories: ["공간 인테리어"]
 tags: ["공간인테리어"]
@@ -156,6 +156,17 @@ disclaimer_type: "none"
 **Q. 임대라 벽에 못을 박기 어렵습니다. 수직 공간을 쓸 방법이 있나요?**
 
 문 상단에 거는 오버도어 후크형 걸이, 접이식 슈즈랙, 무타공 부착식 선반처럼 벽을 훼손하지 않는 제품이 있습니다. 퇴거 시 원상복구 부담이 없는 무타공·거치식 위주로 고르면 임대 주택에서도 수직 공간을 안전하게 쓸 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 수납 부족, 해결하는 아이디어 4가지](https://plainpedia.com/homesense/posts/kitchen-storage-shortage-ideas/)
+- [채광 부족한 방, 밝게 만드는 방법 4가지](https://plainpedia.com/homesense/posts/brighten-dark-room-lighting/)
+- [부모님 집 안전 인테리어, 필수 계획 4가지](https://plainpedia.com/homesense/posts/parents-home-safety-plan/)
+- [작은 방 옷장 공간 부족, 해결법 3가지](https://plainpedia.com/homesense/posts/small-room-closet-space-fix/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

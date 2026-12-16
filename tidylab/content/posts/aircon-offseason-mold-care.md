@@ -4,7 +4,7 @@ slug: "aircon-offseason-mold-care"
 description: "여름이 지나 에어컨을 그냥 꺼두면 열교환기에 남은 결로수 때문에 곰팡이와 비린 냄새가 겨우내 쌓입니다. 에어컨 비수기 관리의 핵심인 송풍 건조 시간, 커버를 씌워도 되는 조건, 방치했다 봄에 부담하는 분해청소 비용까지 공식 기준과 시세로 정리했습니다."
 summary: "에어컨은 냉방을 멈추는 순간 내부에 결로수가 남기 때문에, 비수기에 그냥 꺼두면 곰팡이와 냄새가 자랍니다. 전원을 끄기 전 송풍으로 내부를 말리고 통기성 커버로 덮는 것만으로 이듬해 분해청소 비용을 아낄 수 있습니다."
 date: 2026-08-13T13:16:37+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-13
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -132,6 +132,17 @@ disclaimer_type: "none"
 **겨울에 방치한 에어컨은 봄에 어떻게 되나요?**
 
 필터와 열교환기에 곰팡이·먼지가 굳으면 첫 가동 때 비린 냄새와 포자가 실내로 퍼집니다. 자가 세척으로 해결이 안 되면 분해청소를 맡겨야 하는데, 시세상 벽걸이 7만 원 안팎, 스탠드 13만 원 안팎의 비용이 듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [제습기·가습기 비수기 보관, 곰팡이 냄새 막는 관리](https://plainpedia.com/tidylab/posts/dehumidifier-humidifier-storage-care/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [선풍기·히터 보관, 고장 없이 넣어두는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-care/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

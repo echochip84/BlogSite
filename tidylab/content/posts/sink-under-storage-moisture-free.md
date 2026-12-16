@@ -184,3 +184,14 @@ disclaimer_type: "none"
 - [배관 보온재의 에너지 절약 효과와 실용 가이드](https://sulbimall.com/article/%EB%B8%94%EB%A1%9C%EA%B7%B8/1002/1023/) — 설비몰
 
 이 글의 최종 확인일: 2026년 7월 10일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [상부장 손 안 닿는 높이, 안전하게 쓰는 법](https://plainpedia.com/tidylab/posts/upper-cabinet-top-shelf-storage/)
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [주방 골든존 배치, 매일 쓰는 것부터 손닿는 높이로](https://plainpedia.com/tidylab/posts/kitchen-golden-zone-layout/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

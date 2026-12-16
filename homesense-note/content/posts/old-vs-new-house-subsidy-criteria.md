@@ -191,3 +191,14 @@ disclaimer_type: "financial_info"
 이 글의 최종 확인일: 2026년 7월 11일
 
 > 본 글은 일반적인 정보 제공을 목적으로 하며, 특정 금융상품의 권유나 투자·대출 자문이 아닙니다. 개별 사안은 반드시 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [집수리 지원금, 10년 안 된 집도 받을 수 있을까? 대상 조건 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-eligibility/)
+- [단열 지원사업, 신청 방법과 대상 조건 3가지](https://plainpedia.com/homesense/posts/insulation-support-apply-guide/)
+- [집수리 보조금 vs 세액공제 vs 저리대출, 뭐가 이득](https://plainpedia.com/homesense/posts/home-repair-aid-compare/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

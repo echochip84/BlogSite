@@ -4,7 +4,7 @@ slug: "solo-appliance-capacity-guide"
 description: "1인 가구 첫 가전, 클수록 좋다는 통념부터 버려야 돈이 남습니다. 냉장고 용량과 세탁기 kg, 효율등급, 전기요금 환산법, 으뜸효율 환급까지 4가지 기준으로 낭비 없이 고르는 방법을 정리했습니다."
 summary: "1인 가구 첫 가전은 용량·효율등급·전기료 환산·구매채널 4가지 기준으로 '내 생활 크기'에 맞춰야 합니다. 과용량·과등급 가전은 전기료와 설치 자리, 초기 예산을 동시에 낭비합니다."
 date: 2026-11-07T11:44:18+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-07
 draft: false
 categories: ["자취 가전 선택"]
 tags: ["자취가전", "생활비·예산"]
@@ -170,6 +170,17 @@ disclaimer_type: "none"
 
 **으뜸효율 환급은 자취생도 받을 수 있나요?**
 만 19세 이상 국내 거주자면 소득 제한 없이 대상입니다. 1등급 제품 구매액의 10%를 개인 누적 최대 30만 원까지 환급하며, 구매일로부터 60일 이내에 한전 에너지마켓플레이스에서 신청해야 합니다. 예산 소진 시 조기 마감될 수 있어 확인일 기준 접수 여부를 먼저 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [에너지효율등급 1등급, 5등급과 전기료 얼마나 차이날까](https://plainpedia.com/soloroom/posts/energy-grade-power-bill/)
+- [에어프라이어 vs 전자레인지, 원룸에 뭐가 먼저일까](https://plainpedia.com/soloroom/posts/airfryer-vs-microwave-studio/)
+- [으뜸효율 가전 환급, 1등급 사고 10% 돌려받기](https://plainpedia.com/soloroom/posts/high-efficiency-appliance-rebate/)
+- [10년 넘은 자취 가전, 수리와 교체 갈림 기준](https://plainpedia.com/soloroom/posts/appliance-repair-vs-replace/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

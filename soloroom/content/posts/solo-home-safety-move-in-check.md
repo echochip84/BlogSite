@@ -4,7 +4,7 @@ slug: "solo-home-safety-move-in-check"
 description: "혼자 사는 집 안전은 건물이 새것인지가 아니라 화재경보기·누전차단기·가스 차단 같은 설비 유무에서 갈립니다. 입주 첫날 30분이면 끝나는 9가지 점검과 비용을 소방청·서울시 공식 기준으로 정리했습니다."
 summary: "혼자 사는 집 안전의 갈림길은 건물 연식이 아니라 화재·전기·가스·방범 설비가 실제로 갖춰졌는지입니다. 입주 첫날 확인할 9가지를 소방청·법령 기준과 비용까지 함께 짚습니다."
 date: 2026-12-07T04:27:27+09:00
-lastmod: 2026-07-16
+lastmod: 2026-12-07
 draft: false
 categories: ["원룸 안전 점검"]
 tags: ["자취기초", "안전·사기예방", "방구하기·이사"]
@@ -188,6 +188,17 @@ disclaimer_type: "none"
 **혼자 살다가 위급 상황이 생기면 어디에 연락해야 할까요?**
 
 화재·가스 누출·부상은 119, 침입·범죄 위협은 112가 우선입니다. 여기에 집주인·관리실과 도시가스 지역센터 번호를 붙여 두고, 서울 거주자라면 안심친구 기능으로 지인에게 위치가 전송되도록 설정해 두면 대응이 빨라집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [여성 1인가구 방범, 원룸에서 갖출 7가지](https://plainpedia.com/soloroom/posts/solo-woman-home-security/)
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [좁은 원룸 넓어 보이는 법, 6평을 12평처럼 쓰기](https://plainpedia.com/soloroom/posts/small-studio-look-bigger/)
+- [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

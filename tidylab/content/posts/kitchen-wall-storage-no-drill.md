@@ -154,3 +154,14 @@ disclaimer_type: "none"
 - [주택임대차 — 당사자의 권리·의무](https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=629&ccfNo=4&cciNo=2&cnpClsNo=1) — 찾기쉬운 생활법령정보
 
 최종 확인일: 2026-07-09
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [냄비 걸이 vs 서랍 수납, 좁은 주방 선택 기준](https://plainpedia.com/tidylab/posts/pot-rack-vs-drawer-storage/)
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [냄비·프라이팬 세워 꽂기, 겹쳐 쌓으면 안 되는 이유](https://plainpedia.com/tidylab/posts/pot-pan-vertical-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

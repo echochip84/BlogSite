@@ -4,7 +4,7 @@ slug: "solo-weekly-tidy-checklist"
 description: "혼자 살면 지적해 줄 사람이 없어 어질러짐이 티 없이 쌓입니다. 구역이 아닌 표면 기준으로 끊는 요일별 10분 주간 정리 체크리스트와 쌓임 3신호 자가진단을 정리했습니다."
 summary: "1인 가구는 감시자가 없어 어질러짐을 스스로 감지하지 못한 채 누적됩니다. 구역이 아니라 표면을 기준으로 요일마다 10분씩 끊는 주간 체크리스트가 주말 몰아치기보다 효율적입니다."
 date: 2026-12-05T02:24:08+09:00
-lastmod: 2026-11-07
+lastmod: 2026-12-05
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초", "공간활용"]
@@ -147,6 +147,17 @@ disclaimer_type: "none"
 
 **Q. 원룸이라 공간이 좁은데도 체크리스트가 필요한가요?**
 좁을수록 더 필요합니다. 면적이 작으면 물건 몇 개만 나와 있어도 공간 전체가 어질러져 보이고, 수납 여유가 적어 쌓임이 금방 생활을 방해하기 때문입니다. 좁은 집일수록 표면 몇 곳만 비워도 체감 개선이 큽니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [야근 잦은 직장인, 시간 없이 정리 유지하는 3규칙](https://plainpedia.com/tidylab/posts/no-time-tidy-three-rules/)
+- [정리 습관 무너질 때 점검 체크리스트 8가지](https://plainpedia.com/tidylab/posts/organizing-habit-reset-checklist/)
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "wallpaper-choose-checklist"
 description: "벽지 선택 체크리스트를 소재·친환경 등급·폭 규격·시공비·공간 적합성 5가지로 정리했습니다. 30평 견적을 직접 계산하고 공식 방출 기준까지 함께 확인해 드립니다."
 summary: "벽지는 소재보다 친환경 표지와 공간 조건을 먼저 봐야 후회가 없습니다. 합지·실크 비교표와 30평 견적 계산으로 구매 전 5가지를 짚어 드립니다."
 date: 2026-08-05T14:32:04+09:00
-lastmod: 2026-07-24
+lastmod: 2026-08-05
 draft: false
 categories: ["제품 추천"]
 tags: ["인테리어기초", "자재선택"]
@@ -160,6 +160,17 @@ sources:
 
 **부분 도배와 전체 도배 중 무엇을 골라야 하나요?**
 새 벽지와 기존 벽지가 이어지는 면에서 색·두께 차이가 티가 납니다. 한 벽면 단위로 끊기는 포인트 시공은 부분 도배로, 전체 톤을 바꾸려면 전체 도배로 판단하십시오.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대리석 vs 인조대리석, 주방 상판 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/marble-vs-engineered-stone-kitchen-countertop/)
+- [바닥재 고를 때, 후회 안 하려면 확인할 5가지](https://plainpedia.com/homesense/posts/flooring-selection-checklist/)
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

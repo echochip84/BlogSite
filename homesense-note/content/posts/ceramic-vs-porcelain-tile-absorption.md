@@ -4,7 +4,7 @@ slug: "ceramic-vs-porcelain-tile-absorption"
 description: "세라믹타일과 포세린타일은 이름이 아니라 흡수율로 갈립니다. 도기질 10~18%와 자기질 0.5~3%가 강도·동파·용도를 어떻게 나누는지, 공간별 선택 기준과 욕실 실비 계산까지 정리했습니다."
 summary: "포세린은 세라믹의 반대말이 아니라 자기질 타일의 다른 이름입니다. 진짜 갈림길은 흡수율이며, 물·하중·동파 구역이냐 아니냐로 선택이 갈립니다."
 date: 2026-07-17T09:31:47+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-17
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택"]
@@ -138,6 +138,17 @@ disclaimer_type: "none"
 
 **타일의 PEI 등급은 무엇을 보는 숫자인가요?**
 표면 마모에 견디는 정도를 0~5로 매긴 등급입니다. 0은 벽 전용, 3은 주거 전 바닥, 4~5는 상업 공간까지 견딥니다. 주거용 바닥이라면 통상 PEI 3 이상, 현관처럼 마모가 잦은 곳은 4 이상을 확인하는 것이 실용적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [원목가구 vs MDF가구, 10년 쓰면 갈리는 차이](https://plainpedia.com/homesense/posts/solid-wood-vs-mdf-furniture/)
+- [강마루 vs 강화마루, 반려동물 있는 집이면 답이 바뀐다](https://plainpedia.com/homesense/posts/gangmaru-vs-ganghwamaru-pet-home/)
+- [실크벽지 vs 합지벽지, 가격 2배 차이 나는 이유](https://plainpedia.com/homesense/posts/silk-vs-hanji-wallpaper-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

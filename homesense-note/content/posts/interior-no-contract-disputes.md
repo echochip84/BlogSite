@@ -4,7 +4,7 @@ slug: "interior-no-contract-disputes"
 description: "인테리어 계약서 없이 구두로 공사를 맡기면 왜 분쟁이 커질까요. 구두 계약의 법적 효력과 입증 문제, 계약서 대신 남겨야 할 최소 서면 증거를 실무 기준으로 정리했습니다."
 summary: "구두 계약도 법적으로는 성립하지만 무엇을 약속했는지 입증할 길이 없어 분쟁이 커집니다. 견적서·문자·입금 내역이 사실상의 계약 증거가 됩니다."
 date: 2026-09-09T13:19:03+09:00
-lastmod: 2026-08-13
+lastmod: 2026-09-09
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "인테리어기초"]
@@ -128,6 +128,17 @@ disclaimer_type: "legal_info"
 **Q. 이미 구두로 공사를 시작했는데 지금이라도 남길 수 있는 게 있을까요?**
 
 있습니다. 지금까지 오간 문자·통화 내용을 정리하고, 합의한 공사 범위와 총액·잔금 조건을 문자 한 통으로 다시 확인받아 두십시오. 상대가 답장으로 "네, 맞습니다"라고만 해도 그 자체가 유력한 증거가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [전화 견적만 받아도 될까? 실측 생략하면 커지는 분쟁 이유](https://plainpedia.com/homesense/posts/site-measurement-importance-basics/)
+- [인테리어 A/S 기간, 계약 전 확인할 보증 범위 3가지](https://plainpedia.com/homesense/posts/interior-as-warranty-basics/)
+- [인테리어 계약 해지, 계약금 다 날릴까? 환불 기준 3가지](https://plainpedia.com/homesense/posts/interior-contract-cancellation-refund/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

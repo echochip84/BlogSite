@@ -4,7 +4,7 @@ slug: "leak-report-checklist"
 description: "누수 신고 체크리스트를 신고 전에 점검하면 조치 지연과 비용 자부담을 줄일 수 있습니다. 천장 얼룩의 결로·누수 구분부터 책임 소재, 신고 창구, 증거 확보까지 관리사무소에 연락하기 전 확인할 5가지를 공식 기준과 판례로 정리했습니다."
 summary: "누수는 관리사무소에 전화하기 전에 결로인지 배관 누수인지부터 구분하고, 원인 위치로 책임자와 비용 부담을 확인해야 손해를 회수할 수 있습니다. 신고 전 증거 확보와 창구 선택까지 다섯 가지를 점검하면 조치가 빨라집니다."
 date: 2026-08-01T13:24:39+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-01
 draft: false
 categories: ["하자 대응"]
 tags: ["인테리어기초", "하자보수"]
@@ -156,6 +156,17 @@ disclaimer_type: "legal_info"
 
 누수 탐지 비용은 누가 부담하나요?
 원인 위치에 따라 갈립니다. 세대 전용부분이면 세대가, 공용부분이면 관리주체가 부담하는 것이 원칙입니다. 탐지 비용은 2026년 업계 기준 통상 15만~30만 원 선이므로, 책임 소재를 먼저 확정하는 것이 비용을 줄이는 길입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [업체가 하자보수 거부, 대응 순서 4단계](https://plainpedia.com/homesense/posts/defect-repair-refusal-response/)
+- [결로·곰팡이 예방, 겨울 전 확인할 5가지](https://plainpedia.com/homesense/posts/condensation-mold-prevention-checklist/)
+- [하자보수 청구, 서류 준비 체크리스트 5가지](https://plainpedia.com/homesense/posts/defect-claim-document-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인일
 

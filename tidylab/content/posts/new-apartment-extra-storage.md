@@ -4,7 +4,7 @@ slug: "new-apartment-extra-storage"
 description: "신축 아파트 수납 부족을 붙박이 시공 없이 해결한 34평 세대의 실제 시나리오. 현관부터 다용도실까지 7곳을 순서대로 채우며 든 비용과 붙박이 견적을 직접 비교합니다."
 summary: "붙박이장을 시공하지 않아도 신축의 상부·틈새·가구 하부 데드스페이스 7곳만 채우면 수납은 늘어납니다. 34평 세대가 약 31만 원으로 붙박이 견적 400만 원대를 대신한 과정을 따라갑니다."
 date: 2026-11-03T09:25:37+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-03
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["공간활용", "옷장정리", "수납용품"]
@@ -164,3 +164,14 @@ disclaimer_type: "none"
 - [작은방 드레스룸 만들기 평수별 시공 가이드](https://ohou.se/advices/12460) — 오늘의집
 
 최종 확인일: 2026년 8월 10일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- [현관이 좁은 집, 신발·우산 수납 늘리는 법](https://plainpedia.com/tidylab/posts/small-entryway-shoe-storage/)
+- [벽면 수납 늘리기, 못 안 박고 공간 만들기](https://plainpedia.com/tidylab/posts/no-drill-wall-storage-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

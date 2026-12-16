@@ -4,7 +4,7 @@ slug: "rental-penalty-dispute-standards"
 description: "정수기·비데 렌탈을 중도해지할 때 청구되는 위약금이 과한지 판단하는 소비자분쟁해결기준 3가지와 방문판매법 근거, 실제 조정 사례로 본 감액 계산을 정리했습니다."
 summary: "렌탈 중도해지 위약금은 소비자분쟁해결기준상 의무사용기간 1년 초과 시 잔여월 임대료의 10%가 상한입니다. 이보다 불리한 잔여 요금 전액·50% 청구 약정은 방문판매법상 효력이 없습니다."
 date: 2026-08-12T14:41:28+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-12
 draft: false
 categories: ["살림 도구 비교"]
 tags: ["살림도구", "생활비용"]
@@ -155,6 +155,17 @@ disclaimer_type: "legal_info"
 **Q. 위약금이 과하다고 느껴지면 어디에 도움을 요청하나요?**
 
 1372 소비자상담센터나 소비자24를 통해 분쟁조정을 신청할 수 있습니다. 계약서와 청구 내역을 준비해 소비자분쟁해결기준과 대조하면 감액 조정 가능성을 확인할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전 vs 수동 도구, 가구 구성과 생활 패턴에서 판단이 갈리는 기준](https://plainpedia.com/homecraft/posts/appliance-vs-manual-tool-choice/)
+- [정수기 필터 3단계 교체 주기, 자가 교체 비용 판단](https://plainpedia.com/homecraft/posts/water-filter-diy-replacement-cost/)
+- [렌탈 vs 구매, 정수기·공기청정기·비데 3종 비용 분기점 비교](https://plainpedia.com/homecraft/posts/rental-vs-buy-appliance-breakeven/)
+- [가전 소비전력 W로 월 전기료 계산, 누진 3구간 반영](https://plainpedia.com/homecraft/posts/appliance-watt-electricity-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

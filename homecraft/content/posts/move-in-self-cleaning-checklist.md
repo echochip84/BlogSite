@@ -4,7 +4,7 @@ slug: "move-in-self-cleaning-checklist"
 description: "입주 전 셀프 청소 체크리스트로 업체 비용을 아끼려는 분을 위해, 평형별 업체 견적과 셀프 실비의 손익분기, 방별 청소 순서, 셀프가 유리한 집과 업체가 나은 집을 가르는 기준을 실제 수치로 정리했습니다. 신축 공사분진과 새집증후군 대응 포인트까지 함께 확인하세요."
 summary: "셀프 입주청소로 아끼는 돈은 원룸 약 17만원, 24평대 약 30만원이지만 하루치 노동과 맞바꾼 값입니다. 20평 이하 구옥은 셀프가, 30평 이상 신축은 업체가 대체로 합리적입니다."
 date: 2026-08-13T01:39:57+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-13
 draft: false
 categories: ["청소 노하우"]
 tags: ["청소루틴", "기초살림"]
@@ -166,6 +166,17 @@ disclaimer_type: "none"
 
 **셀프와 업체를 반반 섞어도 될까요?**
 좋은 전략입니다. 손이 닿는 방과 주방, 욕실은 셀프로 하고, 창 상단 고소 작업이나 신축 분진 마감만 부분 의뢰하면 비용과 완성도를 동시에 잡을 수 있습니다. 부분 의뢰도 방문 견적으로 범위를 명확히 정하는 것이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- [바닥 재질별 청소법, 원목·타일·대리석에 쓰면 안 되는 세제가 다르다](https://plainpedia.com/homecraft/posts/floor-cleaning-by-material/)
+- [입주 청소 셀프 vs 전문업체, 30평 비용 차이는?](https://plainpedia.com/homecraft/posts/move-in-cleaning-cost-compare/)
+- [에어컨 청소 셀프 vs 업체, 7만원 차이가 합리적인 조건 3가지](https://plainpedia.com/homecraft/posts/aircon-cleaning-diy-vs-pro/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인
 

@@ -197,3 +197,15 @@ disclaimer_type: "legal_info"
 - KCS 41 건축공사 표준시방서 — 국가건설기준센터
 - 공동주택 하자소송 사례분석을 통한 분쟁방지 대책에 관한 연구 — 한국학술지인용색인(KCI)
 - 홈 인테리어 소비자문제 조사 — 한국소비자원
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- [집수리 견적서, 처음 보면 헷갈리는 용어 8가지](https://plainpedia.com/homesense/posts/repair-quote-terms-glossary/)
+- [리모델링 vs 인테리어, 공사 범위로 갈리는 차이](https://plainpedia.com/homesense/posts/remodeling-vs-interior-difference/)
+- [도배·장판·타일, 시공 순서 4단계로 정리](https://plainpedia.com/homesense/posts/wallpaper-flooring-tile-order-basics/)
+- [목공사·전기공사·설비공사, 역할 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/carpentry-electric-plumbing-roles/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

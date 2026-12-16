@@ -4,7 +4,7 @@ slug: "knit-wool-wash-no-stretch"
 description: "니트가 늘어나는 것과 줄어드는 것은 원인이 정반대입니다. 물 온도, 온도차, 세탁 코스, 건조 방법 네 가지 조건으로 늘어남과 펠팅 수축을 동시에 막는 실전 기준을 정리했습니다."
 summary: "니트 늘어남은 젖은 무게·탈수 같은 물리력이, 줄어듦은 높은 온도·온도차가 만듭니다. 이 두 사고를 원인별로 나눠 온도·코스·건조 네 조건으로 막습니다."
 date: 2026-10-31T12:56:13+09:00
-lastmod: 2026-07-17
+lastmod: 2026-10-31
 draft: false
 categories: ["세탁 관리법"]
 tags: ["세탁관리", "기초살림"]
@@ -176,6 +176,17 @@ disclaimer_type: "none"
 
 **Q. 이미 늘어난 니트는 되돌릴 수 있나요?**
 부분적으로 가능합니다. 미온수에 헤어컨디셔너를 풀어 30분가량 담근 뒤 원래 치수까지만 형태를 잡아 평평하게 다시 말리면 늘어난 부분이 어느 정도 복원됩니다. 반면 울의 펠팅 수축은 비늘이 얽혀 맞물린 상태라 완전 복원은 어렵습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세탁 전 분류부터 건조까지, 빨래 전 과정의 판단 기준 7단계](https://plainpedia.com/homecraft/posts/laundry-full-process-guide/)
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- [패딩 집에서 세탁, 충전재 뭉침 없이 마무리하는 5단계 순서](https://plainpedia.com/homecraft/posts/down-jacket-home-wash-steps/)
+- [분리세탁 기준 4가지, 색상·소재·오염도·용도로 나누는 원칙](https://plainpedia.com/homecraft/posts/laundry-sorting-four-rules/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

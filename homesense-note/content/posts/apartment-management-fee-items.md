@@ -4,7 +4,7 @@ slug: "apartment-management-fee-items"
 description: "아파트 관리비 항목을 공용관리비·개별사용료·장기수선충당금 세 덩어리로 나눠, 고지서에서 꼭 확인할 9가지를 K-apt 공개데이터와 지역 평균 비교로 짚어드립니다."
 summary: "관리비 고지서는 공용관리비·개별사용료·장기수선충당금 세 덩어리와 그 안의 9가지 항목으로 읽습니다. K-apt 공개데이터로 항목별 증가율과 지역 평균을 직접 가공해 내 관리비가 비싼지 판별하는 기준을 제시합니다."
 date: 2026-11-09T09:43:34+09:00
-lastmod: 2026-08-11
+lastmod: 2026-11-09
 draft: false
 categories: ["기타"]
 tags: ["비용·견적", "인테리어기초"]
@@ -184,6 +184,17 @@ K-apt 통계를 지역별로 가공해 보면, 2024년 기준 지역 간 격차�
 
 **Q. 관리비에 아무 항목이나 넣어서 부과할 수 있나요?**
 아닙니다. 부과할 수 있는 비목은 공동주택관리법 시행령 별표2에 정해져 있고, 법제처 해석상 여기에 없는 비용을 임의로 관리비 비목으로 추가할 수 없습니다. 명세에 근거가 불명확한 항목이 있다면 관리규약과 대조해 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [관리비 갑자기 폭탄? 원인 항목 찾는 법 5단계](https://plainpedia.com/homesense/posts/maintenance-fee-spike-cause/)
+- [트렌드 따라야 세련될까? 유행과 본질 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/interior-trend-vs-timeless/)
+- [새집증후군, 환기 3일이면 진짜 없어질까? 베이크아웃 실제 효과](https://plainpedia.com/homesense/posts/sick-house-syndrome-bakeout/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

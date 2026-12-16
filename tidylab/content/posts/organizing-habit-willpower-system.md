@@ -4,7 +4,7 @@ slug: "organizing-habit-willpower-system"
 description: "정리 습관이 사흘을 못 넘기는 진짜 이유는 의지가 약해서가 아니라 환경과 시스템 설계가 빠졌기 때문입니다. 습관 형성 66일 연구, 의지력 자원 이론의 재현 위기, 마찰을 줄이는 환경 설계 기준과 실제 계산 사례까지 근거로 짚어 정리 습관 실패 이유를 풀어냅니다."
 summary: "정리 습관이 무너지는 원인은 의지력 부족이 아니라 행동의 마찰을 방치한 환경에 있습니다. 동기를 끌어올리기보다 물건을 되돌리는 데 드는 수고를 줄이는 시스템을 설계하는 쪽이 훨씬 오래 갑니다."
 date: 2026-07-20T10:37:04+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-20
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -157,6 +157,17 @@ disclaimer_type: "none"
 
 **표면을 비우는 규칙이 왜 효과가 있나요?**
 식탁이나 현관 같은 평면은 물건이 잠깐 머무는 임시 정거장이 되기 쉽습니다. 이 평면을 비어 있는 기본값으로 정해 두면, 물건을 올려놓는 순간의 어색함이 신호가 되어 제자리로 돌리는 행동을 유도합니다. 눈에 보이는 신호가 의지를 대신하는 구조입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- [표면 비우기 습관, 식탁·현관부터 지키기](https://plainpedia.com/tidylab/posts/clear-flat-surfaces-habit/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

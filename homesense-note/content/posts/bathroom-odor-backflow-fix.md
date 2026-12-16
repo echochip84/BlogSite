@@ -4,7 +4,7 @@ slug: "bathroom-odor-backflow-fix"
 description: "화장실 냄새 역류의 원인은 대부분 봉수 파괴입니다. 물 한 컵으로 끝나는 경우와 배관 공사가 필요한 경우를 상황별로 판별하고, 해결 순서 3단계와 단계별 비용을 정리했습니다."
 summary: "화장실에서 올라오는 하수구 냄새는 배수구 봉수가 깨졌을 때 생깁니다. 물 재충전으로 끝나는지, 트랩 교체나 배관 진단이 필요한지 냄새 상황으로 원인을 먼저 가려낸 뒤 순서대로 처리하는 것이 핵심입니다."
 date: 2026-07-21T08:52:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수"]
@@ -181,6 +181,17 @@ disclaimer_type: "none"
 **Q. 냄새 때문에 하자보수를 청구할 수 있나요?**
 
 신축·입주 초기라면 트랩 미설치, 변기 밀봉 불량, 통기 설계 결함 등 시공 원인이면 하자로 볼 여지가 있습니다. 공동주택 배수·위생기구 공사의 하자담보책임기간과 판정 기준을 확인해 관리주체·사업주체에 서면으로 청구하는 절차를 밟는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [바닥 타일 들뜸, 원인 갈리는 기준과 대응 3단계](https://plainpedia.com/homesense/posts/floor-tile-lifting-causes/)
+- [마루 바닥 삐걱거림, 원인별 대응 3가지](https://plainpedia.com/homesense/posts/floor-squeak-cause-fix/)
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

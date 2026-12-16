@@ -168,3 +168,14 @@ disclaimer_type: "none"
 - [생활폐기물 발생 및 처리현황](https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1477) — 환경부 e-나라지표
 
 이 글의 최종 확인일은 2026년 7월 10일입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [버릴 물건 고르는 기준 6가지, 3초 판단법](https://plainpedia.com/tidylab/posts/declutter-what-to-toss/)
+- [물건이 계속 늘어나는 이유와 유입 막는 4규칙](https://plainpedia.com/tidylab/posts/stop-stuff-piling-up/)
+- [버릴까 둘까 고민될 때, 3가지 판단 기준 비교](https://plainpedia.com/tidylab/posts/declutter-decision-rules/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "renovation-schedule-overlap-check"
 description: "인테리어 일정 계획이 늘어지는 진짜 원인은 공정을 몰라서가 아니라 겹치면 안 되는 공정을 겹쳐 짜기 때문입니다. 선후행 의존·양생 대기·자재 리드타임·설계변경 4가지 실수를 공정표와 함께 점검합니다."
 summary: "인테리어 일정이 밀리는 핵심은 겹치면 안 되는 공정을 겹쳐 짜는 데 있습니다. 선후행 의존·양생 대기·자재 입고·설계변경 4가지 실수를 공정표로 미리 점검하는 법을 정리했습니다."
 date: 2026-12-12T03:29:56+09:00
-lastmod: 2026-11-20
+lastmod: 2026-12-12
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초"]
@@ -159,6 +159,17 @@ disclaimer_type: "none"
 **Q. 공사 중에 콘센트 위치를 바꾸고 싶으면 어떻게 되나요?**
 
 전기 배선은 목공·도배보다 먼저 들어가는 공정이라, 도배 마감 후에 위치를 바꾸려면 벽을 다시 열어야 합니다. 이미 마감된 벽에서는 노출 몰딩이나 가벽 매립으로 개당 8만~15만원 선의 추가 비용과 재작업 일정이 더 붙습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 견적 구성, 자재비·시공비 외 놓치는 항목 4가지](https://plainpedia.com/homesense/posts/interior-quote-cost-breakdown-basics/)
+- [인테리어 조명 계획, 밝기보다 먼저 볼 기준 3가지](https://plainpedia.com/homesense/posts/lighting-plan-key-criteria/)
+- [자재 발주 전, 수량 실수 막는 체크포인트 4가지](https://plainpedia.com/homesense/posts/material-order-quantity-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

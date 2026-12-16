@@ -4,7 +4,7 @@ slug: "silicone-recaulk-diy-vs-pro"
 description: "욕실 실리콘 재시공을 셀프로 할지 업체에 맡길지, 재료비 3만원과 업체 12만원의 실제 비용 구조와 셀프 실패 확률을 부위 개수 기준으로 계산해 판단 기준을 정리했습니다."
 summary: "부위가 한두 곳이고 실리콘 종류만 맞게 고르면 셀프가 3만원대로 이깁니다. 부위가 많거나 곰팡이가 안쪽까지 번졌다면 업체 12만원이 결국 더 쌉니다."
 date: 2026-07-26T08:39:08+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-26
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["기초살림"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 
 **Q. 셀프로 하다 실패하면 결국 더 비싸지나요?**
 그럴 수 있습니다. 재료비 3만원을 쓰고 실패해 업체를 다시 부르면 15만원이 되어, 처음부터 업체에 맡긴 12만원보다 비싸집니다. 부위가 많고 자신이 없다면 처음부터 업체가 합리적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- [욕실 실리콘 셀프 재시공, 순서에서 실패하는 원인 4가지](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-mistakes/)
+- [욕실 환풍기 교체 셀프 vs 업체, 비용 판단 기준 3가지](https://plainpedia.com/homecraft/posts/bathroom-fan-diy-vs-pro-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "studio-appliance-placement-guide"
 description: "좁은 원룸에 가전을 다 못 놓는다는 건 오해입니다. 설치 자리·계약전력·층간소음이라는 원룸 가전 배치의 3대 제약을 순서대로 풀면 냉장고와 세탁기, 조리가전을 모두 들일 수 있습니다. 방열 이격과 동시사용 전력, 진동 저감까지 실제 수치로 정리했습니다."
 summary: "원룸 가전 배치는 자리·전기·소음 세 제약을 순서대로 풀면 대부분 해결됩니다. 방열 이격으로 실점유 면적을 계산하고, 계약전력 3kW 안에서 동시사용을 설계하고, 방진으로 층간소음 기준을 지키는 것이 핵심입니다."
 date: 2026-11-20T01:08:39+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-20
 draft: false
 categories: ["자취 가전 선택"]
 tags: ["자취가전", "생활비·예산"]
@@ -200,6 +200,17 @@ disclaimer_type: "none"
 
 **Q. 계약전력을 늘리면 동시사용 문제가 완전히 해결되나요?**
 계약전력을 올리면 총량 여유는 생기지만, 실제 차단은 분기회로 차단기와 멀티탭 정격에서 먼저 일어나는 경우가 많습니다. 증설과 함께 고전력 가전을 서로 다른 콘센트 회로로 분산하는 배치가 병행돼야 효과가 납니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [10년 넘은 자취 가전, 수리와 교체 갈림 기준](https://plainpedia.com/soloroom/posts/appliance-repair-vs-replace/)
+- [미니세탁기 vs 코인빨래방, 자취 1년 비용 비교](https://plainpedia.com/soloroom/posts/mini-washer-vs-coin-laundry/)
+- [1인 가구 가전, 전기료 아끼는 용량·등급 기준 4가지](https://plainpedia.com/soloroom/posts/solo-appliance-capacity-guide/)
+- [에너지효율등급 1등급, 5등급과 전기료 얼마나 차이날까](https://plainpedia.com/soloroom/posts/energy-grade-power-bill/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

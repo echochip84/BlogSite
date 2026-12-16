@@ -4,7 +4,7 @@ slug: "declutter-by-use-not-joy"
 description: "설렘 기준만으로 비우다 막혔다면, 비우기 기준을 물건 성격에 따라 나눠야 합니다. 곤마리 설렘 기준의 한계와 사용빈도·대체가능성 기준의 실제 적용법, 보관과 재구매 비용 계산까지 정리했습니다."
 summary: "비우기 기준은 하나가 아닙니다. 감정재는 설렘으로, 기능재는 사용빈도와 대체가능성으로 나눠 판단해야 막히지 않습니다."
 date: 2026-07-21T08:53:46+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -158,6 +158,17 @@ disclaimer_type: "none"
 
 **설렘 기준과 쓰임 기준을 한 집에서 같이 써도 되나요**?
 오히려 그렇게 나눠 쓰는 것이 원칙입니다. 추억·취향이 담긴 감정재는 설렘으로, 도구·소모품·서류 같은 기능재는 사용빈도와 대체가능성으로 판단하면 두 종류의 물건 모두에서 판단이 멈추지 않습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [비싸게 산 물건 못 버릴 때, 매몰비용 함정](https://plainpedia.com/tidylab/posts/sunk-cost-trap-declutter/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- [한 달 비우기 챌린지, 주차별 체크리스트](https://plainpedia.com/tidylab/posts/monthly-declutter-challenge/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

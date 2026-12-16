@@ -4,7 +4,7 @@ slug: "studio-property-registry-check"
 description: "원룸 등기부등본 보는 법을 표제부·갑구·을구 순서로 풀어, 선순위 근저당 채권최고액과 내 보증금 합이 시세 80%를 넘으면 왜 위험한지 실제 계산으로 짚습니다. 신축이라 안심하는 착각과 등기부 밖 위험까지 확인 순서로 정리했습니다."
 summary: "원룸 보증금을 지키는 것은 방의 상태가 아니라 을구 근저당입니다. 선순위 채권최고액과 내 보증금 합이 시세의 80%를 넘으면 신축이어도 위험합니다."
 date: 2026-11-01T16:54:40+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-01
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["자취기초", "안전·사기예방"]
@@ -142,6 +142,17 @@ disclaimer_type: "legal_info"
 
 **Q. 등기부등본은 몇 번 확인해야 하나요?**
 계약 전, 계약 당일, 잔금 치르는 날 총 세 번 확인하는 것이 원칙입니다. 계약과 잔금 사이에 임대인이 새로 대출을 받아 근저당을 설정할 수 있기 때문입니다. 특히 잔금일 당일 열람은 하루 시차로 순위가 뒤집히는 사고를 막는 핵심 절차입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [원룸 계약 당일 사기, 대항력 무력화 막는 특약 2줄](https://plainpedia.com/soloroom/posts/contract-day-lien-clause/)
+- [원룸 vs 오피스텔 vs 고시원, 첫 자취 예산별 선택](https://plainpedia.com/soloroom/posts/oneroom-officetel-gosiwon-cost/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

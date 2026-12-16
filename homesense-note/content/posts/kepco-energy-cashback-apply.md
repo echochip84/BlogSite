@@ -4,7 +4,7 @@ slug: "kepco-energy-cashback-apply"
 description: "에너지캐시백 신청은 직전 2개년 평균보다 전기를 아끼면 kWh당 단가를 돌려받는 제도입니다. 2026년 하반기 확대된 지급 기준과 단가, 우리 집 환급액 계산, 한전ON 신청 절차까지 확인일 기준으로 정리했습니다."
 summary: "에너지캐시백은 직전 2개년 동월 평균보다 전기를 1% 이상 아끼면 절감량에 kWh당 단가를 곱해 다음 달 요금에서 깎아 주는 제도입니다. 2026년 하반기 확대 기준과 실제 환급액 계산, 신청 절차를 정리했습니다."
 date: 2026-11-28T01:41:30+09:00
-lastmod: 2026-11-06
+lastmod: 2026-11-28
 draft: false
 categories: ["기타"]
 tags: ["비용·견적", "정부지원"]
@@ -180,6 +180,17 @@ disclaimer_type: "none"
 **Q. 절감률이 높을수록 무조건 많이 받나요?**
 
 절감률 구간이 올라갈수록 kWh당 단가가 높아지지만, 절감률은 최대 30%까지만 인정됩니다. 또 실제 금액은 단가뿐 아니라 절감한 전력량(kWh)에 비례하므로, 평소 사용량이 큰 집일수록 같은 절감률에서 금액이 커집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [트렌드 따라야 세련될까? 유행과 본질 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/interior-trend-vs-timeless/)
+- [새집증후군, 환기 3일이면 진짜 없어질까? 베이크아웃 실제 효과](https://plainpedia.com/homesense/posts/sick-house-syndrome-bakeout/)
+- [실내 미세먼지, 줄이는 인테리어 방법 4가지](https://plainpedia.com/homesense/posts/reduce-indoor-dust-interior/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

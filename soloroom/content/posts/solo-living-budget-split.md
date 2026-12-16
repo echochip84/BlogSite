@@ -4,7 +4,7 @@ slug: "solo-living-budget-split"
 description: "자취 생활비가 매달 같은 자리에서 새는 이유는 의지가 아니라 배분 구조가 없어서입니다. 50/30/20 원칙을 자취 실정에 맞춰 재구성하고 통장 4개와 자동이체로 강제하는 방법을 실수령 220만원 기준 계산과 함께 정리했습니다."
 summary: "자취 생활비 관리는 아껴 쓰는 의지가 아니라 돈이 들어온 즉시 용도별로 나누는 배분 설계에서 갈립니다. 실수령액 파악부터 고정비 못 박기, 변동비 한도, 저축 선지출, 월중 점검까지 통장 구조로 강제하는 순서를 다룹니다."
 date: 2026-11-05T10:48:54+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-05
 draft: false
 categories: ["생활비 관리법"]
 tags: ["자취기초", "생활비·예산"]
@@ -183,3 +183,14 @@ disclaimer_type: "financial_info"
 - [사회초년생이 돈 모으려면, 통장 쪼개기가 필요한 이유](https://www.tossbank.com/articles/divideaccount) — 토스뱅크
 
 최종 확인일: 2026년 7월 16일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 실비보험, 20대 1인 가구 필요한 경우 3가지](https://plainpedia.com/soloroom/posts/solo-health-insurance-need-check/)
+- [체크카드 vs 신용카드, 자취 첫 카드 뭐가 이득](https://plainpedia.com/soloroom/posts/check-vs-credit-first-card/)
+- [청년미래적금, 자취 청년 갈아타기 조건 4가지](https://plainpedia.com/soloroom/posts/youth-future-savings-switch/)
+- [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->

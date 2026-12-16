@@ -4,7 +4,7 @@ slug: "seasonal-dust-allergy-cleaning-order"
 description: "환절기 먼지·꽃가루 알레르기 청소, 바닥부터 닦으면 순서가 틀립니다. 발생원 농도와 접촉 시간으로 침구·필터 우선순위를 점수화하고, 세탁 온도별 사멸률까지 공식 기준으로 짚어 드립니다."
 summary: "환절기 알레르기 청소는 알레르겐이 가장 농축된 침구를 55도 이상으로 먼저 세탁하고, 공기청정기 필터와 환기로 부유 알레르겐을 다음에 잡는 순서가 효율적입니다. 눈에 보이는 바닥 먼지는 발생원이 아니라 결과이므로 우선순위가 가장 낮습니다."
 date: 2026-12-01T01:02:57+09:00
-lastmod: 2026-11-04
+lastmod: 2026-12-01
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -172,6 +172,17 @@ disclaimer_type: "medical_info"
 
 **Q. 청소는 바닥부터 하는 게 보통 아닌가요?**
 일반 청소라면 그렇지만 알레르기 청소는 다릅니다. 알레르겐 농도와 하루 접촉 시간을 기준으로 보면 침구가 가장 높고 단단한 바닥은 상대적으로 낮습니다. 바닥 먼지는 발생원이라기보다 떨어진 결과에 가깝습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [김장·제철식품 몰릴 때 냉장고 자리 만드는 법](https://plainpedia.com/tidylab/posts/kimjang-fridge-space-reset/)
+- [안 쓰는 가구·가전 버리기, 대형폐기물 신고 순서](https://plainpedia.com/tidylab/posts/bulk-waste-disposal-report-steps/)
+- [여름 냉감패드·홑이불, 겨울 오기 전 보관하는 법](https://plainpedia.com/tidylab/posts/summer-bedding-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

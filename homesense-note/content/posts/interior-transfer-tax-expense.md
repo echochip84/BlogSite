@@ -4,7 +4,7 @@ slug: "interior-transfer-tax-expense"
 description: "인테리어 비용이 양도세에서 다 빠진다는 건 절반만 맞는 말입니다. 자본적지출과 수익적지출을 가르는 국세청 기준과 새시·도배가 갈리는 이유, 실제 세액 차이까지 짚어 드립니다."
 summary: "인테리어 비용은 종류에 따라 양도세 필요경비 인정 여부가 갈립니다. 새시·확장·보일러 교체는 인정되지만 도배·장판·싱크대는 인정되지 않는 기준을 확인하세요."
 date: 2026-08-11T18:47:17+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["최신 정보"]
 tags: ["비용·견적", "정부지원", "인테리어기초"]
@@ -162,6 +162,17 @@ B씨가 "인테리어비는 다 경비"라고 믿고 5,000만 원 전부를 신�
 양도세 예정신고는 양도일이 속한 달의 말일부터 2개월 이내에 해야 합니다. 이때 자본적지출 항목과 증빙을 함께 제출하면 필요경비로 반영됩니다. 신고 기한을 넘기면 가산세가 붙으므로 증빙을 미리 정리해 두는 편이 유리합니다.
 
 > 본 글은 일반적인 정보 제공을 목적으로 하며, 특정 금융상품의 권유나 투자·대출 자문이 아닙니다. 개별 사안은 반드시 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 세금, 돌려받는 절세·증빙 원리 5가지](https://plainpedia.com/homesense/posts/home-repair-tax-saving/)
+- [인테리어 증빙 놓쳤어도, 양도세 5년 내 돌려받는 법](https://plainpedia.com/homesense/posts/capital-gains-reassessment-claim/)
+- [집수리 전 건축 규제, 꼭 확인할 허가 기준 5가지](https://plainpedia.com/homesense/posts/home-repair-permit-rules/)
+- [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

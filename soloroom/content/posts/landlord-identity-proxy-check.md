@@ -4,7 +4,7 @@ slug: "landlord-identity-proxy-check"
 description: "집주인 대신 대리인이 나온 계약, 서류·위임 범위·자금 흐름 3단계로 검증하는 법을 실제 사기 수법과 정부24 조회 절차로 짚어 첫 세입자의 보증금을 지키는 기준을 정리했습니다."
 summary: "집주인 대신 대리인이 나온 계약은 서류 진위, 위임 범위, 자금 흐름 3단계를 모두 통과해야 안전합니다. 하나라도 어긋나면 무권대리로 보증금을 잃을 수 있어 계약 자리에서 바로 확인해야 합니다."
 date: 2026-11-16T12:04:14+09:00
-lastmod: 2026-08-08
+lastmod: 2026-11-16
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "안전·사기예방"]
@@ -142,6 +142,17 @@ disclaimer_type: "legal_info"
 
 **임대인과 전화 통화만으로 위임을 확인해도 되나요?**
 전화는 보조 수단일 뿐 단독 근거로는 부족합니다. 통화 상대가 진짜 소유자인지 알 수 없으므로, 등기부상 소유자 정보와 신분증·인감증명서를 대조한 뒤 소유자 명의 계좌 입금까지 함께 지켜야 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [원룸 계약 전 확인 체크리스트, 사기 막는 8가지](https://plainpedia.com/soloroom/posts/rental-contract-checklist/)
+- [원룸 계약 당일 사기, 대항력 무력화 막는 특약 2줄](https://plainpedia.com/soloroom/posts/contract-day-lien-clause/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -140,3 +140,14 @@ disclaimer_type: "none"
 - 부가가치세법 시행령 — 국가법령정보센터
 - 공동주택하자의 조사·보수비용 산정 및 하자판정기준 — 국토교통부
 - 실내건축·창호 공사 표준계약서 — 공정거래위원회
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [자재는 저렴한 걸 써도 될까? 후회하는 사례 3가지](https://plainpedia.com/homesense/posts/cheap-material-regret-cases/)
+- [인테리어 견적 구성, 자재비·시공비 외 놓치는 항목 4가지](https://plainpedia.com/homesense/posts/interior-quote-cost-breakdown-basics/)
+- [인테리어 예산 빠듯할 때, 먼저 돈 쓸 곳 5가지](https://plainpedia.com/homesense/posts/interior-budget-priority-spending/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

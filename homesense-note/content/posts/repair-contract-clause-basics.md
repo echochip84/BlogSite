@@ -156,3 +156,14 @@ disclaimer_type: "none"
 - 실내건축공사 표준계약서 — 공정거래위원회
 - 인테리어 공사 계약 시 유의사항 — 한국소비자원
 - 건설산업기본법 시행령 별표4 (하자담보책임기간) — 국가법령정보센터
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 플랫폼 vs 직접 계약, 수수료로 갈리는 차이](https://plainpedia.com/homesense/posts/platform-vs-direct-interior-contract/)
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [집수리 견적서, 처음 보면 헷갈리는 용어 8가지](https://plainpedia.com/homesense/posts/repair-quote-terms-glossary/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

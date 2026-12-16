@@ -4,7 +4,7 @@ slug: "roommate-conflict-rule-reset"
 description: "룸메이트 갈등의 반복 원인은 성격이 아니라 규칙 공백입니다. 청소·소음·비용·손님·사생활 5대 마찰을 원인별 대화법과 규칙 재합의, 생활비 재정산, 퇴거 판단 순서로 풀어내는 방법을 정리했습니다."
 summary: "룸메이트 갈등의 대부분은 성격 차이가 아니라 규칙을 문서로 정하지 않은 데서 시작됩니다. 5대 원인을 규칙화·재합의·손절 3단계로 분류하면 무엇부터 손대야 할지 순서가 잡힙니다."
 date: 2026-11-14T11:56:58+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-14
 draft: false
 categories: ["룸메이트 생활법"]
 tags: ["자취기초", "공간활용", "생활비·예산"]
@@ -198,6 +198,17 @@ Q. 규칙을 다시 정하자고 말을 꺼내는 것 자체가 부담스럽습�
 
 Q. 재합의로도 안 되면 언제 나가는 게 맞나요?
 안전 위협, 반복되는 금전 미납, 여러 차례 재합의에도 규칙이 지켜지지 않는 세 조건 중 하나라도 해당하면 퇴거를 검토할 시점입니다. 이때는 계약 명의와 보증금 정산을 먼저 확인하고, 감정이 아니라 계약 조건을 기준으로 움직이는 것이 손해를 줄입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [룸메이트 구하기, 후회 없이 시작하는 6단계 순서](https://plainpedia.com/soloroom/posts/find-roommate-6-steps/)
+- [룸메이트 중도 퇴거, 보증금 떼일 때 대처 3가지](https://plainpedia.com/soloroom/posts/roommate-leave-deposit-liability/)
+- [룸메이트 계약, 공동명의와 전대차 차이 3가지](https://plainpedia.com/soloroom/posts/roommate-cosign-vs-sublease/)
+- [룸메이트 보증금, 1/n로 나누면 생기는 문제 2가지](https://plainpedia.com/soloroom/posts/roommate-deposit-split-name/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

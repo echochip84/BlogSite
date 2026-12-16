@@ -4,7 +4,7 @@ slug: "condensation-mold-prevention-checklist"
 description: "겨울철 결로는 벽·창 표면온도가 실내 이슬점 아래로 내려갈 때 생깁니다. 실내 습도 40~60% 유지, 단열 취약부 점검, 환기 습관 등 겨울 오기 전 확인할 5가지 체크포인트와 우리 집 이슬점 계산법을 국토교통부 기준과 함께 정리했습니다."
 summary: "결로는 벽·창 표면온도가 실내 공기의 이슬점보다 낮아질 때 수증기가 응결하는 현상으로, 습도·단열·환기 관리로 예방합니다. 겨울이 오기 전 실내 습도, 단열 취약부, 환기 습관, 가구 배치, 온도 균일화 다섯 가지를 점검하면 곰팡이까지 막을 수 있습니다."
 date: 2026-07-29T09:51:23+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-29
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "인테리어기초"]
@@ -171,6 +171,17 @@ disclaimer_type: "medical_info"
 **Q. 겨울에 난방을 끄고 환기만 자주 하면 결로가 줄어드나요?**
 
 오히려 역효과가 날 수 있습니다. 난방을 끄면 벽·창의 표면온도가 더 떨어져 이슬점에 쉽게 닿기 때문입니다. 습한 공기를 짧게 배출하는 환기는 도움이 되지만, 실내 온도를 균일하게 유지하는 난방과 함께 가야 표면온도가 이슬점 위로 올라가 결로가 줄어듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [곰팡이 또 생겼다면, 재점검할 원인 3가지](https://plainpedia.com/homesense/posts/mold-recurrence-recheck-causes/)
+- [누수 신고 전, 확인할 체크리스트 5가지](https://plainpedia.com/homesense/posts/leak-report-checklist/)
+- [하자보수 청구, 서류 준비 체크리스트 5가지](https://plainpedia.com/homesense/posts/defect-claim-document-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

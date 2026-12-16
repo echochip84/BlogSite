@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 강화유리는 물리적 충격에 강하지만 급격한 온도 변화에는 약해 대체로 120도 이하 조리에만 권장됩니다. 내열유리는 붕규산 성분이라 열충격에 강해 오븐까지 쓸 수 있습니다. 이름은 비슷해도 사용 온도가 전혀 다르므로, 오븐을 쓸 계획이면 표기를 반드시 확인해야 합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [밀폐용기 뚜껑 실종, 본체와 짝 안 잃는 수납법](https://plainpedia.com/tidylab/posts/container-lid-pairing-storage/)
+- [식기건조대 vs 식기세척기, 좁은 주방엔 뭐가 나을까](https://plainpedia.com/tidylab/posts/dish-rack-vs-dishwasher-space/)
+- [냄비 걸이 vs 서랍 수납, 좁은 주방 선택 기준](https://plainpedia.com/tidylab/posts/pot-rack-vs-drawer-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [기구 및 용기·포장의 기준 및 규격](https://www.law.go.kr/행정규칙/기구 및 용기·포장의 기준 및 규격) — 식품의약품안전처(국가법령정보센터)

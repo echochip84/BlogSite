@@ -4,7 +4,7 @@ slug: "storage-furniture-hidden-cost"
 description: "수납형 침대·소파는 공간을 버는 대신 습기·내구성·접근성이라는 비용을 함께 냅니다. 매트리스 아래 습도부터 합성목재 수명, 꺼내 쓰지 않는 물건까지 실제 수치로 따져 봅니다."
 summary: "수납형 가구는 무조건 공간 이득이 아닙니다. 통기 차단으로 인한 습기, 합성목재·가스쇼바의 내구성, 낮은 접근성까지 세 가지 비용을 함께 계산해야 진짜 이득인지 판단할 수 있습니다."
 date: 2026-08-10T19:47:59+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-10
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["공간활용", "습기관리"]
@@ -162,6 +162,17 @@ disclaimer_type: "none"
 
 **Q. 수납형 가구를 안 사면 침대 밑 공간은 어떻게 쓰나요?**
 일반 프레임에 바퀴 달린 리빙박스를 넣는 방식이 대안입니다. 초기 비용이 낮고, 박스를 통째로 빼서 통풍·청소가 쉬우며, 필요 없어지면 박스만 재배치할 수 있어 유연합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- [베란다 확장하면 수납이 늘까? 합법 기준과 함정](https://plainpedia.com/tidylab/posts/balcony-expansion-storage-truth/)
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [벽면 수납 늘리기, 못 안 박고 공간 만들기](https://plainpedia.com/tidylab/posts/no-drill-wall-storage-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

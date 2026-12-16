@@ -4,7 +4,7 @@ slug: "shower-drying-routine-check"
 description: "맞벌이 가정도 매일 대청소 없이 물때와 곰팡이를 막는 샤워 후 2분 루틴 체크리스트 6항목을 순서·습도 기준·환기팬 사용 시간과 함께 정리했습니다."
 summary: "샤워 직후 스퀴지로 벽·거울·바닥 물기를 위에서 아래로 밀고 환기팬을 20~30분 돌려 습도를 60% 아래로 떨어뜨리면 물때와 곰팡이를 동시에 막습니다. 순서와 도구, 환기팬을 꺼야 할 때까지 6항목으로 정리했습니다."
 date: 2026-11-21T04:31:27+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-21
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["청소루틴", "곰팡이습기", "기초살림"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 
 **Q. 환기팬이 없는 욕실은 어떻게 하나요?**
 창문이 있으면 문과 창을 함께 열어 맞바람으로 습기를 빼고, 창이 없으면 제습기나 선풍기를 문 쪽으로 돌려 공기를 순환시키십시오. 이 경우 물기 제거의 중요성이 더 커지므로, 스퀴지와 마른수건으로 표면 습기를 최대한 없애 발생하는 습기 총량 자체를 줄이는 것이 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
+- [샤워부스 유리문 물때, 구연산 농도·시간·도구 조건별 제거 3단계](https://plainpedia.com/homecraft/posts/shower-glass-limescale-citric/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인일
 

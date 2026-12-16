@@ -4,7 +4,7 @@ slug: "material-change-extra-cost"
 description: "인테리어 공사 중 자재 변경을 하면 추가비가 왜 눈덩이처럼 불어날까요. 발주·시공·연쇄공정·리드타임이라는 4가지 순간별로 추가금이 얼마나 벌어지는지 실제 계산과 서면 합의 기준으로 정리했습니다."
 summary: "자재 변경 추가비는 '자재 차액'이 아니라 변경 시점에 따라 결정됩니다. 발주 전이면 차액만, 시공 후면 철거·재시공까지 붙어 같은 변경도 3배 이상 벌어집니다."
 date: 2026-11-14T16:52:46+09:00
-lastmod: 2026-08-21
+lastmod: 2026-11-14
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "비용·견적", "자재선택"]
@@ -155,6 +155,17 @@ disclaimer_type: "legal_info"
 **Q. 변경한 자재는 하자보증을 새로 받나요?**
 
 건설산업기본법 시행령 별표4는 공종별 하자담보책임기간을 정해 두고 있으며, 인테리어 마감 기준으로 도배·미장·타일·창호는 대체로 1년, 급배수·위생기구 설비는 2년입니다. 기산점은 준공(공사완료확인서 날짜)이므로, 변경 자재도 이 기준이 어떻게 적용되는지 시공자와 서면으로 확인해 두는 것이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 공사 소음, 층간소음처럼 항의받을까? 4가지](https://plainpedia.com/homesense/posts/interior-construction-noise-complaint/)
+- [인테리어 구두 계약, 계약서 없으면 커지는 분쟁 3가지](https://plainpedia.com/homesense/posts/interior-no-contract-disputes/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

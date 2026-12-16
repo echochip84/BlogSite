@@ -176,6 +176,17 @@ disclaimer_type: "none"
 
 얕은 스크래치는 동일 색상 마루 전용 마크펜으로 색을 입힌 뒤 광택제로 코팅하면 눈에 덜 띕니다. 다만 UV코팅층이 벗겨질 정도의 깊은 손상은 해당 부위의 판재 교체가 필요하며, 접착 시공 특성상 강화마루보다 부분 교체 난이도가 높습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [롤스크린 vs 블라인드, 공간에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/roll-screen-vs-blind-choice/)
+- [발포벽지 vs 합지벽지, 벽 상태에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/foam-paper-wallpaper-by-wall/)
+- [ABS도어 vs 멤브레인, 욕실문은 답이 바뀐다](https://plainpedia.com/homesense/posts/abs-vs-membrane-bathroom-door/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [KS K ISO 24338 적층 바닥재 — 내마모성 측정](https://www.kssn.net/search/stddetail.do?itemNo=K001010146411) — 한국표준협회

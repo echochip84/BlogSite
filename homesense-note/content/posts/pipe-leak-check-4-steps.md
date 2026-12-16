@@ -191,6 +191,17 @@ disclaimer_type: "none"
 
 동배관의 일반적 수명은 20~30년입니다. 15년이 넘었다면 이음부 부식이 시작될 수 있으므로, 수압 저하나 녹물이 간헐적으로 나올 때 점검을 받아 보시는 것이 좋습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [화장실 냄새 역류, 원인별 해결 순서 3단계](https://plainpedia.com/homesense/posts/bathroom-odor-backflow-fix/)
+- [새시 누수, 원인과 책임 소재 갈리는 기준](https://plainpedia.com/homesense/posts/sash-leak-cause-liability/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [공동주택관리법 시행령 별표 4 — 하자담보책임기간](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1222&ccfNo=3&cciNo=1&cnpClsNo=1) — 법제처 찾기쉬운 생활법령정보

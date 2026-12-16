@@ -4,7 +4,7 @@ slug: "curtain-vs-adhesive-film-compare"
 description: "커튼과 시트지 중 무엇이 저비용 인테리어에 유리한지 비용 구조와 효과를 나눠 비교했습니다. 초기 가격만이 아니라 연 환산 비용과 목적별 선택 기준까지, 커튼 시트지 비교로 후회 없는 소품 선택 방법을 실제 계산과 함께 정리했습니다."
 summary: "커튼과 시트지는 서로 대체하는 소품이 아니라 바꾸는 대상이 다른 보완재입니다. 창과 빛을 다루면 커튼, 가구와 문짝 표면을 바꾸면 시트지가 유리하며 연 환산 비용까지 따지면 판단이 달라집니다."
 date: 2026-07-21T09:07:28+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-21
 draft: false
 categories: ["기타"]
 tags: ["자재선택", "공간인테리어"]
@@ -147,6 +147,17 @@ PVC 소재 시트지와 접착제는 시공 초기에 휘발성유기화합물�
 **커튼만으로 단열이 충분한가요?**
 
 보조 역할까지입니다. 여러 겹 보온 커튼은 창을 통한 열 이동을 줄여 실내 온도 유지에 도움을 주지만, 창호 자체 단열이 약하면 커튼으로 완전히 메우기는 어렵습니다. 근본 단열은 창호 성능에서 나옵니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준](https://plainpedia.com/homesense/posts/air-purifier-vs-ventilation-criteria/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [로봇청소기 vs 일반청소기, 유지비로 갈리는 선택](https://plainpedia.com/homesense/posts/robot-vacuum-vs-regular-cost/)
+- [빌트인 vs 스탠드형 가전, 공간 활용 갈리는 기준](https://plainpedia.com/homesense/posts/builtin-vs-standing-appliance-comparison/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인일
 

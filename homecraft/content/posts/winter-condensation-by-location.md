@@ -4,7 +4,7 @@ slug: "winter-condensation-by-location"
 description: "겨울마다 같은 자리에 생기는 결로와 곰팡이는 환기만으로 사라지지 않습니다. 창문·외벽·가구 뒤는 표면온도와 습기 조건이 서로 달라 차단 방법도 달라야 합니다. 이슬점 대응표와 위치별 순서로 겨울 결로 원인 방지 방법을 정리했습니다."
 summary: "결로는 습기·표면온도·공기 정체 세 조건이 겹치는 자리에만 반복되며, 위치마다 주된 원인이 다릅니다. 습기원 차단, 표면온도 올리기, 공기 순환 순서로 접근하면 환기만 반복할 때보다 훨씬 효과가 큽니다."
 date: 2026-08-05T11:38:03+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-05
 draft: false
 categories: ["계절 살림법"]
 tags: ["기초살림", "곰팡이습기"]
@@ -157,6 +157,17 @@ disclaimer_type: "none"
 
 **곰팡이가 이미 생겼다면 닦아내는 것으로 끝나나요?**
 표면 곰팡이를 제거해도 그 자리의 표면온도·습기 조건이 그대로면 재발합니다. 오염 제거는 마지막 단계이고, 그 전에 습기원과 표면온도 문제를 먼저 해결해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절별 살림 전환 루틴, 봄·여름·가을·겨울 핵심 관리축 7가지](https://plainpedia.com/homecraft/posts/seasonal-home-care-routine/)
+- [실내 습도 관리 입문, 40~60% 유지가 살림의 절반인 이유](https://plainpedia.com/homecraft/posts/indoor-humidity-control-basics/)
+- [겨울 난방비가 줄지 않는 집, 온도 설정보다 먼저 점검할 5가지](https://plainpedia.com/homecraft/posts/winter-heating-cost-checklist/)
+- [장마철 실내 습기, 제습기 없이도 잡는 환기·동선 5단계](https://plainpedia.com/homecraft/posts/rainy-season-humidity-ventilation/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

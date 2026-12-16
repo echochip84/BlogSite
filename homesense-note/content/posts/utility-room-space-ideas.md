@@ -172,6 +172,17 @@ disclaimer_type: "none"
 
 바닥에 물건을 쌓는 대신 벽부터 비우는 것이 순서입니다. 세탁기·보일러·배수구·콘센트 위치와 문 열리는 방향을 먼저 그려 두고, 그 위 빈 벽에 세로 수납을 올린 뒤, 세탁용품·청소도구·재고품을 구역으로 나눠 넣으면 다시 어질러지지 않습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [채광 부족한 방, 밝게 만드는 방법 4가지](https://plainpedia.com/homesense/posts/brighten-dark-room-lighting/)
+- [좁은 거실, 넓어 보이게 만드는 배치 3가지](https://plainpedia.com/homesense/posts/narrow-living-room-layout-tips/)
+- [통풍 안 되는 욕실, 개선하는 방법 3가지](https://plainpedia.com/homesense/posts/bathroom-ventilation-improvement/)
+- [작은 방 옷장 공간 부족, 해결법 3가지](https://plainpedia.com/homesense/posts/small-room-closet-space-fix/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [실내공기질 관리방법](https://www.ehtis.or.kr/cmn/sym/mnu/mpm/60001024/htmlMenuView.do) — 환경부 환경보건종합정보시스템

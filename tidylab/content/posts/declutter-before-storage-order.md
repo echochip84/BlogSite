@@ -4,7 +4,7 @@ slug: "declutter-before-storage-order"
 description: "수납함부터 살지 버리기부터 할지 못 정했다면, 순서에 따라 재정리 빈도와 2년 지출이 어떻게 달라지는지 실제 비용 시나리오로 비교해 판단 기준을 잡아 드립니다."
 summary: "수납함부터 채우면 정리가 끝난다는 통념은 총량을 그대로 둔 재배치일 뿐입니다. 버리기를 먼저 해야 수납용품 재구매와 반복 재정리 비용이 줄어듭니다."
 date: 2026-08-12T01:36:25+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-12
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["정리기초", "수납용품"]
@@ -145,6 +145,17 @@ B는 순서를 뒤집습니다. 먼저 옷과 주방 물건을 지난 1년 사�
 
 **버리기가 너무 어려운데 순서를 지킬 방법이 있나요?**
 한 번에 다 버리려 하지 말고 물건 종류별로 끊어서 진행하면 결정 부담이 줄어듭니다. 곤도 마리에가 제시한 의류부터 시작하는 순서가 대표적이며, 판단이 안 서는 물건은 보류 상자에 기한을 정해 따로 두면 진행이 멈추지 않습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [정리가 끝없이 반복되는 집, 총량을 못 줄인 3가지](https://plainpedia.com/tidylab/posts/endless-tidying-reduce-volume/)
+- [보이는 수납 vs 숨김 수납, 초보 집에 맞는 선택은](https://plainpedia.com/tidylab/posts/open-vs-hidden-storage/)
+- [정리 대행 vs 셀프 정리, 어떤 집에 맞을까](https://plainpedia.com/tidylab/posts/organizing-service-vs-self/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

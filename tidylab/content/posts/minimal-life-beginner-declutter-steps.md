@@ -207,3 +207,15 @@ disclaimer_type: "none"
 - [Goodbye materialism: exploring antecedents of minimalism and its impact on millennials well-being](https://pmc.ncbi.nlm.nih.gov/articles/PMC10249935/) — PMC / Frontiers in Psychology
 - [Consumer Minimalism (Wilson & Bellezza)](https://business.columbia.edu/sites/default/files-efs/pubfiles/26352/Consumer_Minimalism.pdf) — Columbia Business School / Journal of Consumer Research
 - [아름다운가게 물품기부 안내](https://www.beautifulstore.org) — 아름다운가게
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- [미니멀 라이프 흔한 오해, 다 버리는 게 아니다](https://plainpedia.com/tidylab/posts/minimalism-common-myths/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- [미니멀리스트 유형 3가지, 성향 따라 방식이 갈린다](https://plainpedia.com/tidylab/posts/find-your-minimalist-type/)
+- [하나 사면 하나 버리기, 물건 안 늘리는 원칙](https://plainpedia.com/tidylab/posts/one-in-one-out-rule/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

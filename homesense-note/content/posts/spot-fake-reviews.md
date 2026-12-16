@@ -158,6 +158,17 @@ disclaimer_type: "legal_info"
 
 먼저 후기 화면을 캡처해 증거를 확보하세요. 조작된 후기만 노출하거나 불만 후기를 감춘 행위는 표시광고법 제3조 위반 소지가 있어 공정거래위원회 신고와 한국소비자원 피해구제 신청이 가능합니다. 개별 분쟁은 전문가 확인이 필요합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [잔금 못 주겠다 할 때, 법으로 버티는 기준 3가지](https://plainpedia.com/homesense/posts/withhold-balance-payment-defect/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [표시·광고의 공정화에 관한 법률](https://www.law.go.kr/LSW/lsInfoP.do?lsId=002011) — 국가법령정보센터

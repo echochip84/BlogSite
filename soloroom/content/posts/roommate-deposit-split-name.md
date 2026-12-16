@@ -4,7 +4,7 @@ slug: "roommate-deposit-split-name"
 description: "룸메이트끼리 보증금을 1/n로 똑같이 나눠 내면 공평하다고 생각하기 쉽지만, 계약서 명의와 전입신고 여부에 따라 돌려받을 권리 자체가 달라집니다. 명의자와 비명의자의 권리 차이, 경매 시 손실 계산, 분담확인서 대안을 공식 법령으로 정리했습니다."
 summary: "보증금을 1/n로 나눠 내도 계약서에 이름이 없는 사람은 집주인에게 직접 반환을 청구할 수 없고 경매 때 우선변제도 받지 못합니다. 명의자에 대한 채권만 남으므로 분담확인서나 차용증으로 낸 돈의 성격을 미리 문서로 남겨야 안전합니다."
 date: 2026-11-08T11:38:52+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-08
 draft: false
 categories: ["룸메이트 생활법"]
 tags: ["자취기초", "생활비·예산"]
@@ -167,6 +167,17 @@ disclaimer_type: "legal_info"
 **Q. 분담확인서는 어떻게 써야 효력이 있나요?**
 
 누가 얼마를 어떤 성격으로 냈는지 특정하는 것이 핵심입니다. 각자 낸 금액, 그 돈이 대여인지 공동 출자인지, 계약 종료 시 정산 방법, 서명과 날짜를 담으면 됩니다. 여기에 실제 이체 내역과 메시지 기록이 더해지면, 명의자에게 돌려받을 권리를 다툴 때 강한 근거가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [룸메이트 구하기, 후회 없이 시작하는 6단계 순서](https://plainpedia.com/soloroom/posts/find-roommate-6-steps/)
+- [룸메이트 중도 퇴거, 보증금 떼일 때 대처 3가지](https://plainpedia.com/soloroom/posts/roommate-leave-deposit-liability/)
+- [셰어하우스 vs 원룸 독립, 비용만 보면 안 되는 이유](https://plainpedia.com/soloroom/posts/share-house-vs-oneroom-cost/)
+- [룸메이트 갈등, 손절 부르는 5가지와 해결 순서](https://plainpedia.com/soloroom/posts/roommate-conflict-rule-reset/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

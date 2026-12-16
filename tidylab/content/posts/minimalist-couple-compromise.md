@@ -4,7 +4,7 @@ slug: "minimalist-couple-compromise"
 description: "나는 비우고 싶은데 배우자는 반대해 부딪히는 분들을 위해, 정리 성향이 다른 부부가 싸우지 않고 절충하는 세 가지 방법을 실제 경험과 연구 근거로 정리했습니다. 구역 나누기부터 공유 공간 최소 기준 합의까지 오늘 바로 적용할 수 있는 방법을 담았습니다."
 summary: "정리 성향이 다른 배우자와는 서로에게 맞추기를 강요하기보다 집을 개인 구역과 공유 구역으로 나누고, 공유 공간만 최소 기준을 합의하는 절충이 현실적입니다. 배우자 물건에는 손대지 않고 내 물건부터 비우는 것이 갈등 없이 미니멀을 시작하는 출발점입니다."
 date: 2026-08-13T04:05:59+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-13
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -155,6 +155,17 @@ disclaimer_type: "none"
 **Q. 아이 물건이나 배우자의 취미 물건도 줄여야 하나요?**
 
 의미 있는 물건까지 없애는 것은 미니멀의 목적이 아닙니다. 특히 아이 용품은 성장에 따라 필요량이 달라지므로, 새로 사기보다 중고로 들이고 다 쓰면 다시 넘기는 순환 방식이 비용과 공간 모두에 유리합니다. 취미 물건은 배우자 전용 구역 안에서 스스로 관리하도록 맡기는 편이 낫습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [미니멀리스트 유형 3가지, 성향 따라 방식이 갈린다](https://plainpedia.com/tidylab/posts/find-your-minimalist-type/)
+- [불필요한 소비를 줄이는 미니멀 습관 3가지](https://plainpedia.com/tidylab/posts/minimal-spending-habits/)
+- [공짜로 받은 사은품, 집을 채우는 함정 3가지](https://plainpedia.com/tidylab/posts/freebie-clutter-trap/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인일
 

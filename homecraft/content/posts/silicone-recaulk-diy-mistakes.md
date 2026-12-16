@@ -4,7 +4,7 @@ slug: "silicone-recaulk-diy-mistakes"
 description: "셀프로 다시 바른 욕실 실리콘이 3개월 만에 또 떨어지는 이유는 손재주가 아니라 순서에 있습니다. 욕실 실리콘 셀프 재시공의 제거·바탕면·마감·경화 네 단계에서 실패가 갈리는 지점과 재료비·재작업 총비용까지 정리했습니다."
 summary: "셀프 재시공은 바르는 기술이 아니라 네 단계 순서의 문제이며, 실패는 거의 전부 제거·바탕면·마감·경화 중 한 단계를 건너뛴 데서 나옵니다. 기존 실리콘 위에 덧바르면 안쪽 균사와 유분 탓에 몇 달 안에 다시 들뜨므로, 완전 제거 후 24~48시간 경화를 지키는 것이 핵심입니다."
 date: 2026-07-28T22:27:40+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-28
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["기초살림"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 **셀프 재시공 비용은 총 얼마인가요?**
 
 공구가 없는 첫 회는 실리콘건 3~7천원, 카트리지 한두 개(초산형 2~4천원, 바이오형 5천~1만원), 제거제·헤라·마스킹테이프를 더해 1만5천~3만원 선입니다. 공구를 갖춘 다음부터는 카트리지 값만 들지만, 순서를 어겨 실패하면 재료비에 업체 비용까지 더해져 오히려 비싸집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- [실리콘 재시공 셀프 vs 업체, 3만원과 12만원의 차이](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-vs-pro/)
+- [욕실 환풍기 소음, 먼지 축적이 원인일 때 셀프 청소 순서](https://plainpedia.com/homecraft/posts/bathroom-fan-noise-dust-cleaning/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

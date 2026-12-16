@@ -4,7 +4,7 @@ slug: "wallpaper-lifting-defect-check"
 description: "도배지 들뜸 원인이 시공 결함인지 사용조건인지에 따라 하자 인정 여부가 갈립니다. 국토부 판정기준과 담보기간, 결로 예외까지 세 가지 기준으로 정리했습니다."
 summary: "도배지 들뜸·터짐은 원인 귀속, 담보기간 내 서면 청구, 지장 초래라는 세 기준을 모두 넘어야 하자로 인정됩니다. 봉투바름과 결로성 들뜸은 별도 판단이 필요합니다."
 date: 2026-07-29T12:21:04+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-29
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "자재선택"]
@@ -141,6 +141,17 @@ disclaimer_type: "legal_info"
 
 **Q. 하자 청구를 거부당하면 어떻게 하나요?**
 국토교통부 하자심사분쟁조정위원회에 하자심사를 신청할 수 있습니다. 사업주체는 청구일로부터 15일 이내에 보수하거나 보수계획을 서면으로 통보해야 하며, 이를 이행하지 않으면 법령 위반입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [층간소음, 하자로 인정받을 수 있는 조건 3가지](https://plainpedia.com/homesense/posts/floor-noise-defect-criteria/)
+- [건물 하자 vs 시공 하자, 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/defect-type-check-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

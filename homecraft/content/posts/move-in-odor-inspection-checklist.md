@@ -4,7 +4,7 @@ slug: "move-in-odor-inspection-checklist"
 description: "이사 입주 전 냄새 점검 체크리스트를 벽지·장판, 하수구 트랩, 환기 구조 세 축으로 정리했습니다. 계약 전 10분 만에 곰팡이·역류취·신축 VOC를 구분하고 특약으로 남기는 순서까지 담았습니다."
 summary: "입주 전 냄새는 벽지·장판, 하수구 트랩, 환기 구조 세 곳만 순서대로 확인하면 대부분 걸러집니다. 냄새 출처를 곰팡이·역류취·신축 VOC로 나눠 판별하고 계약 특약으로 남기는 방법을 정리했습니다."
 date: 2026-08-21T21:34:40+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-21
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -159,6 +159,17 @@ disclaimer_type: "legal_info"
 **Q. 신축이라 냄새가 나는 건 그냥 두면 빠지나요?**
 
 환기 방식에 따라 결과가 크게 갈립니다. 서울시 보건환경연구원 조사에서 창문만 열었을 때보다 환기장치와 현관문까지 함께 연 맞통풍이 톨루엔을 훨씬 더 줄였습니다. 창 배치가 맞통풍에 불리한 집은 같은 신축 냄새라도 더 오래 남으므로, 계약 전 환기 구조를 함께 보는 것이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [하수구 냄새가 올라오는 집, 트랩 건조·배관 틈 원인별 차단법 3가지](https://plainpedia.com/homecraft/posts/drain-odor-block-by-cause/)
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인일
 

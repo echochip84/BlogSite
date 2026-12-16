@@ -4,7 +4,7 @@ slug: "furniture-film-vs-paint"
 description: "낡은 붙박이장이나 문짝, 필름과 도장 중 뭘로 리폼해야 할지 헷갈리시죠. 초기 비용·내구연한·시공기간·재작업성·곡면 적합성 5가지 기준으로 점수화해 비교하고, 새로 사는 비용과도 직접 계산해 어느 쪽이 유리한지 갈림 조건을 짚어 드립니다."
 summary: "곡면이 많거나 물·열이 닿는 부위는 도장이, 평평한 민자 문짝에 예산과 기간이 빠듯하면 필름이 유리합니다. 리폼 비용은 붙박이장 기준 40만~60만 원대로, 폐기 수수료와 새 제작비를 합친 교체 비용보다 대체로 낮습니다."
 date: 2026-11-17T04:10:16+09:00
-lastmod: 2026-08-24
+lastmod: 2026-11-17
 draft: false
 categories: ["제품 추천"]
 tags: ["비용·견적", "셀프수리", "자재선택"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 **Q. 도장 리폼은 냄새 때문에 살면서 하긴 어렵죠?**
 
 우레탄 도장은 유해물질과 냄새가 있어 환기와 마스크가 필수이고 거주 중 시공은 부담이 큽니다. 다만 환경부 VOC 함유 기준을 통과한 저VOC·수성 도료를 쓰면 냄새 부담이 줄어드니, 견적 시 도료 종류를 반드시 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [대리석 vs 인조대리석, 주방 상판 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/marble-vs-engineered-stone-kitchen-countertop/)
+- [인덕션 vs 가스레인지, 주방 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/induction-gas-range-choice/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인일
 

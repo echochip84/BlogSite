@@ -4,7 +4,7 @@ slug: "home-repair-permit-rules"
 description: "집수리·리모델링 전 알아야 할 건축 규제를 정리했습니다. 대수선 허가 기준 5가지, 시공업체 면허와 1,500만원 기준, 위반건축물 이행강제금 계산까지 착공 전 확인 순서로 짚습니다."
 summary: "내 집 공사라도 내력벽·발코니·용도를 잘못 건드리면 위반건축물로 등재됩니다. 대수선 허가 5가지 기준과 이행강제금 계산으로 착공 전 위험을 걸러내는 방법을 정리합니다."
 date: 2026-11-11T13:31:00+09:00
-lastmod: 2026-08-12
+lastmod: 2026-11-11
 draft: false
 categories: ["최신 정보"]
 tags: ["계약·분쟁", "인테리어기초"]
@@ -207,6 +207,17 @@ disclaimer_type: "legal_info"
 **Q. 이미 확장된 집을 샀는데 위반건축물이면 누가 책임지나요?**
 
 이행강제금과 시정 책임은 현재 소유자에게 넘어옵니다. 매수 전 건축물대장에 위반건축물 표시가 있는지 확인하는 것이 중요하며, 표시가 있으면 대출·전세보증보험 가입이 제한될 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [실내건축공사업 면허, 1500만원 넘으면 무면허 처벌](https://plainpedia.com/homesense/posts/interior-construction-license/)
+- [발코니 확장했다 위반건축물 지정, 이행강제금 피하려면](https://plainpedia.com/homesense/posts/balcony-expansion-illegal-building/)
+- [미등록 업체에 맡긴 집수리, 하자 나면 보상받을까](https://plainpedia.com/homesense/posts/unregistered-contractor-defect-claim/)
+- [집수리 세금, 돌려받는 절세·증빙 원리 5가지](https://plainpedia.com/homesense/posts/home-repair-tax-saving/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

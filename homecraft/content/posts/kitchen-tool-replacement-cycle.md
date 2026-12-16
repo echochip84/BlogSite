@@ -4,7 +4,7 @@ slug: "kitchen-tool-replacement-cycle"
 description: "도마 행주 수세미 교체 주기를 '깨끗해 보이는가'가 아니라 흠집과 수분 기준으로 판단하는 법. 재질별 세균 생존 원리, 살균 vs 교체 판단표, 4인 가구 연간 위생 비용 계산까지 정리했습니다."
 summary: "주방 3대 세균원의 교체 신호는 외관이 아니라 흠집과 수분 잔류입니다. 수세미 1~2주, 행주 2~3주, 도마 칼자국이 깊어지는 6개월~1년이 기본 기준입니다."
 date: 2026-07-31T08:36:31+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-31
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림", "주방위생"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 
 **Q. 나무 도마와 플라스틱 도마 중 뭐가 더 위생적인가요?**
 관리만 잘하면 나무 도마의 세균 사멸력이 더 우수하다는 연구가 있습니다. 다만 나무는 완전 건조가 생명이라 젖은 채 두면 곰팡이가 생기기 쉽고, 플라스틱은 살균은 쉬워도 흠집이 나면 세균이 잔류합니다. 재질보다 흠집·건조 관리가 더 중요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- [매일·주간·월간 청소 루틴, 빠지면 나중에 배로 드는 항목 체크](https://plainpedia.com/homecraft/posts/cleaning-routine-by-frequency/)
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- [베이킹소다·구연산·과탄산소다, 섞으면 안 되는 조합과 이유](https://plainpedia.com/homecraft/posts/natural-cleaner-mixing/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

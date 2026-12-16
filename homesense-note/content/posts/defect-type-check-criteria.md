@@ -4,7 +4,7 @@ slug: "defect-type-check-criteria"
 description: "건물 하자 시공 하자 차이가 헷갈릴 때 원인·부위·판정기준 세 축으로 나누는 법을 정리했습니다. 담보기간과 청구 가능 여부가 이 세 가지에서 갈립니다."
 summary: "집에서 발견한 결함이 시공사에 청구할 수 있는 하자인지는 원인·부위·판정기준 세 축으로 갈립니다. 이 셋을 구분하면 담보기간이 남았는지, 누구에게 청구해야 하는지가 정해집니다."
 date: 2026-08-03T10:12:38+09:00
-lastmod: 2026-07-24
+lastmod: 2026-08-03
 draft: false
 categories: ["하자 대응"]
 tags: ["인테리어기초", "하자보수"]
@@ -165,6 +165,17 @@ disclaimer_type: "legal_info"
 **구두로 관리사무소에 말해두면 하자 청구가 되는 건가요?**
 
 인정되지 않습니다. 구두 요청이나 게시판 안내는 유효한 하자보수 청구로 보지 않습니다. 문자·이메일·내용증명 등 날짜가 남는 서면이나 하자심사·분쟁조정위원회 신청 같은 적극적 권리행사만 청구로 인정됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [배관 누수 의심될 때, 확인 순서 4단계로 정리](https://plainpedia.com/homesense/posts/pipe-leak-check-4-steps/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [도배지 들뜸·터짐, 하자로 인정되는 기준 3가지](https://plainpedia.com/homesense/posts/wallpaper-lifting-defect-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

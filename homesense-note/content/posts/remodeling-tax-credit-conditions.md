@@ -4,7 +4,7 @@ slug: "remodeling-tax-credit-conditions"
 description: "리모델링 세액공제라는 단일 제도는 없습니다. 대신 리모델링 지출로 세금과 공사비를 실제로 줄이는 세 가지 검증된 경로와 각각의 적용 조건, 증빙 요건을 공식 근거로 정리했습니다."
 summary: "일반 인테리어 리모델링을 곧바로 깎아 주는 세액공제는 없습니다. 대신 양도세 필요경비, 내진보강 지방세 감면, 그린리모델링 이자지원이라는 세 경로가 조건별로 존재합니다."
 date: 2026-07-21T08:55:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["최신 정보"]
 tags: ["시공업체", "정부지원"]
@@ -149,6 +149,17 @@ disclaimer_type: "financial_info"
 
 **내진보강을 하면 세금을 얼마나 줄일 수 있나요?**
 내진성능 확인을 받은 건축물은 지방세특례제한법에 따라 취득세와 일정 기간의 재산세를 경감받을 수 있습니다. 감면율과 적용 기한은 개정으로 달라지므로 공사 전 관할 시군구청과 위택스에서 최신 기준을 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [지자체 집수리 지원사업, 지역마다 다른 조건 3가지](https://plainpedia.com/homesense/posts/local-home-repair-subsidy/)
+- [에너지 효율 등급, 리모델링 지원 받는 조건 3가지](https://plainpedia.com/homesense/posts/energy-grade-remodeling-support/)
+- [집수리 지원금, 10년 안 된 집도 받을 수 있을까? 대상 조건 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-eligibility/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

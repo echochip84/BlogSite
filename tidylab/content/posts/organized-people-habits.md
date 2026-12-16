@@ -4,7 +4,7 @@ slug: "organized-people-habits"
 description: "정리 잘하는 사람 습관은 타고난 의지가 아니라 환경 설계의 결과입니다. 습관 연구로 본 5가지 공통 규칙과 하루 29분을 아끼는 적용법을 정리했습니다."
 summary: "정리를 잘하는 사람의 공통점은 강한 의지가 아니라 의지를 쓰지 않아도 되게 짜 둔 환경입니다. 습관 연구가 밝힌 5가지 규칙을 오늘 적용하는 방법까지 설명합니다."
 date: 2026-12-03T01:18:58+09:00
-lastmod: 2026-11-05
+lastmod: 2026-12-03
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -150,3 +150,14 @@ disclaimer_type: "none"
 - How are habits formed: 실생활 습관 형성 모델링 연구 — Lally 외, University College London, 2010
 
 최종 확인일: 2026년 11월 5일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [작은 습관 vs 큰 결심, 정리 오래가는 방식은](https://plainpedia.com/tidylab/posts/small-habit-vs-big-cleanup/)
+- [디지털도 어수선한 사람, 파일·사진 정리 습관](https://plainpedia.com/tidylab/posts/digital-declutter-photo-reset/)
+- [손님 오면 급히 치우는 집, 평소 습관 5가지](https://plainpedia.com/tidylab/posts/everyday-tidy-home-habits/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

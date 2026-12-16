@@ -4,7 +4,7 @@ slug: "condensing-boiler-worth-it"
 description: "일반 보일러가 싸서 이득이라는 계산은 지금 대부분 지역에서 깨졌습니다. 대기관리권역 의무화와 연료비 역전을 총소유비용으로 직접 계산해, 가정용 보일러 선택 기준을 정리합니다."
 summary: "일반 보일러가 콘덴싱보다 싸다는 계산은 대기관리권역 의무화와 연료비 역전으로 이미 뒤집혔습니다. 설치비 차액이 몇 년 만에 회수되는지 직접 계산해 보여드립니다."
 date: 2026-08-12T17:05:25+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-12
 draft: false
 categories: ["제품 추천"]
 tags: ["가전제품", "비용·견적", "정부지원"]
@@ -155,6 +155,17 @@ disclaimer_type: "none"
 
 **Q. 친환경 보일러 교체 지원금은 얼마나 받나요?**
 일반 가구는 대체로 10만 원 안팎, 기초생활수급자·차상위계층 등 저소득층은 최대 60만 원까지 지원받을 수 있습니다. 금액과 예산은 지자체·연도별로 다르므로, 교체 전에 관할 시·군·구나 가정용 보일러 인증 시스템에서 그해 기준을 확인하는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [페인트 색상, 샘플과 다르게 나오는 이유 3가지](https://plainpedia.com/homesense/posts/paint-color-looks-different/)
+- [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

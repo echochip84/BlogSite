@@ -4,7 +4,7 @@ slug: "exclusive-supply-area-gap"
 description: "전용면적 공급면적 차이를 4겹 면적 구조와 전용률로 풀어 84㎡가 왜 공급 34평·전용 25평으로 갈리는지 직접 계산으로 보여드립니다. 집을 볼 때 확인할 세 숫자 기준까지 정리했습니다."
 summary: "34평은 공급면적 기준이고 실제 독립 사용 공간인 전용면적은 84㎡, 약 25.4평입니다. 같은 84㎡라도 전용률과 서비스면적에 따라 체감 넓이가 달라지므로 숫자 하나가 아니라 구조를 봐야 합니다."
 date: 2026-08-24T09:27:09+09:00
-lastmod: 2026-08-12
+lastmod: 2026-08-24
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초"]
@@ -155,6 +155,17 @@ disclaimer_type: "none"
 
 **Q. 같은 84㎡인데 오피스텔이 아파트보다 좁은 이유는요?**
 표기 기준이 다르기 때문입니다. 아파트는 보통 공급면적을, 오피스텔은 계약면적을 분양면적으로 씁니다. 오피스텔은 전용률이 30~40%로 낮고 발코니도 없어, 같은 84㎡ 계약면적이라도 실제 전용 공간은 아파트보다 훨씬 작습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- [아파트 vs 주택, 인테리어 진행 방식이 갈리는 이유](https://plainpedia.com/homesense/posts/apartment-vs-house-interior-difference/)
+- [인테리어 대금, 선지급 50% 넘기면 안 되는 이유](https://plainpedia.com/homesense/posts/interior-payment-schedule/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

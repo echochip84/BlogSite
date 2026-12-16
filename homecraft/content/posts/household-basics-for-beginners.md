@@ -4,7 +4,7 @@ slug: "household-basics-for-beginners"
 description: "살림은 재능이 아니라 원리로 익히는 기술입니다. 오염의 산-알칼리 짝맞추기, 세탁 온도 원칙, 주방 3대 세균원 관리, 관리 주기 설계, 66일 습관화까지 초보가 가장 먼저 익힐 기본기 7가지를 공식 근거와 계산 사례로 정리했습니다."
 summary: "살림은 타고나는 재능이 아니라 몇 가지 원리와 반복 가능한 시스템으로 익히는 기술입니다. 오염의 화학, 세탁 온도, 주방 위생, 관리 주기, 습관화까지 7가지 기본기를 순서대로 익히면 누구나 살림을 몸에 붙일 수 있습니다."
 date: 2026-08-05T14:32:08+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-05
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림", "청소루틴"]
@@ -222,6 +222,18 @@ disclaimer_type: "none"
 **도마는 나무와 플라스틱 중 뭐가 더 위생적인가요**?
 
 새 제품일 때는 큰 차이가 없지만 흠집이 생긴 뒤에는 관리 방식이 갈립니다. UC 데이비스 연구에서 나무 도마는 세균을 흡수한 뒤 내부에서 사멸시키는 반면, 칼자국이 깊어진 플라스틱 도마는 틈에 세균이 남아 표백 후에도 잔존하는 경향이 확인됐습니다. 재질보다 중요한 것은 육류·어류·채소용 도마를 구분하고 흠집이 깊어지면 교체하는 습관입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [베이킹소다·구연산·과탄산소다, 섞으면 안 되는 조합과 이유](https://plainpedia.com/homecraft/posts/natural-cleaner-mixing/)
+- [매일·주간·월간 청소 루틴, 빠지면 나중에 배로 드는 항목 체크](https://plainpedia.com/homecraft/posts/cleaning-routine-by-frequency/)
+- [도마·행주·수세미, 주방 3대 세균원의 관리 주기와 교체 신호](https://plainpedia.com/homecraft/posts/kitchen-tool-replacement-cycle/)
+- [세탁기 냄새, 원인 3가지와 냄새 유형별 해결 순서](https://plainpedia.com/homecraft/posts/washing-machine-odor-by-type/)
+- [첫 살림 시작 전 갖춰야 할 청소도구 9가지 체크리스트](https://plainpedia.com/homecraft/posts/starter-cleaning-toolkit-checklist/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "dish-rack-vs-dishwasher-space"
 description: "좁은 주방에서 식기건조대와 식기세척기 중 무엇이 자리를 덜 차지할까요. 6인용 카운터탑 치수와 상시 노출 건조대의 숨은 점유 면적, 설치비와 물·전기 비용까지 실제 숫자로 따져 판단 기준을 정리했습니다."
 summary: "식기세척기가 무조건 자리를 잡아먹는다는 생각은 24시간 상시 노출된 식기건조대의 점유를 계산에서 빼놓은 착시입니다. 6인용 카운터탑은 건조대가 있던 자리를 대신할 수 있어, 좁은 주방일수록 오히려 동선이 정리되는 경우가 많습니다."
 date: 2026-11-25T05:30:27+09:00
-lastmod: 2026-08-12
+lastmod: 2026-11-25
 draft: false
 categories: ["주방 수납법"]
 tags: ["공간활용", "주방정리"]
@@ -138,6 +138,17 @@ disclaimer_type: "none"
 **좁은 주방인데 식기건조대를 계속 쓰는 게 낫지 않나요?**
 
 건조대는 하루 24시간 조리대를 점유하고 그 위에 물건이 쌓이기 쉽습니다. 설거지 발생 빈도가 낮고 카운터 여유 폭이 30cm도 안 된다면 접이식 건조대나 건조 매트가 낫지만, 매일 두 끼 이상 설거지가 나오는 집은 6인용 세척기가 자리를 오히려 정리해 줍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 골든존 배치, 매일 쓰는 것부터 손닿는 높이로](https://plainpedia.com/tidylab/posts/kitchen-golden-zone-layout/)
+- [밀폐용기 유리 vs 플라스틱, 주방엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/glass-plastic-container-pick/)
+- [냄비 걸이 vs 서랍 수납, 좁은 주방 선택 기준](https://plainpedia.com/tidylab/posts/pot-rack-vs-drawer-storage/)
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

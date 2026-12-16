@@ -4,7 +4,7 @@ slug: "winter-heating-cost-checklist"
 description: "난방 온도를 낮췄는데도 겨울 난방비가 그대로라면 원인은 온도계가 아니라 새는 열입니다. 외풍·창문·보일러 모드·배관·단열 5가지를 절감률과 함께 점검하는 실전 기준을 정리했습니다."
 summary: "난방비가 줄지 않는 진짜 원인은 온도가 아니라 집이 열을 붙잡지 못하는 구조입니다. 온도 조절보다 먼저 점검할 5가지를 절감 효과 순서로 정리합니다."
 date: 2026-07-30T13:13:33+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-30
 draft: false
 categories: ["계절 살림법"]
 tags: ["기초살림", "생활비용"]
@@ -170,6 +170,17 @@ disclaimer_type: "none"
 
 **도시가스 절약 캐시백은 어떻게 받나요?**
 한국가스공사의 도시가스 절약 캐시백에 신청한 뒤, 동절기 사용량을 전년 같은 기간보다 3퍼센트 이상 줄이면 절감률 구간에 따라 1㎥당 일정액을 돌려받습니다. 자동 가입이 아니므로 신청이 필요하며, 세부 기준은 확인일 기준 공식 사이트에서 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절별 살림 전환 루틴, 봄·여름·가을·겨울 핵심 관리축 7가지](https://plainpedia.com/homecraft/posts/seasonal-home-care-routine/)
+- [겨울 결로가 반복되는 집, 창문·벽·가구 위치별 원인과 차단 순서](https://plainpedia.com/homecraft/posts/winter-condensation-by-location/)
+- [실내 습도 관리 입문, 40~60% 유지가 살림의 절반인 이유](https://plainpedia.com/homecraft/posts/indoor-humidity-control-basics/)
+- [장마철 실내 습기, 제습기 없이도 잡는 환기·동선 5단계](https://plainpedia.com/homecraft/posts/rainy-season-humidity-ventilation/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

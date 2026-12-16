@@ -4,7 +4,7 @@ slug: "dryer-unsafe-clothes-check"
 description: "건조기에 넣으면 안 되는 옷은 열에 줄고 녹고 부서지고 기능이 죽는 네 유형으로 갈립니다. 울·스판덱스 등 12가지 대표 품목과 라벨의 사각형 안 원 기호 읽는 법, 잘못 돌렸을 때 손실까지 소재별 판단 기준으로 정리했습니다."
 summary: "건조기 손상은 열수축·열변성·구조손상·기능저하 네 경로로 나뉩니다. 라벨의 사각형 안 원 기호와 12가지 대표 품목을 유형별로 판단하면 비가역 손상을 피할 수 있습니다."
 date: 2026-12-07T05:56:29+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-07
 draft: false
 categories: ["세탁 관리법"]
 tags: ["세탁관리", "기초살림"]
@@ -169,6 +169,17 @@ disclaimer_type: "none"
 **Q. 저온·섬세 코스로 돌리면 어떤 옷이든 괜찮나요?**
 
 저온 코스는 열 손상 위험을 낮추지만 회전에 의한 물리력까지 없애지는 못합니다. 장식이 달린 옷, 접착 심지가 들어간 정장, 탄성이 생명인 수영복은 저온이라도 반복하면 구조와 기능이 손상됩니다. 저온 코스는 면·합성 일반 의류의 손상을 줄이는 장치이지 모든 옷의 면허증은 아닙니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세탁 전 분류부터 건조까지, 빨래 전 과정의 판단 기준 7단계](https://plainpedia.com/homecraft/posts/laundry-full-process-guide/)
+- [건조기 옷 줄어듦, 소재별 수축률 차이와 복원 가능한 3가지 방법](https://plainpedia.com/homecraft/posts/restore-shrunken-clothes-by-fabric/)
+- [분리세탁 기준 4가지, 색상·소재·오염도·용도로 나누는 원칙](https://plainpedia.com/homecraft/posts/laundry-sorting-four-rules/)
+- [세탁물 곰팡이 얼룩, 소재별 제거 가능 여부와 3단계 처리 순서](https://plainpedia.com/homecraft/posts/mold-stain-fabric-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

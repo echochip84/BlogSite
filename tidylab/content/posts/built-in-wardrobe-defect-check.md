@@ -4,7 +4,7 @@ slug: "built-in-wardrobe-defect-check"
 description: "붙박이장 하자 점검을 설치 당일 끝내는 6가지 기준과, 문짝 휨·규격 오차별로 무상수리·교환·환급 중 무엇을 요구할 수 있는지 공식 기준으로 정리했습니다."
 summary: "붙박이장 하자는 설치자가 떠나기 전 6가지만 확인하면 대부분 잡힙니다. 문짝 휨과 규격 오차는 공정위 기준상 무상수리가 아니라 교환까지 요구할 수 있는 항목입니다."
 date: 2026-12-08T04:26:09+09:00
-lastmod: 2026-11-10
+lastmod: 2026-12-08
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["공간활용"]
@@ -153,6 +153,17 @@ disclaimer_type: "legal_info"
 품질보증기간 안의 정상 사용 중 하자라면 수리·교환·운반·검사 비용은 모두 사업자가 부담하는 것이 원칙입니다. 다만 소비자의 취급 잘못이나 제3자가 손댄 경우는 예외입니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [선반 수납 셀프 vs 업체, 비용·하자 갈리는 기준](https://plainpedia.com/tidylab/posts/shelf-install-diy-vs-pro/)
+- [붙박이장 vs 시스템장, 전월세엔 뭐가 맞을까](https://plainpedia.com/tidylab/posts/builtin-vs-system-wardrobe-rental/)
+- [수납 리모델링 전 점검 체크리스트 8가지](https://plainpedia.com/tidylab/posts/storage-remodel-prep-checklist/)
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처
 

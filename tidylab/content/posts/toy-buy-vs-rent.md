@@ -4,7 +4,7 @@ slug: "toy-buy-vs-rent"
 description: "장난감을 계속 사야 할지 대여로 돌려야 할지 고민이라면, 연간 완구 지출과 장난감 도서관 연회비를 실제로 비교해 손익분기와 선택 기준을 정리했습니다. 사는 게 유리한 장난감과 빌리는 게 유리한 장난감을 조건별로 나눠 판단할 수 있습니다."
 summary: "장난감은 전부 사는 것도, 전부 빌리는 것도 정답이 아니며 매일 오래 쓰는 것은 사고 대형·단기 흥미 완구는 빌리는 혼합 전략이 비용과 공간 모두에 유리합니다. 공공 장난감 도서관은 연회비 1만원 수준으로 총량 관리의 가장 저렴한 출발점입니다."
 date: 2026-07-21T08:45:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["아이방 정리법"]
 tags: ["미니멀라이프", "아이방정리"]
@@ -165,6 +165,17 @@ disclaimer_type: "none"
 
 **안 쓰는 장난감은 어떻게 처분하나요?**
 상태가 좋으면 아름다운가게 등 기부 단체에 기부해 기부금영수증을 받거나, 중고로 나눔·판매할 수 있습니다. 중고 거래 시에는 KC 안전인증 여부를 확인해야 하며, 미인증 어린이 제품의 판매·중개는 법으로 제한됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [안 쓰는 장난감 처분법, 도서관·기부·중고](https://plainpedia.com/tidylab/posts/toy-disposal-donate-reuse/)
+- [장난감 수납, 바구니 vs 서랍 뭐가 맞을까](https://plainpedia.com/tidylab/posts/toy-basket-vs-drawer/)
+- [장난감이 계속 늘어나는 집, 총량 지키는 법](https://plainpedia.com/tidylab/posts/toy-amount-rotation-rules/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

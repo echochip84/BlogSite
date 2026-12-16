@@ -4,7 +4,7 @@ slug: "mold-recurrence-recheck-causes"
 description: "곰팡이를 닦아냈는데 같은 자리에 또 생긴다면 원인이 3층 중 하나가 남은 것입니다. 습기 근원·잔존 균사·환경 사각지대를 순서대로 재점검하는 기준과 비용을 정리했습니다."
 summary: "곰팡이 재발은 습기 근원, 자재 속 잔존 균사, 환경 사각지대 중 하나라도 남았다는 신호입니다. 세 층을 순서대로 재점검해야 반복 지출을 끊을 수 있습니다."
 date: 2026-07-16T09:20:16+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-16
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수"]
@@ -145,6 +145,17 @@ EPA와 환경보건포털은 상대습도 60퍼센트 미만, 이상적으로는
 
 **곰팡이 재발이 건강에 영향을 주나요?**
 환경보건포털은 곰팡이 포자가 알레르기 비염, 천식 악화, 호흡기 자극과 관련된다고 설명합니다. 재발이 반복되는 공간은 포자 농도가 계속 유지되므로 근원 해결이 건강 측면에서도 중요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [균열 보수 후 재발, 확인할 점 3가지](https://plainpedia.com/homesense/posts/crack-repair-recurrence-check/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [곰팡이 닦아도 3일이면 다시 생기는 집의 공통 원인 2가지](https://plainpedia.com/homesense/posts/wall-mold-cause-response/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

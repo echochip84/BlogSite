@@ -139,6 +139,17 @@ disclaimer_type: "legal_info"
 
 품목별로 다릅니다. 일반적으로 도배·마루는 1년, 방수·타일은 1~3년, 전기·설비는 1~2년을 기준으로 합니다. 계약서에 품목별 하자보수 기간과 보증서 발급 여부를 명시해 두어야 실효성이 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [공사 지연돼도 어쩔 수 없을까? 위약금 청구 기준 정리](https://plainpedia.com/homesense/posts/construction-delay-penalty-claim/)
+- [인테리어 견적서, 받자마자 확인할 5가지](https://plainpedia.com/homesense/posts/interior-estimate-checklist/)
+- [인테리어 표준계약서, 서명 전 확인할 조항 5가지](https://plainpedia.com/homesense/posts/standard-contract-clauses-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처와 확인일
 
 - [건설산업지식정보시스템(KISCON) 건설업체 조회](https://www.kiscon.net/) — 국토교통부

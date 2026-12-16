@@ -1,1 +1,2 @@
-/ /homesense/ 301
+# Plainpedia root (/) serves the unified hub portal (public/index.html) directly.
+# Add legacy 301 consolidation rules below as needed during pruning.

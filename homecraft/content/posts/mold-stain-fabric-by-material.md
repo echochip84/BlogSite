@@ -4,7 +4,7 @@ slug: "mold-stain-fabric-by-material"
 description: "빨래 곰팡이 얼룩 제거 방법은 소재마다 정답이 다릅니다. 흰 면과 색깔옷·울·실크가 왜 갈리는지, 살균·표백·건조 3단계 순서와 소재별 제거 가능 여부를 원리와 실제 비용으로 정리했습니다."
 summary: "옷 곰팡이 얼룩은 '빨면 지워지는 때'가 아니라 균이 섬유에 남긴 색소라, 살균과 표백을 나눠 처리해야 합니다. 흰 면·폴리에스터는 3단계로 살릴 수 있지만 색깔옷과 동물성 섬유는 처리제 선택을 틀리면 옷을 버립니다."
 date: 2026-11-14T10:22:51+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-14
 draft: false
 categories: ["세탁 관리법"]
 tags: ["곰팡이습기", "세탁관리"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 **옷장 곰팡이 재발을 막으려면 어떻게 보관해야 하나요?**
 
 곰팡이는 습기와 유기물이 있으면 다시 자라므로, 입었던 옷은 바로 세탁하고 완전히 말린 뒤에 넣는 것이 기본입니다. 드라이클리닝한 옷은 비닐 커버를 벗겨 습기를 빼고, 옷장에는 제습제를 두고 문을 수시로 열어 통풍합니다. 특히 장마철에는 세탁 바구니에 젖은 옷과 마른 옷을 함께 오래 쌓아 두지 않는 것이 세탁물 곰팡이를 예방하는 가장 확실한 방법입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- [세탁 전 분류부터 건조까지, 빨래 전 과정의 판단 기준 7단계](https://plainpedia.com/homecraft/posts/laundry-full-process-guide/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

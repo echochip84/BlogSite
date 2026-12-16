@@ -220,3 +220,15 @@ NPR(2026)의 아이방 정리 관련 보도에서도 전문가들은 아이에�
 - [Overwhelmed by kid clutter? Get organized with these 7 smart tips](https://www.vpm.org/npr-news/npr-news/2026-04-10/overwhelmed-by-kid-clutter-get-organized-with-these-7-smart-tips) — NPR / VPM
 
 이 글의 최종 확인일: 2026-07-09
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- [장난감이 계속 늘어나는 집, 총량 지키는 법](https://plainpedia.com/tidylab/posts/toy-amount-rotation-rules/)
+- [블록·레고 쏟아지는 방, 조각 안 잃는 수납](https://plainpedia.com/tidylab/posts/lego-block-piece-storage/)
+- [인형·피규어 넘치는 방, 선별과 전시 수납](https://plainpedia.com/tidylab/posts/doll-figure-display-storage/)
+- [그림책·전집 넘치는 방, 아이 책장 정리법](https://plainpedia.com/tidylab/posts/kids-bookshelf-rotation/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

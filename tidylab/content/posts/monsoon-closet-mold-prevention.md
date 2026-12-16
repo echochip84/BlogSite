@@ -4,7 +4,7 @@ slug: "monsoon-closet-mold-prevention"
 description: "장마철마다 옷장 안쪽 옷에 곰팡이가 피는 이유는 옷장 습도가 60%를 넘겨 방치되기 때문입니다. 곰팡이가 생기는 세 조건과 제습제·제습기·천연제습 선택 기준, 이미 핀 곰팡이 옷을 되살리는 세탁 단계까지 시즌 비용을 계산해 정리했습니다."
 summary: "장마철 옷장 곰팡이는 상대습도 60% 이상·온도 20~30도·옷에 남은 피지라는 세 조건이 겹칠 때 핍니다. 이 중 통제 가능한 습도를 제습제와 환기로 60% 아래로 낮추면 곰팡이는 대부분 예방되고, 이미 핀 곰팡이도 초기라면 과탄산소다 세탁으로 되살릴 수 있습니다."
 date: 2026-07-21T09:01:46+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["옷장 정리실"]
 tags: ["정리기초", "습기관리"]
@@ -143,6 +143,17 @@ disclaimer_type: "none"
 
 **제습제는 옷장 위와 아래 중 어디에 두는 게 좋나요?**
 위와 아래 모두에 두는 것이 좋습니다. 수증기는 건조한 공기보다 가벼워 위로 올라가는 성질이 있지만, 옷장 바닥은 공기 순환이 막혀 습기가 정체되고 찬 바닥면에 결로가 생기기 쉽습니다. 상단 모서리와 하단 구석에 나눠 배치하면 옷장 전체 습도를 고르게 낮출 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [옷이 많아도 입을 게 없는 이유와 해결법](https://plainpedia.com/tidylab/posts/closet-full-nothing-to-wear/)
+- [안 입는 옷 판별법, 1년 규칙의 함정](https://plainpedia.com/tidylab/posts/one-year-rule-clothes-trap/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

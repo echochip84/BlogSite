@@ -148,3 +148,14 @@ Q씨는 결국 지체상금 청구를 철회할 수밖에 없었습니다. 이 �
 - 지체상금 (찾기쉬운 생활법령정보) — 법제처
 - 공사대금등·지체상금 판례 — 국가법령정보센터
 - 도급계약 체결시 '지체상금 검토'의 중요성 — MC뉴스
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

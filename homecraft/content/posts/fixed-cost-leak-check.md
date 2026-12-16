@@ -4,7 +4,7 @@ slug: "fixed-cost-leak-check"
 description: "자취 월 고정비가 어디서 새는지 모르겠다면, 월세·통신비·구독료 등 7개 항목을 순서대로 짚는 점검표로 확인하세요. 항목별 판단 기준과 실제 계산 예시까지 담았습니다."
 summary: "자취 월 고정비는 월세·관리비·통신비·공과금·구독료·정기결제·보험 7개 항목만 점검하면 새는 돈이 드러납니다. 각 항목의 판단 기준과 연간 환산 계산으로 우선순위를 정하는 법을 정리했습니다."
 date: 2026-08-12T18:13:31+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-12
 draft: false
 categories: ["자취 살림 입문"]
 tags: ["생활비용", "자취살림"]
@@ -157,6 +157,17 @@ disclaimer_type: "none"
 **Q. 관리비가 매달 다른데 이것도 고정비로 봐야 하나요?**
 
 정액으로 청구되는 부분은 고정비, 사용량에 따라 달라지는 부분은 변동비로 나눠 보는 것이 정확합니다. 관리비 고지서에서 청소비·공용전기·승강기 유지비처럼 매달 같은 금액은 고정비로, 세대 난방·수도처럼 달라지는 금액은 변동비로 분리해 점검하면 어디를 조정할 수 있는지 보입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 관리비 폭탄, 원인 4가지부터 점검하기](https://plainpedia.com/homecraft/posts/studio-maintenance-fee-causes/)
+- [자취 보증금 안 돌려줄 때, 순서대로 대응 3단계](https://plainpedia.com/homecraft/posts/deposit-return-delay-steps/)
+- [원룸 계약 전, 놓치면 후회하는 점검 9가지](https://plainpedia.com/homecraft/posts/one-room-lease-inspection-checklist/)
+- [자취방 하자 발견 시, 집주인 수선 요청 3단계](https://plainpedia.com/homecraft/posts/rental-defect-landlord-repair/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

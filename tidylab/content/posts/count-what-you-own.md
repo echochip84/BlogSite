@@ -4,7 +4,7 @@ slug: "count-what-you-own"
 description: "비울 물건을 고르기 전에 내가 가진 물건의 총량부터 가늠하는 3축 자가진단법을 정리했습니다. 가정 평균 소유량과 비교해 어느 칸이 넘치는지, 실제로 쓰는 물건은 얼마나 되는지 숫자로 확인하는 순서를 담았습니다."
 summary: "물건 총량은 하나하나 셀 필요 없이 표본 추정·평균 비교·가동률 세 축으로 진단하면 충분합니다. 이 글은 30분 안에 내 소유 규모와 과잉 지점을 숫자로 파악하는 방법을 안내합니다."
 date: 2026-11-26T05:44:09+09:00
-lastmod: 2026-10-29
+lastmod: 2026-11-26
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 
 **안 쓰는 물건을 그냥 창고에 보관하면 안 되나요?**
 보관에는 공간 비용이 듭니다. 한국 셀프스토리지 소형 유닛이 월 3~5만 원대이고, 집 안에 두더라도 1인당 주거면적이 평균 36.0㎡로 한정된 공간을 잉여 물건이 차지합니다. 보관은 결정을 미루는 비용이라는 점을 함께 따져 봐야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [더는 못 비우는 정체기, 다음 단계로 넘는 법](https://plainpedia.com/tidylab/posts/minimalism-plateau-next-step/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

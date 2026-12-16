@@ -4,7 +4,7 @@ slug: "defect-recognition-criteria"
 description: "업체가 하자가 아니라고 발뺌할 때, 국토부 하자판정기준 고시가 정한 하자 인정 4가지 조건과 조사 방법을 근거로 확인하는 방법을 정리했습니다."
 summary: "하자냐 아니냐는 업체 말이 아니라 국토부 고시가 정한 4가지 조건으로 갈립니다. 기간·원인·지장·귀책 요건을 하나씩 대입하면 발뺌의 근거가 있는지 스스로 판단할 수 있습니다."
 date: 2026-11-05T09:07:15+09:00
-lastmod: 2026-08-13
+lastmod: 2026-11-05
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "계약·분쟁"]
@@ -149,6 +149,17 @@ disclaimer_type: "legal_info"
 국토부 자료 기준 최근 5년간(2020~2025년 8월) 하자심사 신청 12,005건 중 67.5%가 실제 하자로 판정됐습니다. 부위·공종을 특정하고 입증자료를 갖추면 인정 가능성이 올라갑니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [층간소음, 하자로 인정받을 수 있는 조건 3가지](https://plainpedia.com/homesense/posts/floor-noise-defect-criteria/)
+- [누수 곰팡이 vs 결로 곰팡이, 해결법이 갈리는 3가지](https://plainpedia.com/homesense/posts/leak-mold-vs-condensation-mold/)
+- [도배지 들뜸·터짐, 하자로 인정되는 기준 3가지](https://plainpedia.com/homesense/posts/wallpaper-lifting-defect-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "contractor-disappearance-response-steps"
 description: "공사 중 인테리어 업체가 연락 두절됐을 때 증거 동결부터 내용증명, 보증금 청구, 지급명령·소송까지 4단계 대응 순서와 단계별 비용·회수 가능액을 구체적으로 안내합니다."
 summary: "연락 두절은 세 가지 유형으로 나뉘고 유형마다 최적 대응이 다릅니다. 증거 동결 → 내용증명 → 보증·소비자원 → 지급명령·형사 병행 순으로 움직이되, 회수액은 낸 돈이 아니라 기성고 정산으로 결정됩니다."
 date: 2026-07-13T08:47:37+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-13
 draft: false
 categories: ["업체 견적"]
 tags: ["하자보수", "계약·분쟁"]
@@ -148,6 +148,17 @@ disclaimer_type: legal_info
 공사대금 관련 청구권은 3년의 단기소멸시효가 적용됩니다. 시간이 갈수록 업체 자산 추적도 어려워지므로, 연락 두절이 확인되면 내용증명으로 소멸시효 중단 기점을 만들고 가급적 빠르게 지급명령·소송으로 넘어가시기 바랍니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [견적에 없는 추가 비용, 무조건 내야 할까? 대처 순서 3단계](https://plainpedia.com/homesense/posts/unexpected-extra-cost-response/)
+- [시공 중 다른 자재 발견, 확인할 점 3가지](https://plainpedia.com/homesense/posts/material-mismatch-check/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

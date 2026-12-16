@@ -118,3 +118,14 @@ disclaimer_type: "none"
 - 대한건축학회 온라인 건축용어사전 — 대한건축학회
 - 인테리어 용어 총정리 (현장 핵심 기초 용어) — LX Z:IN
 - 몰딩이란? 뜻, 종류, 시공 방법 — LX Z:IN
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [견적이 300만원 이상 싸면 의심해야 할 이유 4가지](https://plainpedia.com/homesense/posts/low-quote-contractor-red-flags/)
+- [인테리어 마감재, 초보가 헷갈리는 종류 5가지 기준](https://plainpedia.com/homesense/posts/interior-finish-material-types/)
+- [인테리어 전 집 상태 점검, 공사 범위 갈리는 6가지](https://plainpedia.com/homesense/posts/pre-remodel-home-inspection/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

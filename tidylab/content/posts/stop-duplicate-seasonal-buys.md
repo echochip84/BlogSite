@@ -4,7 +4,7 @@ slug: "stop-duplicate-seasonal-buys"
 description: "계절이 바뀔 때마다 있는 줄도 모르고 계절용품 중복 구매를 반복한다면 원인은 물건이 아니라 재고가 안 보이는 구조에 있습니다. 저장처 3층 분류와 기온 기준 전환 점검으로 같은 물건을 두 번 사지 않는 법을 직접 만든 프레임으로 정리했습니다."
 summary: "계절용품 중복 구매는 물건을 아껴 쓰지 못해서가 아니라 저장처가 흩어져 재고가 안 보일 때 생깁니다. 전환 2~3주 전 기온을 신호 삼아 3층으로 나눈 보관처를 한 번 훑으면 대부분 막을 수 있습니다."
 date: 2026-08-04T08:40:03+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-04
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "미니멀라이프", "정리기초"]
@@ -133,6 +133,17 @@ disclaimer_type: "none"
 **재고 목록은 앱으로 관리해야 하나요?**
 
 도구보다 갱신 습관이 중요합니다. 사진 한 장을 보관 박스 겉면과 휴대폰 앨범에 같이 남기는 방식이 앱보다 오래 유지되는 경우가 많습니다. 앱은 넣고 빼는 순간 바로 갱신할 자신이 있을 때만 효과가 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [전기장판·온수매트 보관, 열선 고장과 화재 막는 법](https://plainpedia.com/tidylab/posts/electric-mat-storage-safe/)
+- [제습기·가습기 비수기 보관, 곰팡이 냄새 막는 관리](https://plainpedia.com/tidylab/posts/dehumidifier-humidifier-storage-care/)
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

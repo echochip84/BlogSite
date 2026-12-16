@@ -198,3 +198,14 @@ disclaimer_type: "none"
 - [실내공기질 관리 — 곰팡이](https://www.ehtis.or.kr/cmn/sym/mnu/mpm/111021211/htmlCnView.do) — 환경보건포털
 
 이 글의 최종 확인일: 2026년 7월 10일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [새시 누수, 원인과 책임 소재 갈리는 기준](https://plainpedia.com/homesense/posts/sash-leak-cause-liability/)
+- [누수는 무조건 윗집 책임일까? 책임 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/waterproofing-failure-downstairs-leak-responsibility/)
+- [도배지 들뜸·터짐, 하자로 인정되는 기준 3가지](https://plainpedia.com/homesense/posts/wallpaper-lifting-defect-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

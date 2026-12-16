@@ -4,7 +4,7 @@ slug: "landlord-repair-obligation-cases"
 description: "전월세 집에 보일러 고장·누수·곰팡이 같은 하자가 생겼을 때, 민법 제623·626조와 대법원 판례를 기준으로 임대인 수선의무가 인정되는 4가지 경우와 수리비 청구 절차를 실제 사례로 짚습니다."
 summary: "빌린 집의 하자라고 세입자가 무조건 부담하는 것은 아닙니다. 대규모 수선은 원칙적으로 집주인 몫이며, 4가지 경계선으로 책임을 가릴 수 있습니다."
 date: 2026-08-16T16:03:37+09:00
-lastmod: 2026-08-10
+lastmod: 2026-08-16
 draft: false
 categories: ["하자 대응"]
 tags: ["계약·분쟁", "하자보수"]
@@ -169,3 +169,14 @@ disclaimer_type: "legal_info"
 - [이거 누가 고쳐요? 집주인 VS 세입자](https://www.korea.kr/news/policyNewsView.do?newsId=148960531) — 정책브리핑
 
 최종 확인일: 2026-08-10
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [하자보수 비용, 세대와 관리주체 중 누가 낼까?](https://plainpedia.com/homesense/posts/defect-repair-cost-burden/)
+- [하자분쟁조정 vs 소송, 시간·비용으로 고르는 기준](https://plainpedia.com/homesense/posts/defect-mediation-vs-lawsuit/)
+- [균열 위험도, 셀프로 자가진단하는 체크 4가지](https://plainpedia.com/homesense/posts/crack-risk-self-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

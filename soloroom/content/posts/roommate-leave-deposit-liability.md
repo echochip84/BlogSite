@@ -4,7 +4,7 @@ slug: "roommate-leave-deposit-liability"
 description: "룸메이트가 계약 도중 나갔다면 나간 사람 몫만 빠진다는 생각부터 버려야 합니다. 공동임차 연대책임 원리와 명의승계·대체 룸메이트·분담확인서라는 세 가지 대처를 공식 법령과 실제 금액 계산으로 정리했습니다."
 summary: "공동임차 계약에서는 룸메이트가 나가도 남은 사람이 보증금·월세 전액 책임을 질 수 있습니다. 명의승계, 대체 룸메이트 승계, 분담확인서 세 가지 대처를 조건별로 정리합니다."
 date: 2026-11-03T13:15:43+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-03
 draft: false
 categories: ["룸메이트 생활법"]
 tags: ["자취기초"]
@@ -144,6 +144,17 @@ disclaimer_type: "legal_info"
 **Q. 보증금은 나간 사람 지분만 따로 돌려받을 수 있나요?**
 
 원칙적으로 어렵습니다. 판례는 보증금 반환채권을 불가분채권으로 보아, 지분을 나눠 정했더라도 계약 자체가 분리되지는 않는다고 봅니다. 보증금은 계약이 끝날 때 임대인이 임차인 측에 한꺼번에 반환하는 것이 원칙이므로, 중간 정산은 남은 사람과 나가는 사람 사이에서 처리하는 것이 현실적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [룸메이트 갈등, 손절 부르는 5가지와 해결 순서](https://plainpedia.com/soloroom/posts/roommate-conflict-rule-reset/)
+- [룸메이트 계약서, 서명 전 볼 조항 7가지](https://plainpedia.com/soloroom/posts/roommate-contract-clause-check/)
+- [룸메이트 계약, 공동명의와 전대차 차이 3가지](https://plainpedia.com/soloroom/posts/roommate-cosign-vs-sublease/)
+- [룸메이트 보증금, 1/n로 나누면 생기는 문제 2가지](https://plainpedia.com/soloroom/posts/roommate-deposit-split-name/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

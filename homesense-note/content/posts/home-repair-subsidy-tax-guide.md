@@ -4,7 +4,7 @@ slug: "home-repair-subsidy-tax-guide"
 description: "집수리 지원금과 세제 혜택은 소득·주택 소유형태·노후도·공사 성격 네 가지 조건으로 대상이 갈립니다. 수선유지급여부터 그린리모델링 이자지원, 양도세 필요경비까지 내가 받을 수 있는 제도를 조건별로 정리했습니다."
 summary: "집수리 지원은 소득 요건형·소득 무관형·세제 혜택형으로 나뉘고, 대상 여부는 네 가지 조건으로 판별됩니다. 조건별 제도와 신청 기준을 한 번에 비교해 내게 맞는 길을 찾도록 정리했습니다."
 date: 2026-07-28T07:07:08+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-28
 draft: false
 categories: ["최신 정보"]
 tags: ["정부지원"]
@@ -215,6 +215,18 @@ disclaimer_type: "financial_info"
 
 **Q. 지원금과 세금 감면을 동시에 받을 수 있나요?**
 제도별 목적이 다르면 병행할 수 있지만, 같은 성격의 지원이 겹치면 제한됩니다. 예를 들어 수선유지급여가 가능한 자가는 저소득층 에너지효율개선사업에서 제외되므로, 신청 전 중복 여부를 반드시 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [에너지 효율 등급, 리모델링 지원 받는 조건 3가지](https://plainpedia.com/homesense/posts/energy-grade-remodeling-support/)
+- [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
+- [집수리 지원금, 10년 안 된 집도 받을 수 있을까? 대상 조건 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-eligibility/)
+- [그린리모델링 보조금, 신청 절차 4단계](https://plainpedia.com/homesense/posts/green-remodeling-subsidy-steps/)
+- [인테리어 세액공제, 신청 절차 4단계](https://plainpedia.com/homesense/posts/interior-tax-credit-steps/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

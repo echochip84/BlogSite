@@ -170,3 +170,14 @@ disclaimer_type: "financial_info"
 - [2026년도 기준 중위소득 고시](https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1487098) — 보건복지부
 
 > 본 글은 일반적인 정보 제공을 목적으로 하며, 특정 금융상품의 권유나 투자·대출 자문이 아닙니다. 개별 사안은 반드시 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
+- [단열 지원사업, 신청 방법과 대상 조건 3가지](https://plainpedia.com/homesense/posts/insulation-support-apply-guide/)
+- [리모델링 세액공제, 받을 수 있는 조건 3가지](https://plainpedia.com/homesense/posts/remodeling-tax-credit-conditions/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "leafy-greens-keep-fresh"
 description: "잎채소 보관 시들지 않게 하는 핵심은 냉장고 성능이 아니라 물기·밀폐·온도 3가지입니다. 표면 물기는 빼고 습도는 높이는 원리와 1~2인 가구 폐기 비용까지 계산해 정리했습니다."
 summary: "잎채소가 금방 시드는 건 냉장고가 나빠서가 아니라 표면 물기·밀폐·온도가 어긋났기 때문입니다. 물기는 닦아 빼고 습도는 밀폐로 가두며 0~4℃ 야채칸에 두면 보관 기간이 며칠 이상 늘어납니다."
 date: 2026-12-10T05:17:05+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-10
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -145,6 +145,17 @@ disclaimer_type: "none"
 **Q. 채소를 사과와 같이 보관하면 안 되나요?**
 
 상추 같은 잎채소는 에틸렌에 민감해 사과·바나나·토마토와 함께 두면 노화와 갈변이 빨라집니다. 에틸렌을 내뿜는 과일은 별도 칸에 두거나 봉지를 분리해 보관하는 것이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 살림 입문, 조리·보관·정리 3축으로 잡는 기본기 7가지](https://plainpedia.com/homecraft/posts/kitchen-basics-cook-store-tidy/)
+- [스테인리스 냄비 눌어붙음, 예열·기름·온도 순서만 바꾸면 달라진다](https://plainpedia.com/homecraft/posts/stainless-pan-preheat-oil-order/)
+- [식용유 산패 확인법 3가지, 냄새·거품·색으로 교체 시점 판단](https://plainpedia.com/homecraft/posts/cooking-oil-rancidity-check/)
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "digital-declutter-photo-reset"
 description: "휴대폰 사진·다운로드·메일이 쌓여 어수선한 사람을 위한 디지털 정리 습관. 주1회 리셋과 유입 순간 분류로 저장공간 비용과 인지 피로를 함께 줄이는 방법을 연구 근거와 계산으로 정리했습니다."
 summary: "디지털 정리의 핵심은 한 번의 대청소가 아니라 주1회 사진·다운로드 폴더를 리셋하는 루틴입니다. 삭제 결정을 3초 안에 끝내는 판단 기준을 만들면 저장 비용과 피로가 함께 줄어듭니다."
 date: 2026-07-25T16:53:51+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-25
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -155,6 +155,17 @@ disclaimer_type: "none"
 
 **사진이 이미 수천 장인데 어디서부터 손대야 하나요?**
 과거 전체를 한 번에 정리하려 하지 마시고, 오늘부터 들어오는 사진만 주간 리셋으로 관리하세요. 과거분은 스크린샷 앨범처럼 지우기 쉬운 범주 하나만 골라 짬 날 때 비우면 부담이 크게 줄어듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 잘하는 사람의 공통 습관 5가지, 의지가 아니다](https://plainpedia.com/tidylab/posts/organized-people-habits/)
+- [몰아서 정리하다 지치는 사람, 분산하는 법](https://plainpedia.com/tidylab/posts/binge-cleaning-distribute/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -177,6 +177,17 @@ disclaimer_type: "legal_info"
 **Q. 잔금은 전체 공사비의 몇 퍼센트가 적절한가요?**
 실무에서는 준공 후 지급하는 잔금을 전체 금액의 10~20% 수준으로 설정하는 경우가 많습니다. 유보하는 잔금이 예상 하자 보수비를 상회해야 실제 지렛대가 되므로, 마감 위주 공사라면 15% 안팎을 기준으로 잡는 편이 안전합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [붙박이장 vs 시스템옷장, 수납 효율 갈리는 기준](https://plainpedia.com/homesense/posts/builtin-vs-system-wardrobe/)
+- [철거 공사 전 반드시 확인할 원칙 4가지](https://plainpedia.com/homesense/posts/demolition-basics-check-principles/)
+- [인테리어 시작 전, 놓치면 후회하는 준비물 7가지](https://plainpedia.com/homesense/posts/pre-start-interior-prep-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [실내건축·창호 공사 표준계약서 제정](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156264697) — 공정거래위원회

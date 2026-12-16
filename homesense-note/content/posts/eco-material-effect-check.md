@@ -4,7 +4,7 @@ slug: "eco-material-effect-check"
 description: "친환경 자재의 높은 가격이 실제 실내 공기질 효과로 이어지는지 헷갈리는 분을 위해, 등급 표시와 실측 방출량의 차이부터 프리미엄 대비 저감 폭 계산, 돈값 여부를 가리는 확인법 3가지까지 공식 기준을 근거로 정리했습니다."
 summary: "친환경 자재의 가격 차이는 방출 등급의 상한값 차이일 뿐, 실제 실내 농도는 자재의 실측 방출량과 총 사용면적, 환기로 결정됩니다. 시험성적서 실측치, 시공 후 측정값, 면적·환기 조건을 확인하면 프리미엄이 값어치를 하는지 판단할 수 있습니다."
 date: 2026-07-19T15:57:32+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-19
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택", "하자보수"]
@@ -140,6 +140,17 @@ disclaimer_type: "medical_info"
 
 **신축 아파트는 실내 공기질 측정 결과를 받아볼 수 있나요?**
 실내공기질 관리법상 신축 공동주택 시공자는 폼알데하이드 등 7개 물질을 측정해 입주 7일 전까지 지자체에 제출하고, 입주 7일 전부터 60일간 게시판 등에 공고해야 합니다. 입주 예정이라면 이 공고를 확인해 실제 측정값이 권고기준 이내인지 볼 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자재는 저렴한 걸 써도 될까? 후회하는 사례 3가지](https://plainpedia.com/homesense/posts/cheap-material-regret-cases/)
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- [수납가구 사이즈, 잘못 재면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/furniture-size-measuring-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

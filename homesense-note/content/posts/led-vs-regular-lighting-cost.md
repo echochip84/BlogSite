@@ -4,7 +4,7 @@ slug: "led-vs-regular-lighting-cost"
 description: "같은 밝기를 내는 데 LED는 백열등 전력의 15%만 씁니다. 전구 1개 연간 절감액과 회수기간을 실제 요금 단가로 계산하고, 어디는 바꾸고 어디는 두어도 되는지 기준을 정리했습니다."
 summary: "LED는 같은 밝기에 소비전력이 백열등의 15% 수준이라 전기료 차이가 큽니다. 다만 절감액은 사용시간·누진구간·기존 조명 종류에 따라 크게 갈립니다."
 date: 2026-07-14T09:13:01+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-14
 draft: false
 categories: ["제품 추천"]
 tags: ["공간인테리어"]
@@ -162,6 +162,17 @@ disclaimer_type: "none"
 **Q. LED 조명도 전기요금 누진 구간에 영향을 주나요?**
 
 조명이 차지하는 전력이 줄면 월 총사용량이 낮아져, 아슬아슬하게 상위 구간에 걸치던 집은 한 단계 아래로 내려갈 수 있습니다. 이 경우 조명뿐 아니라 그달 전체 전력의 단가가 낮아지므로 체감 절감액이 계산보다 커질 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [히든도어 vs 일반도어, 비용 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/hidden-door-cost-compare/)
+- [일체형 비데 vs 분리형, 욕실 크기로 갈리는 선택](https://plainpedia.com/homesense/posts/bidet-integrated-vs-separate/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [대리석 vs 인조대리석, 주방 상판 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/marble-vs-engineered-stone-kitchen-countertop/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

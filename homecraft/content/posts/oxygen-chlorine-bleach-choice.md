@@ -4,7 +4,7 @@ slug: "oxygen-chlorine-bleach-choice"
 description: "락스가 모든 얼룩에 최고라는 통념은 틀렸습니다. 산소계·염소계 표백제의 산화 원리부터 얼룩 5유형과 소재별 선택 기준, 절대 섞으면 안 되는 조합까지 공식 자료로 정리했습니다."
 summary: "표백제 선택은 얼룩 종류와 소재로 갈립니다. 색소·타닌과 색상·모직에는 산소계, 흰색 면의 강한 살균에는 염소계가 유리하며 두 제품을 섞으면 유독가스가 발생합니다."
 date: 2026-11-18T05:57:04+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-18
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 **표백제 두 종류를 같이 넣으면 더 강력하지 않나요?**
 
 위험합니다. 염소계와 산성 성분·다른 세제가 만나면 유독한 염소가스가 발생해 호흡기 점막을 손상시킵니다. 표백력이 합쳐지는 것이 아니라 서로 중화되며 유해가스만 남습니다. 절대 혼합하지 않습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- [셀프 탈취 vs 전문 업체, 비용·효과 기준으로 판단이 갈리는 조건](https://plainpedia.com/homecraft/posts/odor-removal-diy-vs-pro/)
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

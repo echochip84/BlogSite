@@ -162,6 +162,17 @@ disclaimer_type: "none"
 **Q. 6가지 기준으로도 결론이 안 나는 물건은 어떻게 하나요?**
 여섯 질문에 모두 애매하다면 즉시 버리지 말고 '보류 상자'에 담아 날짜를 적고 눈에 안 보이는 곳에 두시기 바랍니다. 정해 둔 기간(보통 1~3개월) 동안 한 번도 찾지 않았다면 없어도 되는 물건이므로 그때 처분하면 됩니다. 결정을 무기한 미루는 것과 기한을 정해 유예하는 것은 다르며, 유예는 결정 피로를 줄이면서 후회를 막는 안전장치입니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [버릴까 둘까 고민될 때, 3가지 판단 기준 비교](https://plainpedia.com/tidylab/posts/declutter-decision-rules/)
+- [이사 전 정리 체크리스트, 버릴 물건 9곳 점검](https://plainpedia.com/tidylab/posts/moving-declutter-checklist/)
+- [안 쓰는 물건 처분 3가지 길, 기부·중고·폐기 기준](https://plainpedia.com/tidylab/posts/unused-item-disposal-routes/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 확인일
 
 - [Experimental Tests of the Endowment Effect and the Coase Theorem](https://ideas.repec.org/a/ucp/jpolec/v98y1990i6p1325-48.html) — Journal of Political Economy (Kahneman, Knetsch & Thaler, 1990)

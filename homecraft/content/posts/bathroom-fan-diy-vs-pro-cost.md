@@ -4,7 +4,7 @@ slug: "bathroom-fan-diy-vs-pro-cost"
 description: "욕실 환풍기 소음이 청소로 잡히지 않아 교체를 결정했다면, 셀프와 업체 중 무엇이 이득인지 전원 연결 방식·규격·덕트 상태 세 가지로 가릅니다. 셀프 3~6만원과 업체 9~17만원의 실제 손익분기까지 욕실 환풍기 교체 셀프 업체 비용 비교를 사례 계산으로 짚습니다."
 summary: "욕실 환풍기 교체는 전원이 플러그식이고 규격이 같으면 셀프로 3~6만원에 끝나지만, 직결식 배선이거나 사이즈·타공을 바꿔야 하면 업체(9~17만원)에 맡기는 편이 안전합니다. 교체 여부는 전원 연결 방식, 규격 일치, 덕트·천장 접근성 세 가지로 판단하는 것이 가장 확실합니다."
 date: 2026-08-04T08:40:05+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-04
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["살림도구", "기초살림"]
@@ -156,6 +156,17 @@ disclaimer_type: "none"
 
 **Q. 셀프로 하다가 안 되면 어떻게 하나요?**
 무리하게 진행하지 말고 원래 제품을 다시 끼운 뒤 차단기를 올려 두고 업체를 부르는 편이 안전합니다. 배선이나 타공을 억지로 건드리면 감전·누수 위험이 생기고, 결국 셀프 비용에 업체 비용이 더해져 총액이 커지기 때문입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 환풍기 소음, 먼지 축적이 원인일 때 셀프 청소 순서](https://plainpedia.com/homecraft/posts/bathroom-fan-noise-dust-cleaning/)
+- [실리콘 재시공 셀프 vs 업체, 3만원과 12만원의 차이](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-vs-pro/)
+- [비데 셀프 설치 vs 기사 설치, 3만원 차이의 실제 조건](https://plainpedia.com/homecraft/posts/bidet-diy-vs-pro-install/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

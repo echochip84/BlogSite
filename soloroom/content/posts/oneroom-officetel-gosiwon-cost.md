@@ -4,7 +4,7 @@ slug: "oneroom-officetel-gosiwon-cost"
 description: "원룸 오피스텔 고시원 차이를 보증금·월세·관리비·전입신고·계약안정성 5축으로 비교합니다. 명목 월세만 보면 고시원이 싸지만 세액공제와 실비 관리비를 넣으면 총비용 순위가 뒤집히는 계산까지 예산 구간별로 정리했습니다."
 summary: "첫 자취방 총비용은 보증금이 아니라 관리비와 전입신고 가능 여부에서 갈립니다. 명목 월세로는 고시원이 가장 싸지만 세액공제·실비 관리비를 넣으면 순위가 바뀝니다."
 date: 2026-12-03T05:44:06+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-03
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "생활비·예산"]
@@ -149,6 +149,17 @@ disclaimer_type: "legal_info"
 
 **Q. 관리비가 낮은 매물이 무조건 유리한가요?**
 아닙니다. 정액관리비가 낮아도 그 안에 전기·가스가 빠져 있으면 성수기 공과금이 별도로 붙어 총 부담이 더 클 수 있습니다. 관리비 총액이 아니라 포함·제외 항목을 확인하고 계절별 실비를 더해 비교해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [처음 자취 준비, 순서 안 지키면 꼬이는 7단계](https://plainpedia.com/soloroom/posts/solo-living-prep-order/)
+- [원룸 월세 vs 전세, 사회초년생 유리한 기준 5가지](https://plainpedia.com/soloroom/posts/wolse-jeonse-compare-guide/)
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전입신고·확정일자 차이, 이 순서 3단계면 안전](https://plainpedia.com/soloroom/posts/move-in-report-fixed-date-order/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인
 

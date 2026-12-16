@@ -4,7 +4,7 @@ slug: "carpet-rug-odor-by-material"
 description: "카펫에서 냄새가 나는데 물세탁을 해도 될지 막막하다면 소재부터 확인해야 합니다. 폴리에스터·울·면·폴리프로필렌별로 세탁 가능 여부가 갈리는 세 가지 기준과, 냄새가 재발하는 진짜 원인, 전문 클리닝을 맡길 손익 분기까지 최종 확인일 기준으로 정리했습니다."
 summary: "카펫·러그 냄새의 물세탁 가능 여부는 세탁 라벨의 물세탁 기호, 소재의 열·수분 민감도, 배접 접착 방식 세 가지로 갈립니다. 폴리에스터는 유분과 미생물막 때문에 표면 탈취만으로는 냄새가 재발하므로, 소재 조건을 먼저 확인한 뒤 세탁 방식을 정하는 것이 손실을 막는 길입니다."
 date: 2026-12-12T01:17:06+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-12
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 
 **Q. 냄새가 자꾸 재발하는데 무엇이 문제인가요?**
 표면 탈취만 하고 발생원인 유분·미생물층을 그대로 두었기 때문입니다. 베이킹소다와 진공은 표면 분자만 처리하므로 며칠 뒤 습기와 만나면 냄새가 다시 올라옵니다. 세탁이 가능한 소재라면 세제로 발생원을 씻어내고, 건조를 빠르게 끝내는 것이 재발 방지의 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- [커피·와인·카레 색소 얼룩, 소재에 따라 대응이 달라지는 3가지 조건](https://plainpedia.com/homecraft/posts/pigment-stain-material-guide/)
+- [오래돼 굳은 얼룩, 되살려 빼는 3단계와 포기 기준](https://plainpedia.com/homecraft/posts/revive-old-set-stains/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

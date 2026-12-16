@@ -4,7 +4,7 @@ slug: "pot-rack-vs-drawer-storage"
 description: "냄비 걸이와 서랍 수납, 좁은 주방에서 뭘 골라야 할지 냄비 무게·걸이 내하중·기름 노출 3가지 기준으로 나눠 실제 대입표와 비용까지 비교해 정리했습니다."
 summary: "냄비 걸이와 서랍은 공간을 아끼는 방식 자체가 다릅니다. 냄비 무게와 걸이 내하중, 임대·벽 조건, 기름 노출 세 가지로 갈리며 무쇠 냄비가 많으면 무타공 걸이는 대부분 감당하지 못합니다."
 date: 2026-07-19T16:09:59+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-19
 draft: false
 categories: ["주방 수납법"]
 tags: ["공간활용", "주방정리"]
@@ -160,6 +160,17 @@ Q. 전세인데 벽에 냄비 걸이를 달아도 되나요?
 Q. 걸이에 걸어 둔 냄비는 왜 기름때가 더 끼나요?
 
 조리 중 튄 기름 입자가 공기 중 먼지와 붙어 노출된 표면에 막을 만들기 때문입니다. 문이 있는 서랍·수납장 안은 이 노출이 차단되지만, 벽에 걸린 냄비는 상시 노출돼 주기적으로 닦아야 합니다. 조리가 잦은 주방일수록 청소 부담을 함께 계산해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [식기건조대 vs 식기세척기, 좁은 주방엔 뭐가 나을까](https://plainpedia.com/tidylab/posts/dish-rack-vs-dishwasher-space/)
+- [냄비·프라이팬 세워 꽂기, 겹쳐 쌓으면 안 되는 이유](https://plainpedia.com/tidylab/posts/pot-pan-vertical-storage/)
+- [밀폐용기 유리 vs 플라스틱, 주방엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/glass-plastic-container-pick/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

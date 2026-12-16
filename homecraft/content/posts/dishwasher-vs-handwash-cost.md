@@ -4,7 +4,7 @@ slug: "dishwasher-vs-handwash-cost"
 description: "식기세척기는 손설거지보다 물을 6배 적게 쓰지만, 전기·세제까지 더한 현금 운영비는 오히려 비슷하거나 더 나올 수 있습니다. 아리수 실단가로 1회·월 실비를 직접 계산해 답이 갈리는 3가지 조건을 정리했습니다."
 summary: "식기세척기는 물을 6분의 1만 쓰지만 전기 때문에 총 현금 비용은 손설거지와 비슷할 수 있습니다. 답은 가구원 수·설거지 횟수·온수 습관 세 조건에서 갈립니다."
 date: 2026-07-25T09:42:43+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-25
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -162,6 +162,17 @@ disclaimer_type: "none"
 
 **1인 가구도 식기세척기를 사는 게 이득인가요?**
 설거지 양이 적고 매번 가득 채워 돌리기 어려운 1인 가구라면 물·전기·비용 모두 손설거지가 유리할 수 있습니다. 소량을 물 받아 씻으면 20~30L로 끝나는데, 소형 식기세척기도 한 번 돌리면 전기가 그대로 들기 때문입니다. 시간 절약과 위생을 우선한다면 소형 무설치형이 선택지가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 살림 입문, 조리·보관·정리 3축으로 잡는 기본기 7가지](https://plainpedia.com/homecraft/posts/kitchen-basics-cook-store-tidy/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- [숫돌 vs 샤프너 vs 전동 연마기, 칼 종류별 갈기 도구 선택 기준](https://plainpedia.com/homecraft/posts/knife-sharpening-tools-compared/)
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

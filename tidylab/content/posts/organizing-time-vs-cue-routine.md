@@ -4,7 +4,7 @@ slug: "organizing-time-vs-cue-routine"
 description: "정리 루틴을 밤 9시 같은 시각에 묶을지, 설거지 뒤 같은 행동에 붙일지 고민된다면 예측기억 연구와 비용 시나리오로 둘을 비교해 내 상황에 맞는 쪽을 고르는 기준을 정리했습니다."
 summary: "대부분은 정해진 시각보다 이미 하는 행동 뒤에 붙이는 계기 방식이 더 오래갑니다. 다만 일정이 매일 똑같은 사람에게는 시간 고정이 더 나을 때도 있습니다."
 date: 2026-12-04T01:01:37+09:00
-lastmod: 2026-11-06
+lastmod: 2026-12-04
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -144,6 +144,17 @@ if-then 형태로 "무엇을 한 직후에 하겠다"를 미리 정해 두면 �
 
 **Q. 두 방식을 섞어 써도 되나요?**
 됩니다. 아침 정리는 출근 준비 직후라는 행동에 붙이고, 주간 대청소만 토요일 오전이라는 시각에 고정하는 식으로, 성격이 다른 정리를 각각 다른 트리거에 배정하는 편이 현실적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- [정해진 자리 vs 유동 수납, 유지 쉬운 방식은](https://plainpedia.com/tidylab/posts/fixed-vs-flexible-storage/)
+- [매일 조금 vs 몰아서 정리, 유지되는 습관은](https://plainpedia.com/tidylab/posts/daily-vs-batch-tidying/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

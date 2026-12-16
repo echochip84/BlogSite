@@ -4,7 +4,7 @@ slug: "seasonal-appliance-storage-basics"
 description: "선풍기·히터·에어컨을 대충 넣었다가 고장 낸 적 있다면 꼭 확인하세요. 세척·완전건조·원박스·라벨 4단계로 다음 해 바로 쓰는 계절가전 보관 기초를 비용과 원리까지 정리했습니다."
 summary: "계절가전은 쓰는 계절이 아니라 넣는 순간 고장 납니다. 세척·완전건조·원박스·라벨 4단계가 습기·먼지·파손·분실을 각각 막습니다."
 date: 2026-08-03T21:23:43+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-03
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리", "정리기초"]
@@ -158,6 +158,17 @@ disclaimer_type: "none"
 **Q. 에어컨은 시즌이 끝나면 그냥 꺼두면 되나요?**
 
 전원만 끄면 내부 습기가 남아 곰팡이가 번식합니다. 냉방 사용을 끝낼 때 송풍 모드를 20~30분 돌려 내부를 말린 뒤 전원을 차단하는 것이 다음 해 냄새를 줄이는 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [선풍기·히터 보관, 고장 없이 넣어두는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-care/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- [안 쓰는 계절가전, 폐가전 무상방문수거로 버리는 법](https://plainpedia.com/tidylab/posts/free-seasonal-appliance-pickup/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

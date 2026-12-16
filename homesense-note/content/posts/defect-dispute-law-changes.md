@@ -4,7 +4,7 @@ slug: "defect-dispute-law-changes"
 description: "최근 공동주택 하자 관련 법이 담보책임기간의 성격, 주택인도증서, 판정기준·정보공개 세 축에서 바뀌었습니다. 국토안전관리원 공식 데이터로 하자 분쟁 추세까지 함께 확인하고 내 아파트가 어느 기준을 적용받는지 판단하도록 돕습니다."
 summary: "하자 관련 법의 최근 핵심 변화는 담보책임기간의 성격 전환, 주택인도증서 의무화, 판정기준·정보공개 강화 세 가지입니다. 처리 사건의 절반 이상이 각하·취하로 끝나는 공식 데이터를 근거로 기산점 관리와 청구 시점이 왜 중요해졌는지 설명합니다."
 date: 2026-07-31T08:48:27+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-31
 draft: false
 categories: ["최신 정보"]
 tags: ["하자보수", "계약·분쟁", "정부지원"]
@@ -195,6 +195,18 @@ disclaimer_type: "legal_info"
 **Q. 하자가 많은 건설사인지 미리 확인할 수 있나요?**
 
 국토교통부가 반기마다 하자 판정 건수가 많은 건설사 명단을 공개하고 있습니다. 분양 전에 시공사의 하자 판정 이력을 참고 자료로 확인해 볼 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주택 하자 법령, 직접 확인하는 방법 3가지](https://plainpedia.com/homesense/posts/check-housing-defect-law/)
+- [리모델링 세액공제, 받을 수 있는 조건 3가지](https://plainpedia.com/homesense/posts/remodeling-tax-credit-conditions/)
+- [지자체 집수리 지원사업, 지역마다 다른 조건 3가지](https://plainpedia.com/homesense/posts/local-home-repair-subsidy/)
+- [노후주택 개보수 지원사업, 신청 절차 4단계](https://plainpedia.com/homesense/posts/old-house-repair-subsidy-steps/)
+- [단열 지원사업, 신청 방법과 대상 조건 3가지](https://plainpedia.com/homesense/posts/insulation-support-apply-guide/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

@@ -4,7 +4,7 @@ slug: "work-home-space-boundary"
 description: "재택근무 집이 어수선한 진짜 원인은 방 크기가 아닙니다. 물건에 소속을 주는 3영역 지정과 경계 신호로, 좁은 원룸에서도 일과 생활을 나누는 재택근무 정리 습관을 정리했습니다."
 summary: "재택근무 집이 어수선한 원인은 방이 좁아서가 아니라 물건에 소속이 없어서입니다. 업무·생활·공용 3영역으로 소속을 정하고 경계 신호를 만들면 좁은 집에서도 일과 생활이 분리됩니다."
 date: 2026-11-08T10:02:42+09:00
-lastmod: 2026-08-12
+lastmod: 2026-11-08
 draft: false
 categories: ["정리 습관법"]
 tags: ["공간활용", "정리기초"]
@@ -165,6 +165,17 @@ disclaimer_type: "none"
 
 **Q. 정리를 해도 며칠 지나면 다시 뒤섞이는 이유가 뭔가요?**
 정리된 상태를 만들었을 뿐 유지 규칙을 설계하지 않았기 때문입니다. 물건마다 소속과 자리가 정해져 있고, 근무 종료라는 기존 행동에 정리를 붙여두면 의지가 아니라 습관으로 되돌려집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

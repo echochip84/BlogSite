@@ -4,7 +4,7 @@ slug: "pre-remodel-home-inspection"
 description: "인테리어 전 집 상태 점검은 배관·전기·단열·창호·바닥·곰팡이 여섯 은폐부에서 시작합니다. 자가 점검 신호를 공사 범위와 예산으로 연결하는 판단 기준을 정리했습니다."
 summary: "인테리어 견적과 공사 범위를 가르는 것은 마감이 아니라 숨은 은폐부입니다. 배관·전기·단열·창호·바닥·곰팡이 6가지를 공사 전에 직접 점검하면 어디까지 손대야 할지 가늠이 섭니다."
 date: 2026-11-23T02:45:47+09:00
-lastmod: 2026-11-01
+lastmod: 2026-11-23
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초", "하자보수"]
@@ -129,6 +129,17 @@ disclaimer_type: "none"
 
 **Q. 점검 결과는 어떻게 기록해 두는 게 좋을까요?**
 항목별로 날짜가 찍힌 사진과 짧은 메모를 남기는 것이 가장 확실합니다. 결로 자국, 녹물, 바닥 단차 같은 신호는 계절이나 시간에 따라 달라지므로, 사진 기록이 있으면 업체 상담과 추후 하자 다툼에서 모두 근거가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어, 이사 전에 할까 후에 할까? 조건별 3가지 기준](https://plainpedia.com/homesense/posts/renovation-before-after-moving/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- [리모델링 vs 인테리어, 공사 범위로 갈리는 차이](https://plainpedia.com/homesense/posts/remodeling-vs-interior-difference/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

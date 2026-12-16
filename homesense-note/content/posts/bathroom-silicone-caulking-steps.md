@@ -4,7 +4,7 @@ slug: "bathroom-silicone-caulking-steps"
 description: "욕실 실리콘 코킹 셀프 시공의 핵심은 밑작업입니다. 곰팡이 재발 원리, 실리콘 종류 선택, 셀프와 업체 비용 비교까지 순서 4단계로 정리해 재시공 실패를 막는 기준을 제시합니다."
 summary: "욕실 실리콘 코킹의 수명은 새 실리콘 솜씨가 아니라 기존 실리콘·곰팡이를 걷어내는 밑작업이 좌우합니다. 제거·탈지·비드·건조 4단계와 종류 선택·비용 판단 기준을 정리했습니다."
 date: 2026-07-21T09:01:28+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-21
 draft: false
 categories: ["셀프 수리"]
 tags: ["셀프수리"]
@@ -154,6 +154,17 @@ disclaimer_type: "none"
 **시공 후 언제부터 물을 써도 되나요?** 실리콘이 완전히 경화되기까지 24~48시간은 물 접촉을 피해야 합니다. 겉은 몇 시간이면 굳지만 속은 하루 넘게 걸립니다. 이 시간을 못 지키면 속이 무른 상태에서 물이 스며 접착이 떨어지고 곰팡이가 빨리 돌아옵니다.
 
 **초산형 실리콘 냄새가 시큼한데 문제가 있나요?** 초산형은 경화 과정에서 아세트산을 방출해 시큼한 냄새가 나는 정상 반응이지만, 이 산 성분이 거울 뒷면 코팅과 금속을 부식시킬 수 있습니다. 거울·수전 주변에는 무초산형을 쓰는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [셀프로 하면 무조건 쌀까? 실패 시 재시공 비용 정리](https://plainpedia.com/homesense/posts/self-repair-failure-cost/)
+- [변기 물 새는 소리, 셀프 해결 순서 3단계](https://plainpedia.com/homesense/posts/toilet-running-sound-self-fix/)
+- [싱크대 배수구 막힘, 셀프 해결 순서 3단계](https://plainpedia.com/homesense/posts/sink-drain-unclog-steps/)
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

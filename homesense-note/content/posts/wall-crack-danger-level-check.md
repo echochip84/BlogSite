@@ -151,3 +151,14 @@ disclaimer_type: "none"
 - 건축물 안전점검 및 정밀안전진단 세부지침 — 국토교통부
 - 오래된 아파트의 벽체 균열, 구조적으로 위험한 신호일까? — 재능넷
 - 건물 안전관리 - 안전점검의 종류 및 실시시기 — 법제처
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [균열 위험도, 셀프로 자가진단하는 체크 4가지](https://plainpedia.com/homesense/posts/crack-risk-self-check/)
+- [중대하자와 일반하자, 책임기간이 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-tiers/)
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

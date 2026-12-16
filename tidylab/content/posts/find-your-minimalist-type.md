@@ -4,7 +4,7 @@ slug: "find-your-minimalist-type"
 description: "미니멀리스트 유형은 하나가 아닙니다. 본질 추구형·경험 중시형·절약 실용형 세 가지 미니멀 성향을 전문가 정의와 연구로 구분하고, 나에게 맞는 방식을 고르는 자가진단 기준까지 정리했습니다."
 summary: "미니멀리스트는 동기에 따라 본질 추구형·경험 중시형·절약 실용형으로 갈립니다. 텅 빈 집은 여러 방식 중 하나일 뿐, 자기 성향에 맞는 유형을 먼저 아는 것이 실패 없는 시작입니다."
 date: 2026-12-11T01:34:15+09:00
-lastmod: 2026-11-13
+lastmod: 2026-12-11
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -169,6 +169,17 @@ disclaimer_type: "none"
 **Q. 가족과 성향이 다르면 미니멀리즘이 불가능한가요?**
 
 불가능하지 않습니다. 공용 공간은 최소 기준만 합의하고, 개인 공간은 각자의 유형대로 두는 분리 전략이 현실적입니다. 상대의 물건을 대신 버리는 순간 갈등이 시작되므로 통제 범위를 내 물건으로 한정하는 것이 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [곤마리 정리법 vs 미니멀리즘, 무엇이 다를까](https://plainpedia.com/tidylab/posts/konmari-vs-minimalism/)
+- [불필요한 소비를 줄이는 미니멀 습관 3가지](https://plainpedia.com/tidylab/posts/minimal-spending-habits/)
+- [배우자와 미니멀 성향이 다를 때 절충법 3가지](https://plainpedia.com/tidylab/posts/minimalist-couple-compromise/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

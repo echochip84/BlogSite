@@ -4,7 +4,7 @@ slug: "deposit-return-legal-steps"
 description: "계약이 끝났는데 집주인이 보증금을 미룬다면, 내용증명부터 임차권등기명령·지급명령까지 세입자가 밟을 수 있는 5단계 절차와 비용, 지연이자 계산법을 순서대로 정리했습니다."
 summary: "계약 만료 시 보증금 반환은 새 세입자 유무와 무관한 집주인의 의무입니다. 통보·내용증명·임차권등기명령·집행권원 확보·강제집행 5단계로 대응하면 됩니다."
 date: 2026-11-06T12:56:56+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-06
 draft: false
 categories: ["이사 준비 체크"]
 tags: ["자취기초", "방구하기·이사"]
@@ -160,6 +160,17 @@ disclaimer_type: "legal_info"
 
 **Q. 지급명령과 소송 중 무엇이 더 빠른가요?**
 집주인이 반환 의무를 다투지 않는다면 지급명령이 약 2개월로 빠르고 저렴합니다. 다만 이의신청이 들어오면 정식 소송으로 넘어가므로, 잠적하거나 의무를 부인하는 집주인이라면 처음부터 소송을 택하는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
+- [이사 관리비 정산, 2년치 장기수선충당금 돌려받는 법](https://plainpedia.com/soloroom/posts/moving-out-management-fee-refund/)
+- [원룸 이사 비용, 30만원 아끼는 절약 포인트 6가지](https://plainpedia.com/soloroom/posts/studio-moving-cost-save/)
+- [이사 인터넷, 해지하면 위약금 이전하면 0원인 기준](https://plainpedia.com/soloroom/posts/moving-internet-transfer-fee/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

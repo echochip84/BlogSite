@@ -209,6 +209,18 @@ disclaimer_type: "none"
 **Q. 리바운드를 끊으려면 어디부터 손대야 하나요?**
 가장 자주 어질러지는 한 구역(보통 현관·식탁·소파 주변)을 골라 그 구역 물건의 정위치와 총량부터 확정하세요. 집 전체를 한 번에 뒤엎으면 반드시 리바운드가 옵니다. 한 구역이 2주간 유지되는 것을 확인한 뒤 옆 구역으로 확장하는 방식이 가장 안전합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [물건이 계속 늘어나는 이유와 유입 막는 4규칙](https://plainpedia.com/tidylab/posts/stop-stuff-piling-up/)
+- [가족이 안 치우는 집, 혼자 애쓰지 않는 규칙 4가지](https://plainpedia.com/tidylab/posts/family-wont-tidy-rules/)
+- [좁은 집이 더 잘 어질러지는 이유와 해결 순서](https://plainpedia.com/tidylab/posts/small-home-organizing-order/)
+- [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [Life at Home in the Twenty-First Century (UCLA CELF 연구)](https://newsroom.ucla.edu/magazine/center-everyday-lives-families-suburban-america) — UCLA Newsroom

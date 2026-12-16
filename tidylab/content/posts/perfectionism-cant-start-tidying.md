@@ -4,7 +4,7 @@ slug: "perfectionism-cant-start-tidying"
 description: "완벽주의 정리 미룸의 진짜 원인은 게으름이 아니라 실패에 대한 회피입니다. 회피형 완벽주의 자가진단 3신호와 15분 구역 쪼개기, 60점 시작 규칙으로 오늘 바로 시작하는 법을 정리했습니다."
 summary: "정리를 시작하지 못하는 사람에게 필요한 것은 더 큰 각오가 아니라 기준을 낮추는 일입니다. 완벽한 하루를 기다리는 대신 오늘 15분 동안 한 구역만 60점으로 끝내는 것이 유일한 출발점입니다."
 date: 2026-07-18T10:02:24+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-18
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -146,6 +146,17 @@ disclaimer_type: "none"
 
 **Q. 저는 하루에 몰아서 통정리하는 방식이 더 잘 맞는데 잘못된 건가요?**
 실제로 통정리를 주기적으로 실행하고 있다면 잘못이 아닙니다. 문제는 통정리를 계획만 하고 몇 주째 미루는 경우입니다. 방식 자체가 아니라 그 방식이 시작을 막고 있는지가 판단 기준입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [하루 5분 정리 루틴, 부담 없이 시작하는 법](https://plainpedia.com/tidylab/posts/five-minute-tidy-routine/)
+- [정리 잘하는 사람의 공통 습관 5가지, 의지가 아니다](https://plainpedia.com/tidylab/posts/organized-people-habits/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

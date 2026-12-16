@@ -4,7 +4,7 @@ slug: "evening-reset-tidy-routine"
 description: "저녁 리셋 타임이 왜 아침 정리보다 효과적인지 2024년 생활시간조사 데이터로 따져 봤습니다. 자기 전 10분에 무엇을 넣을지 정하는 3구역 기준과 실제 시간 계산까지 담았습니다."
 summary: "아침이 어수선한 원인은 아침이 아니라 전날 밤에 있습니다. 자기 전 10분 저녁 리셋 타임 하나로 다음날 아침의 리듬을 되돌리는 방법을 데이터로 풀었습니다."
 date: 2026-07-30T13:17:09+09:00
-lastmod: 2026-07-29
+lastmod: 2026-07-30
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초", "미니멀라이프"]
@@ -167,6 +167,17 @@ disclaimer_type: "none"
 
 **아이가 있는 집에서도 10분 리셋이 가능한가요?**
 가능하지만 대상을 좁혀야 합니다. 온 집을 정리하려 하지 말고 거실 바닥과 식탁처럼 다음날 아침 동선에 걸리는 곳만 되돌리는 것으로 시작합니다. 아이와 함께 장난감 바구니 하나 채우기를 리셋에 넣으면 유지와 교육을 동시에 잡을 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [하루 5분 정리 루틴, 부담 없이 시작하는 법](https://plainpedia.com/tidylab/posts/five-minute-tidy-routine/)
+- [충동구매가 정리를 망칠 때, 소비 습관 리셋](https://plainpedia.com/tidylab/posts/impulse-buying-habit-reset/)
+- [아침 정리 vs 저녁 정리, 유지율 높은 쪽은](https://plainpedia.com/tidylab/posts/morning-evening-tidying-retention/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

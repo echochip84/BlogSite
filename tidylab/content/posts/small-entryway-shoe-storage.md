@@ -182,6 +182,17 @@ disclaimer_type: "none"
 
 물받침이 있는 우산꽂이에 수직으로 세워 말리는 것이 기본이고, 현관이 좁다면 벽걸이 훅이나 자석 후크에 접이식 우산을 걸어 바닥 면적을 아끼는 방법이 좋습니다. 핵심은 젖은 우산을 신발장 안이나 바닥에 눕혀 두지 않는 것입니다. 눕혀 두면 물이 고여 바닥이 미끄럽고, 그 습기가 신발장 곰팡이의 원인이 됩니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [신축 아파트 수납 부족, 붙박이 없이 늘리는 7곳](https://plainpedia.com/tidylab/posts/new-apartment-extra-storage/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- [벽면 수납 늘리기, 못 안 박고 공간 만들기](https://plainpedia.com/tidylab/posts/no-drill-wall-storage-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [국민 주택형 아파트 신발장의 규격화를 위한 기초조사](https://koreascience.kr/article/JAKO198611920652560.pdf) — 대한건축학회

@@ -4,7 +4,7 @@ slug: "daily-vs-batch-tidying"
 description: "매일 5분 정리와 주말 몰아치기, 어느 쪽이 오래 갈까요. 부하 분산과 습관 자동화 연구를 근거로 두 방식의 지속성을 비교하고, 매일이 유리한 일과 몰아서가 유리한 일을 나누는 판단 기준, 실제 부하 계산까지 정리했습니다."
 summary: "집 상태를 유지하는 목적이라면 매일 소량 정리가 주말 몰아치기보다 지속에 유리합니다. 다만 냉장고나 계절 옷장처럼 되돌림이 없는 작업은 몰아서 하는 편이 합리적이며, 이 글은 둘을 나누는 기준을 제시합니다."
 date: 2026-07-25T16:54:51+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-25
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 **며칠 빠뜨리면 습관이 다 무너지나요?**
 
 한두 번 걸렀다고 습관 형성이 무효가 되지는 않습니다. 연구상 하루쯤 거른 것은 자동화에 큰 영향을 주지 않으므로, 완벽함보다 다시 이어가는 복귀력이 더 중요합니다. 걸렀다는 사실보다 다음 날 바로 돌아오느냐가 지속을 가릅니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정해진 자리 vs 유동 수납, 유지 쉬운 방식은](https://plainpedia.com/tidylab/posts/fixed-vs-flexible-storage/)
+- [아침 정리 vs 저녁 정리, 유지율 높은 쪽은](https://plainpedia.com/tidylab/posts/morning-evening-tidying-retention/)
+- [작은 습관 vs 큰 결심, 정리 오래가는 방식은](https://plainpedia.com/tidylab/posts/small-habit-vs-big-cleanup/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

@@ -4,7 +4,7 @@ slug: "white-clothes-dye-transfer-fix"
 description: "청바지 물이 번진 흰옷을 삶으면 오히려 색소가 고착됩니다. 흰옷 이염 제거 방법을 과탄산소다 농도·온도·시간 3가지 조건과 실제 비용으로 정리했습니다."
 summary: "이염된 흰옷은 삶으면 색소가 섬유에 고착돼 못 쓰게 됩니다. 40~60도 미온수에 과탄산소다를 물 1리터당 10그램 녹여 30분 담그는 것이 정답입니다."
 date: 2026-08-01T22:23:22+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-01
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 **한 번 담갔는데 색이 다 안 빠지면 어떻게 하나요?**
 
 새 용액으로 같은 조건을 한두 번 반복합니다. 다만 회차를 거듭해도 옅어지지 않으면 색소가 이미 고착됐을 가능성이 큽니다. 이때는 건조기·다리미의 열을 절대 가하지 말고, 옷값이 클 경우 전문 세탁에 이염 복원을 문의합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- [분리세탁 기준 4가지, 색상·소재·오염도·용도로 나누는 원칙](https://plainpedia.com/homecraft/posts/laundry-sorting-four-rules/)
+- [니트·울 세탁, 늘어남 없이 돌리는 온도·코스·건조 조건 4가지](https://plainpedia.com/homecraft/posts/knit-wool-wash-no-stretch/)
+- [세탁물 곰팡이 얼룩, 소재별 제거 가능 여부와 3단계 처리 순서](https://plainpedia.com/homecraft/posts/mold-stain-fabric-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

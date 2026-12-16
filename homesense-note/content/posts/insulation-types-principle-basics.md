@@ -151,3 +151,14 @@ EPS(Expanded Polystyrene)는 흔히 "스티로폼"이라고 부르는 단열재�
 - 건축물의 단열재 등급 및 성능 기준 — 국가법령정보센터
 - 단열재 종류별 열전도율 비교 — 한국건설기술연구원
 - 친환경 건축자재 단체표준인증 (단열재 관련) — 한국공기청정협회
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- [인테리어 마감재, 초보가 헷갈리는 종류 5가지 기준](https://plainpedia.com/homesense/posts/interior-finish-material-types/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "interior-finish-material-types"
 description: "인테리어 마감재 종류를 바닥·벽·천장·도장·타일 다섯 갈래로 정리하고, 구조재·부자재와의 차이부터 내구·시공·유지관리 선택 축, 견적서 읽는 법까지 초보 눈높이로 설명합니다."
 summary: "마감재는 바닥·벽·천장·도장·타일 다섯 갈래로 먼저 나눕니다. 각 갈래 안에서 내구성·시공성·유지관리 세 축으로 비교하면 초보도 견적서를 보고 판단할 수 있습니다."
 date: 2026-12-11T05:18:30+09:00
-lastmod: 2026-11-19
+lastmod: 2026-12-11
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초", "자재선택"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 
 **Q. 견적서에 '식(式)'으로만 적혀 있으면 괜찮은가요?**
 식은 '일체 포함'이라는 뜻이라 편하지만 품목·수량이 뭉뚱그려집니다. 마감재는 면적(㎡·평)이나 개소 단위로 수량과 단가가 나뉘어 있어야 나중에 자재 변경이나 추가 청구를 따질 근거가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 자재 직접 구매, 사급·관급 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/owner-supplied-material-criteria/)
+- [인테리어 공사 중 자재 변경, 추가비 커지는 순간 4가지](https://plainpedia.com/homesense/posts/material-change-extra-cost/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

@@ -4,7 +4,7 @@ slug: "rental-vs-buy-appliance-breakeven"
 description: "정수기·공기청정기·비데 렌탈과 구매, 어느 쪽이 쌀까요. 월 렌탈료와 자가교체 필터비를 3년 총비용으로 합산해 분기점이 갈리는 지점을 실제 수치로 비교했습니다."
 summary: "렌탈이 무조건 비싼 것은 아닙니다. 사용 예상 기간과 필터를 직접 갈 수 있는지, 이 두 변수에서 정수기·공기청정기·비데의 유불리가 갈립니다."
 date: 2026-11-05T12:49:54+09:00
-lastmod: 2026-07-15
+lastmod: 2026-11-05
 draft: false
 categories: ["살림 도구 비교"]
 tags: ["살림도구", "기초살림", "생활비용"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 **필터를 직접 갈면 정말 돈이 절약되나요?**
 
 제품에 따라 다릅니다. 자가교체 필터 키트가 6개월형 10만 원대인 정수기는 연간 필터비만 20만 원을 넘겨 렌탈료와 큰 차이가 없는 사례도 있습니다. 반대로 4개월형 4만 원대 제품은 연간 12만 원 수준이어서 절감 폭이 큽니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전 vs 수동 도구, 가구 구성과 생활 패턴에서 판단이 갈리는 기준](https://plainpedia.com/homecraft/posts/appliance-vs-manual-tool-choice/)
+- [정수기 필터 3단계 교체 주기, 자가 교체 비용 판단](https://plainpedia.com/homecraft/posts/water-filter-diy-replacement-cost/)
+- [정수기 렌탈 위약금 과다, 소비자분쟁해결기준 3가지](https://plainpedia.com/homecraft/posts/rental-penalty-dispute-standards/)
+- [무선청소기 vs 유선청소기, 평수와 사용 빈도에서 답이 달라지는 조건](https://plainpedia.com/homecraft/posts/cordless-vs-corded-vacuum/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

@@ -4,7 +4,7 @@ slug: "lighting-brightness-mistakes"
 description: "조명 밝기 선택 실수는 밝기·색온도·배치에서 갈립니다. 방마다 필요한 루멘 계산법과 색온도 기준, 밝게만 고르면 생기는 눈 피로와 수면 방해까지 공식 조도기준으로 짚어 후회 없이 고르는 법을 정리했습니다."
 summary: "조명은 밝을수록 좋은 것이 아니라 공간의 용도에 맞는 밝기와 색온도를 맞추는 것이 핵심입니다. 방별 권장 루멘 계산법과 저녁 고색온도가 수면을 방해하는 이유를 근거와 함께 설명합니다."
 date: 2026-07-26T09:40:45+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-26
 draft: false
 categories: ["제품 추천"]
 tags: ["인테리어기초", "공간인테리어"]
@@ -147,6 +147,17 @@ disclaimer_type: "none"
 
 **색온도가 눈 건강과 관계가 있나요?**
 관계가 있습니다. 주광색(6500K)은 청색광 함량이 높아 장시간 노출 시 눈 피로와 눈부심을 유발할 수 있습니다. 장시간 집중이 필요한 공간에서는 자연광에 가까운 주백색(4000~5000K)이 시각적 편안함 면에서 유리하다는 견해가 많습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- [수납가구 사이즈, 잘못 재면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/furniture-size-measuring-mistakes/)
+- [페인트 색상, 샘플과 다르게 나오는 이유 3가지](https://plainpedia.com/homesense/posts/paint-color-looks-different/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

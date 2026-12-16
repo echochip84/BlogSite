@@ -130,3 +130,14 @@ disclaimer_type: "none"
 - 건설산업기본법 시행령 [별표 2] — 국가법령정보센터
 - 건축물 대수선, 개축, 증축, 리모델링의 구분 — 건축 실무 자료
 - 집수리사업 지원 가이드라인(2023.2) — 국토교통부
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [벽에 금 가면 위험할까? 균열 폭 기준 3가지로 구분](https://plainpedia.com/homesense/posts/wall-crack-danger-level-check/)
+- [아파트 vs 주택, 인테리어 진행 방식이 갈리는 이유](https://plainpedia.com/homesense/posts/apartment-vs-house-interior-difference/)
+- [인테리어 디자인 vs 시공, 업체 역할 갈리는 기준](https://plainpedia.com/homesense/posts/design-vs-construction-roles-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

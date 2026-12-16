@@ -4,7 +4,7 @@ slug: "appliance-vs-manual-tool-choice"
 description: "가전이 무조건 편하고 이득이라는 통념부터 흔들립니다. 1~2인 가구에서 가전과 수동 살림 도구의 판단이 갈리는 기준을 총소유비용·공간·신체부담·회수기간 네 축으로 정리하고, 청소기·건조기·식기세척기·음식물처리기별 실제 수치를 직접 계산해 도입 순서까지 제안합니다."
 summary: "가전의 편의는 시간과 신체부담을 줄이는 대신 공간과 유지비를 늘리는 교환입니다. 1~2인 가구에서 답은 사용빈도·공간·신체부담·회수기간 네 조건에서 갈리며, 같은 품목이라도 이 조건에 따라 가전이 이기기도 수동 도구가 이기기도 합니다."
 date: 2026-12-16T05:59:13+09:00
-lastmod: 2026-07-16
+lastmod: 2026-12-16
 draft: false
 categories: ["살림 도구 비교"]
 tags: ["살림도구", "기초살림", "생활비용"]
@@ -181,6 +181,18 @@ disclaimer_type: "none"
 **음식물처리기는 1인 가구에 과한 소비 아닌가요?**
 
 냄새와 벌레 스트레스를 돈으로 사는 성격이 강해 절약 관점만으로는 정당화가 어렵습니다. 한 사람이 하루 250~300g의 음식물 쓰레기를 내는 1인 가구라면 1kg 미만 소형으로 충분하고, 방식에 따라 연간 전기료가 6,000원에서 24,300원까지 최대 4배 차이가 납니다. 여기에 탈취필터 교체비가 연 4만~16만 원 더해지므로 유지비까지 계산한 뒤 결정하시길 권합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [무선청소기 vs 유선청소기, 평수와 사용 빈도에서 답이 달라지는 조건](https://plainpedia.com/homecraft/posts/cordless-vs-corded-vacuum/)
+- [건조기 vs 빨래건조대, 전기료·옷감 손상·공간 3축 비교 판단](https://plainpedia.com/homecraft/posts/dryer-vs-drying-rack-cost/)
+- [렌탈 vs 구매, 정수기·공기청정기·비데 3종 비용 분기점 비교](https://plainpedia.com/homecraft/posts/rental-vs-buy-appliance-breakeven/)
+- [가전 소비전력 W로 월 전기료 계산, 누진 3구간 반영](https://plainpedia.com/homecraft/posts/appliance-watt-electricity-cost/)
+- [정수기 필터 3단계 교체 주기, 자가 교체 비용 판단](https://plainpedia.com/homecraft/posts/water-filter-diy-replacement-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

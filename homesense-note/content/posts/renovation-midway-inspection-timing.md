@@ -4,7 +4,7 @@ slug: "renovation-midway-inspection-timing"
 description: "인테리어 중간 점검은 자주 가는 게 아니라 되돌릴 수 없게 되기 직전에 가는 겁니다. 은폐도와 되돌림 비용으로 방문 타이밍 3번을 정하는 점수 프레임을 공정별로 정리했습니다."
 summary: "시공 중간 점검의 핵심은 방문 횟수가 아니라 타이밍입니다. 공정이 마감으로 덮여 되돌릴 수 없게 되기 직전 3개 시점에 방문을 집중하는 판단 기준을 제시합니다."
 date: 2026-07-29T11:40:52+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-29
 draft: false
 categories: ["업체 견적"]
 tags: ["시공업체", "하자보수", "계약·분쟁"]
@@ -148,6 +148,17 @@ A씨가 처음엔 "주말마다 가 봐야지" 생각했지만, 문제는 방수
 먼저 현장에서 사진과 함께 시공자에게 즉시 알리고, 시정 여부를 계약서·문자로 남기시는 편이 좋습니다. 계약서에 명시된 자재와 다르면 민법 제667조 하자보수 청구나 제668조 손해배상 청구의 근거가 됩니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [시공 중 다른 자재 발견, 확인할 점 3가지](https://plainpedia.com/homesense/posts/material-mismatch-check/)
+- [인테리어 업체 폐업 대비, 계약 전 확인할 3가지](https://plainpedia.com/homesense/posts/contractor-closure-prep-check/)
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

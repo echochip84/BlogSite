@@ -143,3 +143,14 @@ disclaimer_type: "none"
 - 인테리어 시공계약 불이행에 따른 재시공 요구 분쟁조정 사례 — 한국소비자원 소비자24
 - 공동주택하자의 조사·보수비용 산정 및 하자판정기준 — 국토교통부
 - 실내건축·창호 공사 표준계약서 — 공정거래위원회
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [평당 단가 낮으면 저렴할까? 포함 범위 따져야 하는 이유](https://plainpedia.com/homesense/posts/per-pyeong-price-comparison-pitfall/)
+- [인테리어 디자인 vs 시공, 업체 역할 갈리는 기준](https://plainpedia.com/homesense/posts/design-vs-construction-roles-basics/)
+- [아파트 vs 주택, 인테리어 진행 방식이 갈리는 이유](https://plainpedia.com/homesense/posts/apartment-vs-house-interior-difference/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "underwater-jeonse-deposit-check"
 description: "깡통전세 확인법은 등기부 근저당 유무가 아니라 세 번의 계산에 달려 있습니다. 시세 확정, 숨은 선순위 채권 합산, 시세 대비 보증금 비율까지 직접 계산해 위험한 집을 걸러내는 3단계 판별 프레임을 실제 수치로 보여드립니다."
 summary: "깡통전세는 근저당이 없어도 성립합니다. 시세를 확정하고, 등기부에 안 보이는 빚까지 합산해, 시세 대비 비율을 계산하는 3단계로 위험한 집을 계약 전에 걸러내는 방법을 정리했습니다."
 date: 2026-10-31T16:00:39+09:00
-lastmod: 2026-08-07
+lastmod: 2026-10-31
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "안전·사기예방"]
@@ -164,3 +164,14 @@ disclaimer_type: "legal_info"
 - [부동산공시가격 알리미](https://www.realtyprice.kr/) — 국토교통부
 
 최종 확인일: 2026년 8월 7일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세사기 예방, 계약 전 걸러내는 위험신호 8가지](https://plainpedia.com/soloroom/posts/jeonse-fraud-warning-signs/)
+- [자취 초기비용, 보증금 말고 더 드는 5가지 항목](https://plainpedia.com/soloroom/posts/solo-startup-hidden-costs/)
+- [임차권등기명령, 보증금 안 줄 때 쓰는 법 4단계](https://plainpedia.com/soloroom/posts/lease-registration-order-steps/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "cookware-replacement-signs"
 description: "코팅팬·냄비·칼을 언제 바꿔야 할지 감이 없다면, 소재별 수명과 교체 신호 6항목을 판단표로 정리했습니다. 버릴 도구와 관리로 살릴 도구를 30초 만에 구분하세요."
 summary: "코팅팬은 소모품, 스테인리스·무쇠는 반영구로 교체 기준이 다릅니다. 교체 신호 6항목과 소재별 수명표로 지금 버릴 도구와 관리로 회복할 도구를 구분합니다."
 date: 2026-12-11T03:08:43+09:00
-lastmod: 2026-07-19
+lastmod: 2026-12-11
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["주방위생", "기초살림"]
@@ -162,6 +162,17 @@ disclaimer_type: "none"
 
 **Q. 스테인리스 냄비 안쪽이 검게 변했는데 못 쓰는 건가요?**
 검은 얼룩이나 무지개색 변색은 대부분 과열로 생긴 산화막이라 손상이 아닙니다. 식초·베이킹소다·전용 세제로 닦으면 상당 부분 지워지며, 변형이나 부식만 없다면 계속 사용할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- [코팅 프라이팬 수명, 벗겨지기 전에 잡는 관리 습관 5가지](https://plainpedia.com/homecraft/posts/nonstick-pan-lifespan-care/)
+- [식용유 산패 확인법 3가지, 냄새·거품·색으로 교체 시점 판단](https://plainpedia.com/homecraft/posts/cooking-oil-rancidity-check/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

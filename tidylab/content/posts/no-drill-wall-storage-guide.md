@@ -179,3 +179,14 @@ disclaimer_type: "none"
 - [시스템행거 설치 비교, 무타공이 답인 이유](https://www.drcody.co.kr/system-hanger-installation-comparison) — 디알코디
 
 이 글 최종 확인일: 2026년 7월 11일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- [현관이 좁은 집, 신발·우산 수납 늘리는 법](https://plainpedia.com/tidylab/posts/small-entryway-shoe-storage/)
+- [옷방 없는 집, 자투리 공간으로 옷 수납](https://plainpedia.com/tidylab/posts/clothes-storage-without-dressing-room/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

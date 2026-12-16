@@ -4,7 +4,7 @@ slug: "white-yellowing-restore-by-cause"
 description: "흰옷 누런 변색은 원인이 세 갈래입니다. 피지 산화·형광증백제 소실·철분 얼룩을 구분해 과탄산소다와 구연산으로 복원하는 방법과, 락스가 역효과를 내는 경우까지 화학 원리로 정리했습니다."
 summary: "흰옷 황변은 피지 산화·형광증백제 소실·철분 얼룩 세 원인으로 갈립니다. 원인을 먼저 판별해야 과탄산소다·구연산·락스 중 맞는 해법을 고를 수 있습니다."
 date: 2026-11-11T09:50:25+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-11
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림", "세탁관리"]
@@ -135,6 +135,17 @@ disclaimer_type: "none"
 **Q. 철분 얼룩에도 과탄산소다가 듣나요?**
 
 거의 듣지 않습니다. 철분·녹물 얼룩은 색소가 아니라 금속 성분이므로 산소계 표백으로는 잘 빠지지 않고, 오히려 철이 산화를 촉진할 수 있습니다. 구연산 같은 산성 성분으로 금속 이온을 녹여 내는 방식이 맞습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- [베이킹소다·구연산·과탄산소다, 섞으면 안 되는 조합과 이유](https://plainpedia.com/homecraft/posts/natural-cleaner-mixing/)
+- [면·합성·울·린넨, 소재별 세탁 온도와 세제가 다른 이유](https://plainpedia.com/homecraft/posts/fabric-care-wash-temperature/)
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

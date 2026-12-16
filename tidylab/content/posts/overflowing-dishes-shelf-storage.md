@@ -4,7 +4,7 @@ slug: "overflowing-dishes-shelf-storage"
 description: "그릇이 계속 늘어 수납장이 꽉 찬 집을 위한 해법입니다. 버리지 않고 세로 스택과 선반 단 나누기로 같은 칸 수납량을 1.5~2배 늘리는 원리와 적정 총량 판단 기준을 정리했습니다."
 summary: "그릇 과포화의 진짜 원인은 개수가 아니라 쌓는 방식입니다. 세로 스택과 선반 단 나누기로 같은 칸에서 꺼내 쓰는 그릇을 1.5~2배 늘리고, 적정 총량 기준으로 안 버리고도 여유를 만드는 방법을 다룹니다."
 date: 2026-07-19T16:04:47+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-19
 draft: false
 categories: ["주방 수납법"]
 tags: ["공간활용", "주방정리"]
@@ -162,6 +162,17 @@ disclaimer_type: "none"
 **Q. 선반을 추가할 때 무게는 얼마까지 견디나요?**
 
 선반 전체 내하중은 브래킷 1개당 허용 하중을 기준으로 잡아야 안전합니다. 도자기 그릇은 무겁기 때문에 무단 선반이나 압축봉 위 선반에는 접시를 과하게 얹지 말고, 제품 표시 하중의 70% 이내로 사용하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [냄비·프라이팬 세워 꽂기, 겹쳐 쌓으면 안 되는 이유](https://plainpedia.com/tidylab/posts/pot-pan-vertical-storage/)
+- [싱크대 하부 수납, 배관 피해 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/sink-under-storage-moisture-free/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

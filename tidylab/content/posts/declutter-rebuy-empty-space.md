@@ -4,7 +4,7 @@ slug: "declutter-rebuy-empty-space"
 description: "정리 후 재구매는 의지 문제가 아닙니다. 디드로 효과와 빈 공간 불안이 소비를 부르는 3가지 심리를 진단하고, 누수 비용 계산과 여백 유지 장치까지 정리했습니다."
 summary: "정리는 소비를 줄이는 게 아니라 가장 위험한 소비 구간을 새로 엽니다. 재구매를 부르는 세 가지 심리를 진단하고 빈 공간을 여백으로 지키는 장치를 제시합니다."
 date: 2026-08-22T13:42:42+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-22
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["미니멀라이프", "정리기초"]
@@ -147,3 +147,14 @@ disclaimer_type: "none"
 - [소비자 절반 충동구매 나쁘지 않아 조사](https://www.newsis.com/view/NISX20170726_0000051341) — 뉴시스·엠브레인 트렌드모니터
 - [Diderot effect](https://en.wikipedia.org/wiki/Diderot_effect) — Wikipedia (Grant McCracken, 1988)
 - [2024년 연간 온라인쇼핑동향](https://eiec.kdi.re.kr/policy/materialView.do?num=262891) — 통계청
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [정리가 끝없이 반복되는 집, 총량을 못 줄인 3가지](https://plainpedia.com/tidylab/posts/endless-tidying-reduce-volume/)
+- [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
+- [물건을 자꾸 못 찾는 집, 정리 규칙 없는 탓 3가지](https://plainpedia.com/tidylab/posts/cant-find-things-at-home/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

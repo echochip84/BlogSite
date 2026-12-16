@@ -147,3 +147,14 @@ N씨가 두 자재의 시중 가격을 직접 조사해보니, 프리미엄 강�
 - 인테리어 견적서 — 항목별 확인 포인트 정리 — LifeBase
 - 인테리어 비용 평당 얼마가 적정할까? — AJD
 - 인테리어 비용 평당 기준은? 업체 실비와 마진율 비교 — AJD
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [견적이 300만원 이상 싸면 의심해야 할 이유 4가지](https://plainpedia.com/homesense/posts/low-quote-contractor-red-flags/)
+- [인테리어 업체 vs 개인 시공팀, 30평 넘으면 답이 갈린다](https://plainpedia.com/homesense/posts/interior-company-vs-private-team-30pyeong/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

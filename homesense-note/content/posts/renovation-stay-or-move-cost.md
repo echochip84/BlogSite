@@ -4,7 +4,7 @@ slug: "renovation-stay-or-move-cost"
 description: "인테리어 공사 중 집에 머물지 잠깐 나갈지, 단기 거처·짐 보관·이사비와 거주 시공의 숨은 비용까지 항목별로 비교해 3가지 기준으로 정리했습니다."
 summary: "전체 공사는 이주, 부분 공사는 거주가 기본값입니다. 공사 범위·기간·가족 민감도 3가지 기준으로 실제 비용을 비교해 판단하는 법을 정리했습니다."
 date: 2026-12-13T07:24:47+09:00
-lastmod: 2026-11-21
+lastmod: 2026-12-13
 draft: false
 categories: ["입문 교실"]
 tags: ["비용·견적", "인테리어기초"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 
 **거주하면서 공사하면 품질이 떨어진다는 말이 사실인가요?**
 공간을 비워 두고 여러 공정을 동시에 진행하는 경우보다, 사람이 사는 공간을 피해 공정을 나눠 진행하면 작업 동선이 좁아져 기간이 늘고 마감 집중도가 떨어질 수 있습니다. 거주 시공 자체가 불량을 뜻하지는 않지만, 공정 분리에 따른 효율 저하는 현실적인 변수입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 조명 계획, 밝기보다 먼저 볼 기준 3가지](https://plainpedia.com/homesense/posts/lighting-plan-key-criteria/)
+- [인테리어 공사 기간, 30평 기준 공정별로 며칠 걸릴까](https://plainpedia.com/homesense/posts/interior-renovation-timeline/)
+- [인테리어 감리, 소규모 공사엔 낭비일까? 필요 기준 3가지](https://plainpedia.com/homesense/posts/interior-supervision-worth-it/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

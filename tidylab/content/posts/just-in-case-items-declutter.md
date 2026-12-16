@@ -4,7 +4,7 @@ slug: "just-in-case-items-declutter"
 description: "'언젠가 쓸지 모른다'며 못 버린 물건, 감으로 판단하면 계속 쌓이기만 합니다. 실사용률과 재구입 비용 두 축, 20/20 규칙과 보관 비용 계산으로 버릴지 남길지를 명확히 가르는 기준을 실제 사례와 계산 과정까지 함께 정리했습니다."
 summary: "언젠가 쓸까 봐 못 버리는 물건은 최근 1년 실사용률과 다시 사는 비용, 두 숫자로 판단합니다. 2만 원·20분 안에 다시 살 수 있고 1년간 손도 안 댔다면 보관 비용이 재구입 비용을 넘어서므로 비우는 편이 이득입니다."
 date: 2026-07-17T15:30:00+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-17
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 **물건을 도저히 못 버리겠고 불안감이 심합니다. 정상인가요?**
 
 버릴 때 아쉬움을 느끼는 것은 누구에게나 있는 자연스러운 반응입니다. 다만 버리는 일 자체가 극심한 고통이 되고 생활 공간이 물건으로 기능을 잃을 정도라면 저장장애라는 별개의 문제일 수 있으므로, 이 경우 정리 기술이 아니라 전문기관 상담이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [물건 못 버리는 나, 저장강박일까 습관일까](https://plainpedia.com/tidylab/posts/hoarding-or-habit-check/)
+- [미니멀 라이프 흔한 오해, 다 버리는 게 아니다](https://plainpedia.com/tidylab/posts/minimalism-common-myths/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

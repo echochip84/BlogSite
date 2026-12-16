@@ -4,7 +4,7 @@ slug: "living-box-clear-vs-opaque"
 description: "리빙박스 투명 불투명 비교의 핵심은 색이 아니라 배치입니다. 접근 빈도·노출 위치·내용물을 기준으로 언제 투명이 유리하고 언제 불투명이 정돈에 낫는지 사례와 체크리스트로 정리했습니다."
 summary: "리빙박스는 투명이 무조건 실용적인 것이 아닙니다. 자주 여는 숨은 수납은 투명, 눈에 보이는 개방 공간은 불투명이 정돈감에 유리합니다."
 date: 2026-07-18T09:50:03+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-18
 draft: false
 categories: ["수납용품 비교"]
 tags: ["정리기초", "수납용품"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 **반투명 박스는 투명과 불투명 중 어디에 가깝나요?**
 
 성격은 중간입니다. 소재상 폴리프로필렌 계열이 많아 투명 소재보다 자외선에 조금 더 강한 편이고, 안이 흐릿하게 비쳐 대략적인 내용물 구분은 되면서도 노출 공간에서 잡동사니가 덜 두드러집니다. 판단이 서지 않을 때의 무난한 절충안으로 삼으시면 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [플라스틱 vs 부직포 수납함, 습기·내구 비교](https://plainpedia.com/tidylab/posts/plastic-vs-nonwoven-storage-box/)
+- [서랍형 vs 뚜껑형 정리함, 물건별 선택 기준](https://plainpedia.com/tidylab/posts/drawer-vs-lid-storage-box/)
+- [무타공 선반 vs 타공 선반, 전월세엔 뭐가](https://plainpedia.com/tidylab/posts/no-drill-vs-drill-shelf/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 업데이트
 

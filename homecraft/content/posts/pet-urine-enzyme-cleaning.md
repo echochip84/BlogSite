@@ -4,7 +4,7 @@ slug: "pet-urine-enzyme-cleaning"
 description: "청소해도 남는 반려동물 소변 냄새의 원인은 물에 녹지 않는 요산 결정입니다. 락스가 왜 실패하는지, 효소 세제가 요산을 분해하는 원리와 소재별 대응법을 근거와 함께 정리했습니다."
 summary: "반려동물 소변 냄새가 청소 후에도 남는 원인은 물에 녹지 않는 요산 결정입니다. 락스나 일반 세제로는 이 결정이 분해되지 않고, 효소 세제의 우리카아제 성분만이 화학적으로 잘라 없앨 수 있습니다."
 date: 2026-11-03T12:09:16+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-03
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -174,6 +174,17 @@ disclaimer_type: "none"
 **Q. 청소했는데도 비 오는 날이면 냄새가 다시 올라옵니다.**
 
 요산 결정은 습기를 흡수하면 다시 녹으면서 암모니아를 방출합니다. 표면만 닦였을 뿐 결정이 남아 있다는 신호이므로, 스민 깊이까지 효소 세제로 다시 처리하셔야 근본적으로 사라집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- [새집 냄새 정체, 포름알데히드·VOC 발생 원인과 줄이는 원칙 3가지](https://plainpedia.com/homecraft/posts/new-home-formaldehyde-voc-cause/)
+- [반려동물 키우는 집 냄새, 원인 3곳부터 잡는 관리법](https://plainpedia.com/homecraft/posts/pet-odor-three-sources/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

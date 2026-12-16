@@ -4,7 +4,7 @@ slug: "habit-stacking-tidy-routine"
 description: "양치·설거지처럼 이미 매일 하는 행동 뒤에 30초 정리를 붙이는 습관 쌓기 정리법을, 실행 의도 연구와 앵커 습관 조건까지 근거로 정리했습니다. 어떤 기존 습관을 골라 무엇을 끼워야 자동화되는지 설계 순서를 안내합니다."
 summary: "정리를 자꾸 잊는다면 의지가 약해서가 아니라 정리를 부를 트리거가 없어서입니다. 이미 매일 하는 습관 직후에 30초짜리 정리 동작을 붙이면, 매번 결심하지 않아도 정리가 저절로 굴러가기 시작합니다."
 date: 2026-07-30T12:34:08+09:00
-lastmod: 2026-07-24
+lastmod: 2026-07-30
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -164,6 +164,17 @@ Fogg의 행동 모델을 보면 이 생각이 왜 위험한지 드러납니다. 
 **정리를 몰아서 한 번에 하는 게 더 효율적이지 않나요?**
 
 몰아서 하는 방식은 청소 자체의 효율은 높을 수 있지만 실행 빈도가 낮아 물건이 쌓이는 것을 막지 못합니다. 습관 쌓기는 매일 30초씩 흩어 놓아 쌓임 자체가 생기지 않게 하는 예방형 접근이라 목적이 다릅니다. 대청소는 계절 단위로 두고, 일상 유지에는 습관 쌓기를 병행하는 조합이 가장 현실적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [충동구매가 정리를 망칠 때, 소비 습관 리셋](https://plainpedia.com/tidylab/posts/impulse-buying-habit-reset/)
+- [의자에 옷 쌓는 습관, 옷 무덤 없애는 4단계](https://plainpedia.com/tidylab/posts/stop-chair-clothes-pile/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

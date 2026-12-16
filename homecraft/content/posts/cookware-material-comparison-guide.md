@@ -4,7 +4,7 @@ slug: "cookware-material-comparison-guide"
 description: "코팅·스테인리스·무쇠 세 조리도구 소재를 열전도와 반응성 원리로 비교하고, 소재별 눌어붙음·녹·수명 관리법과 10년 총소유비용까지 따져 내 요리 습관에 맞는 프라이팬·냄비를 고르는 기준을 공식 시험 자료로 정리했습니다."
 summary: "조리도구 소재에 절대 강자는 없고, 코팅은 편의성·무쇠는 열보존·스테인리스는 내구성이라는 서로 다른 강점을 요리 습관과 관리 의지에 맞춰 골라야 합니다. 소모품인 코팅과 반영구인 스테인리스·무쇠는 구입가가 아니라 10년 총비용으로 비교해야 진짜 손익이 보입니다."
 date: 2026-12-09T05:51:39+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-09
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -195,6 +195,18 @@ disclaimer_type: "none"
 **코팅이 벗겨지기 시작한 팬은 언제 버려야 하나요?**
 
 기간보다 상태가 우선입니다. 코팅이 30% 이상 벗겨져 바닥 금속이 드러나거나, 눌어붙기 시작하거나, 변색이 고정되면 교체 신호입니다. 벗겨진 코팅은 미세플라스틱 방출과 직접 연관되므로 애매할 때는 교체하는 쪽이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [코팅 프라이팬 수명, 벗겨지기 전에 잡는 관리 습관 5가지](https://plainpedia.com/homecraft/posts/nonstick-pan-lifespan-care/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- [숫돌 vs 샤프너 vs 전동 연마기, 칼 종류별 갈기 도구 선택 기준](https://plainpedia.com/homecraft/posts/knife-sharpening-tools-compared/)
+- [스테인리스 냄비 눌어붙음, 예열·기름·온도 순서만 바꾸면 달라진다](https://plainpedia.com/homecraft/posts/stainless-pan-preheat-oil-order/)
+- [조리도구 교체 시기 판단표, 소재별 수명과 교체 신호 6항목](https://plainpedia.com/homecraft/posts/cookware-replacement-signs/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

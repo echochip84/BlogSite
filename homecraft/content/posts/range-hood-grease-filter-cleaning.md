@@ -4,7 +4,7 @@ slug: "range-hood-grease-filter-cleaning"
 description: "레인지후드 필터 기름때는 문질러 벗기는 게 아니라 열·알칼리·계면활성제 세 힘으로 녹입니다. 재질별 세제 선택과 3단계 세척 순서, 셀프 비용까지 정리했습니다."
 summary: "후드 필터 기름때는 열로 점도를 낮추고 알칼리로 비누화한 뒤 계면활성제로 씻어내는 순서로 녹입니다. 필터 재질부터 확인해야 세제 사고를 막습니다."
 date: 2026-10-26T20:58:31+09:00
-lastmod: 2026-08-08
+lastmod: 2026-10-26
 draft: false
 categories: ["청소 노하우"]
 tags: ["주방위생", "청소루틴"]
@@ -143,6 +143,17 @@ disclaimer_type: "none"
 
 **Q. 끓는 물을 부으면 더 잘 녹지 않나요?**
 오히려 역효과가 날 수 있습니다. 100도의 끓는 물은 세제 반응을 지나치게 급격하게 만들고 금속 표면을 변형·변색시킬 위험이 있습니다. 기름 점도를 낮추는 데는 40~60도 정도의 따뜻한 물이 반응 효율과 안전성 모두에서 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전제품 셀프 청소 입문, 에어컨부터 세탁기까지 부위별 관리 기준](https://plainpedia.com/homecraft/posts/appliance-self-cleaning-guide/)
+- [가스레인지 기름때, 묵은 정도에 따라 달라지는 세제와 순서 3단계](https://plainpedia.com/homecraft/posts/gas-stove-grease-by-age/)
+- [에어컨 필터 셀프 청소, 모델별 분리법과 건조 실수 3가지](https://plainpedia.com/homecraft/posts/aircon-filter-diy-drying-mistakes/)
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

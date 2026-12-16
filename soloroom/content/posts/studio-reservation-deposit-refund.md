@@ -4,7 +4,7 @@ slug: "studio-reservation-deposit-refund"
 description: "원룸 가계약금은 변심하면 무조건 날린다고들 하지만 실제 반환 여부는 4가지 기준으로 갈립니다. 계약 성립·약정·파기 주체·이행 착수를 기준으로 돌려받는 경우와 못 받는 경우를 나눠 정리했습니다."
 summary: "원룸 가계약금 반환은 변심 여부가 아니라 계약의 중요사항이 특정됐는지가 먼저 가릅니다. 중요사항이 안 정해진 단계면 부당이득으로 전액 돌려받을 여지가 큽니다."
 date: 2026-12-02T05:36:32+09:00
-lastmod: 2026-08-10
+lastmod: 2026-12-02
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "안전·사기예방"]
@@ -147,6 +147,17 @@ disclaimer_type: "legal_info"
 
 **Q. 돌려받으려면 어떤 증거를 남겨야 하나요?**
 가계약금을 보내기 전후의 문자·통화 내용, 이체 내역, 중개사와 주고받은 조건을 캡처해 두어야 합니다. 계약의 중요사항이 특정됐는지, 몰취 약정이 있었는지가 다툼의 핵심이라 그 순간의 대화가 결정적 근거가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [원룸 계약 당일 사기, 대항력 무력화 막는 특약 2줄](https://plainpedia.com/soloroom/posts/contract-day-lien-clause/)
+- [원룸 월세 vs 전세, 사회초년생 유리한 기준 5가지](https://plainpedia.com/soloroom/posts/wolse-jeonse-compare-guide/)
+- [원룸 계약 전 확인 체크리스트, 사기 막는 8가지](https://plainpedia.com/soloroom/posts/rental-contract-checklist/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

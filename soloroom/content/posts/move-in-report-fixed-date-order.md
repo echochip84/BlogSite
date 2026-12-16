@@ -4,7 +4,7 @@ slug: "move-in-report-fixed-date-order"
 description: "전입신고 확정일자 차이가 헷갈리는 첫 계약 세입자를 위해, 대항력과 우선변제권이 어떻게 다른지, 순서가 어긋나면 왜 보증금 보호가 깨지는지, 손실 없이 지키는 이사 전후 3단계 순서를 주택임대차보호법 공식 기준과 실제 배당 계산으로 정리했습니다."
 summary: "전입신고는 대항력을, 확정일자는 우선변제권을 만드는 서로 다른 절차이며 둘 다 갖춰야 보증금이 지켜집니다. 계약 즉시 확정일자, 이사 당일 전입신고, 다음 날 등기부 재확인의 3단계 순서가 핵심입니다."
 date: 2026-11-17T02:48:11+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-17
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["자취기초"]
@@ -140,6 +140,17 @@ disclaimer_type: "legal_info"
 
 **전입신고는 이사 후 며칠 안에 해야 하나요?**
 주민등록법상 전입한 날부터 14일 이내입니다. 다만 이 기한을 넘기면 5만 원 이하의 과태료가 부과될 수 있고, 더 중요하게는 대항력과 우선변제권 취득 시점이 그만큼 뒤로 밀려 그 사이 설정되는 근저당보다 순위가 밀립니다. 안전한 기준은 언제나 이사 당일 즉시입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [처음 자취 준비, 순서 안 지키면 꼬이는 7단계](https://plainpedia.com/soloroom/posts/solo-living-prep-order/)
+- [원룸 vs 오피스텔 vs 고시원, 첫 자취 예산별 선택](https://plainpedia.com/soloroom/posts/oneroom-officetel-gosiwon-cost/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

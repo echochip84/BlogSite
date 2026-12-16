@@ -4,7 +4,7 @@ slug: "bidet-diy-vs-pro-install"
 description: "비데 셀프 설치와 기사 설치, 무엇이 비용을 가르는지 분기밸브·콘센트·매립형 세 변수로 따져봅니다. 상황별 총비용을 직접 계산해 셀프가 이득인 조건과 기사가 필요한 조건을 나눠 정리했습니다."
 summary: "부착형 비데는 콘센트와 분기밸브가 이미 있으면 설치비 0원 셀프가 가능하고, 그 조건이 안 되면 기사 3만원선이 오히려 저렴합니다. 셀프냐 기사냐는 취향이 아니라 화장실의 세 가지 조건이 결정합니다."
 date: 2026-08-11T19:03:16+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["살림도구", "생활비용"]
@@ -138,6 +138,17 @@ disclaimer_type: "none"
 
 **Q. 매립형 비데도 셀프 설치가 되나요?**
 매립형은 벽체 안으로 급수 배관과 전선을 넣는 공사가 필요해 셀프 대상이 아닙니다. 설치비도 통상 20만~50만원으로 부착형과 차이가 큽니다. 셀프가 현실적으로 가능한 범위는 변기 위에 얹는 부착형에 한정됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [실리콘 재시공 셀프 vs 업체, 3만원과 12만원의 차이](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-vs-pro/)
+- [욕실 환풍기 교체 셀프 vs 업체, 비용 판단 기준 3가지](https://plainpedia.com/homecraft/posts/bathroom-fan-diy-vs-pro-cost/)
+- [습식 vs 건식 욕실, 청소·곰팡이 부담 어디가 유리할까](https://plainpedia.com/homecraft/posts/wet-dry-bathroom-mold-care/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "under-bed-storage-moisture"
 description: "침대 밑 수납에 넣은 이불과 옷에 곰팡이가 피는 이유는 그 자리가 집에서 결로가 가장 먼저 생기는 저온면이기 때문입니다. 이슬점으로 위험을 자가진단하고, 서랍형·다리형·바닥직치 세 유형별 방습 설계와 대책별 비용까지 계산해 정리했습니다."
 summary: "침대 밑이 습기 온상이 되는 건 매트리스가 덮은 바닥면 온도가 이슬점 아래로 떨어지는 저온면이기 때문입니다. 실내 20도·습도 70%면 표면이 14.4도만 돼도 결로가 시작되므로, 밀폐해 채우기 전에 바닥 온도와 통풍부터 잡는 것이 핵심입니다."
 date: 2026-07-21T09:05:46+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["정리기초", "습기관리"]
@@ -165,6 +165,17 @@ disclaimer_type: "none"
 
 **Q. 침대 밑에 신문지를 깔면 습기가 잡히나요?**
 신문지는 일시적으로 수분을 흡수하지만 금방 포화돼 오히려 습기를 머금은 채 곰팡이 온상이 됩니다. 반영구적으로 쓰려면 규조토 매트나 숯 방습제처럼 흡습 후 건조로 재사용되는 소재가 낫습니다. 신문지를 쓰더라도 최소 2주에 한 번은 교체해야 방습 효과가 유지됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [수납형 침대 정말 이득일까? 습기·내구성 함정](https://plainpedia.com/tidylab/posts/storage-furniture-hidden-cost/)
+- [신축 아파트 수납 부족, 붙박이 없이 늘리는 7곳](https://plainpedia.com/tidylab/posts/new-apartment-extra-storage/)
+- [벽면 수납 늘리기, 못 안 박고 공간 만들기](https://plainpedia.com/tidylab/posts/no-drill-wall-storage-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -197,6 +197,17 @@ AS와 수리 비용도 빼놓을 수 없습니다. 스탠드형은 제품을 앞
 
 세척·건조 성능 자체는 동일 제조사·동일 등급이면 차이가 없습니다. 차이는 설치 방식과 소음 전달 경로에서 나타납니다. 빌트인은 가구 패널이 소음을 일부 흡수하는 반면, 프리스탠딩은 전면이 노출되어 체감 소음이 약간 높을 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준](https://plainpedia.com/homesense/posts/air-purifier-vs-ventilation-criteria/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [로봇청소기 vs 일반청소기, 유지비로 갈리는 선택](https://plainpedia.com/homesense/posts/robot-vacuum-vs-regular-cost/)
+- [지역난방 vs 개별난방, 난방비로 갈리는 선택](https://plainpedia.com/homesense/posts/district-vs-individual-heating-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [공동주택관리법 시행령 별표 4 (하자담보책임기간)](https://www.law.go.kr/LSW//lsLawLinkInfo.do?lsJoLnkSeq=1000787272&lsId=012644&chrClsCd=010202&print=print) — 국가법령정보센터

@@ -4,7 +4,7 @@ slug: "rainy-season-dehumidify-compare"
 description: "장마철 제습 방식 비교를 비용과 처리 수분량, 공간 조건까지 직접 계산해 정리했습니다. 제습기·제습제·통풍은 경쟁재가 아니라 역할이 다른 도구이며, 어느 하나만 고르면 손해 보는 이유를 3가지 판단 축으로 풀었습니다."
 summary: "제습기·제습제·통풍은 우열 관계가 아니라 공간 크기와 밀폐도, 목적에 따라 갈리는 역할 분담입니다. 같은 비용이어도 처리하는 수분량은 최대 수백 배까지 차이가 나므로, 셋을 섞어 쓰는 조합이 장마철에는 가장 이득입니다."
 date: 2026-08-11T11:44:17+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -137,6 +137,17 @@ disclaimer_type: "none"
 
 **Q. 제습기와 제습제를 함께 써도 되나요?**
 오히려 함께 쓰는 것이 이상적입니다. 제습기는 넓은 생활공간의 습도를 낮추고, 제습제는 제습기 바람이 닿지 않는 밀폐 수납공간을 담당합니다. 담당 구역이 다르므로 서로 대체가 아니라 보완 관계입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [방충·방습제 종류 비교, 보관함에 뭐가 맞나](https://plainpedia.com/tidylab/posts/moth-repellent-desiccant-guide/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

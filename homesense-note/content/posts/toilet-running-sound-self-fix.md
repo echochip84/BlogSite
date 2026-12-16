@@ -4,7 +4,7 @@ slug: "toilet-running-sound-self-fix"
 description: "변기 물 새는 소리, 업체 부르기 전에 소리 구분·앵글밸브·색소 테스트 3단계로 원인을 직접 좁혀 1만 원대 부속으로 해결하는 순서와 방치 시 수도요금 손해까지 정리했습니다."
 summary: "변기 물소리는 급수부(필밸브)냐 배수부(고무마개)냐부터 구분하면 셀프로 잡힙니다. 소리·앵글밸브·색소 테스트 3단계로 원인을 확정한 뒤 1만 원대 부속만 교체하면 됩니다."
 date: 2026-07-21T09:02:28+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["셀프 수리"]
 tags: ["하자보수", "셀프수리"]
@@ -143,6 +143,17 @@ disclaimer_type: "none"
 
 **색소 테스트에서 물감이 번지지 않으면 어디가 문제인가요?**
 탱크 물이 변기 안쪽으로 새지 않는다는 뜻이므로 배수부는 정상입니다. 이 경우 소리의 원인은 대개 급수부에 있어, 필밸브가 수위를 못 잡고 계속 급수하거나 오버플로우관으로 물이 넘치는 상태를 의심합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [싱크대 배수구 막힘, 셀프 해결 순서 3단계](https://plainpedia.com/homesense/posts/sink-drain-unclog-steps/)
+- [욕실 실리콘 코킹, 셀프로 끝내는 순서 4단계](https://plainpedia.com/homesense/posts/bathroom-silicone-caulking-steps/)
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- [셀프로 하면 무조건 쌀까? 실패 시 재시공 비용 정리](https://plainpedia.com/homesense/posts/self-repair-failure-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

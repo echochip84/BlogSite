@@ -144,3 +144,14 @@ disclaimer_type: "none"
 - 실내건축공사업 등록기준 및 업무범위 — 국가법령정보센터
 - 인테리어 디자인업과 시공업의 차이 — 한국실내건축가협회
 - 실내건축공사업 등록 절차 안내 — 국가종합전자조달시스템
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [브랜드 인테리어 vs 로컬 업체, 가격 차이만큼 다를까?](https://plainpedia.com/homesense/posts/brand-vs-local-interior-cost/)
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- [리모델링 vs 인테리어, 공사 범위로 갈리는 차이](https://plainpedia.com/homesense/posts/remodeling-vs-interior-difference/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

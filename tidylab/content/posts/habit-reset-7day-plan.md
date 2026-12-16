@@ -4,7 +4,7 @@ slug: "habit-reset-7day-plan"
 description: "며칠 걸렀다고 정리 습관이 사라지진 않습니다. 처음부터 다시 만드는 대신 하루 10분씩, 7일에 걸쳐 끊긴 정리 습관 리셋 플랜을 실행 순서대로 정리했습니다."
 summary: "며칠 거른 정리 습관은 처음부터 다시 만들 필요가 없습니다. 하루 10분씩 7일에 걸쳐 평면 한 곳부터 복구하는 리셋 플랜을 소개합니다."
 date: 2026-11-11T16:57:54+09:00
-lastmod: 2026-08-18
+lastmod: 2026-11-11
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -166,6 +166,17 @@ disclaimer_type: "none"
 **정리 습관 점검(진단)과 리셋 플랜은 어떻게 다른가요?**
 
 점검은 지금 내 습관이 어디서 무너졌는지 원인을 진단하는 단계이고, 리셋 플랜은 이미 끊긴 습관을 다시 굴리는 실행 단계입니다. 진단으로 원인을 확인했다면 그다음이 이 7일 플랜입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [충동구매가 정리를 망칠 때, 소비 습관 리셋](https://plainpedia.com/tidylab/posts/impulse-buying-habit-reset/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

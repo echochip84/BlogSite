@@ -4,7 +4,7 @@ slug: "cash-deal-no-tax-invoice"
 description: "인테리어 세금계산서 미발행 현금거래가 정말 이득인지 직접 설계한 손익 판정 프레임으로 따져봤습니다. 부가세 할인액과 양도세·증빙 손실을 숫자로 비교해 손해 구간을 가려냅니다."
 summary: "현금가 할인은 부가세 10%를 깎아주는 것처럼 보이지만, 자본적 지출이 섞인 공사라면 나중에 포기하는 양도세 절세가 그 할인을 넘길 때가 많습니다. 세 가지 조건으로 손익이 갈립니다."
 date: 2026-12-09T02:16:04+09:00
-lastmod: 2026-11-17
+lastmod: 2026-12-09
 draft: false
 categories: ["업체 견적"]
 tags: ["계약·분쟁", "비용·견적", "시공업체"]
@@ -138,6 +138,17 @@ A씨가 현금을 택하면 눈앞에서 200만 원이 깎입니다. 그러나 �
 
 **Q. 현금영수증을 안 해준 업체를 신고하면 제가 불이익을 받나요?**
 인테리어는 현금영수증 의무발행업종이어서 10만 원 이상 현금거래는 소비자가 요청하지 않아도 업체가 발급해야 합니다. 미발급은 업체의 의무 위반이며, 신고하는 소비자는 포상금 대상입니다. 즉 불이익을 받는 쪽은 소비자가 아니라 신고당한 업체입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적이 300만원 이상 싸면 의심해야 할 이유 4가지](https://plainpedia.com/homesense/posts/low-quote-contractor-red-flags/)
+- [같은 집 견적이 2배 차이 나는 진짜 이유 4가지](https://plainpedia.com/homesense/posts/interior-quote-gap-reasons/)
+- [인테리어 분쟁 환급 기준, 소비자분쟁해결기준 4가지](https://plainpedia.com/homesense/posts/interior-dispute-refund-standards/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "doll-figure-display-storage"
 description: "인형·피규어가 넘쳐 둘 곳이 없을 때, 전량 진열보다 선별과 전시장 순환이 공간·비용·아이 몰입 모두에 유리합니다. 보유 개수별 수납 비용을 직접 계산하고, 남길 것과 보관·기부할 것을 가르는 인형 피규어 수납 판단 기준을 함께 담았습니다."
 summary: "인형·피규어는 전부 꺼내두기보다 아끼는 소수만 전시하고 나머지는 주기적으로 순환·보관하는 편이 공간과 비용, 아이의 몰입까지 지킵니다. 보유량이 늘수록 전량 전시 비용이 순환 방식의 몇 배로 벌어지므로, 선별 기준부터 세우는 것이 먼저입니다."
 date: 2026-07-28T22:28:40+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-28
 draft: false
 categories: ["아이방 정리법"]
 tags: ["아이방정리", "수납용품", "미니멀라이프"]
@@ -157,6 +157,17 @@ disclaimer_type: "none"
 
 **Q. 안 쓰는 인형·피규어는 어디에 보내는 게 좋나요?**
 상태가 깨끗하면 장난감도서관 기부나 아름다운가게 기부, 당근 같은 중고거래가 대표적입니다. 손상된 것도 코끼리공장 같은 자원순환 기업은 분해·재생 소재로 받아 주므로, 상태에 따라 경로를 나누면 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [안 쓰는 장난감 처분법, 도서관·기부·중고](https://plainpedia.com/tidylab/posts/toy-disposal-donate-reuse/)
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [오픈 수납 원리, 뚜껑 없애야 아이가 치운다](https://plainpedia.com/tidylab/posts/kids-open-storage-no-lid/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

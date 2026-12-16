@@ -4,7 +4,7 @@ slug: "small-kitchen-storage-5-principles"
 description: "좁은 주방은 수납장을 더 사서 넓히는 게 아니라, 조리대를 비우고 벽·높이·자투리를 쓰는 순서로 넓힙니다. 작업 삼각형과 골든존 원리로 조리공간을 2배로 늘리는 5원리와 3평 주방 실전 계산을 정리했습니다."
 summary: "좁은 주방의 진짜 문제는 면적이 아니라 물건이 조리대라는 작업면을 점령한 배치입니다. 표면 비우기·벽면·세로·자투리·빈도 이동 5원리를 순서대로 적용하면 같은 평수에서 조리공간을 두 배 가까이 되찾을 수 있습니다."
 date: 2026-07-22T08:50:29+09:00
-lastmod: 2026-07-09
+lastmod: 2026-07-22
 draft: false
 categories: ["주방 수납법"]
 tags: ["공간활용", "주방정리"]
@@ -211,6 +211,18 @@ disclaimer_type: "none"
 **Q. 5원리는 어떤 순서로 적용해야 하나요?**
 
 표면 비우기를 가장 먼저 합니다. 조리대 위 물건을 일단 다른 곳으로 내보내야 작업면이 드러나기 때문입니다. 그다음 그 물건들의 새 집을 벽면, 세로 공간, 자투리 공간 순으로 찾고, 마지막에 사용 빈도에 따라 높이를 재배치합니다. 순서를 지키지 않고 수납용품부터 사면 대개 물건만 늘고 조리대는 다시 덮입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [싱크대 하부 수납, 배관 피해 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/sink-under-storage-moisture-free/)
+- [밀폐용기 뚜껑 실종, 본체와 짝 안 잃는 수납법](https://plainpedia.com/tidylab/posts/container-lid-pairing-storage/)
+- [상부장 손 안 닿는 높이, 안전하게 쓰는 법](https://plainpedia.com/tidylab/posts/upper-cabinet-top-shelf-storage/)
+- [양념·소스 뒤엉킴, 소분과 라벨로 찾는 법](https://plainpedia.com/tidylab/posts/sauce-spice-portion-labels/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처·업데이트
 

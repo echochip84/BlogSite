@@ -4,7 +4,7 @@ slug: "crack-risk-self-check"
 description: "집 안 균열이 위험한지 스스로 판단하는 방법을 정리했습니다. 균열 폭 0.3mm 기준과 관통·진행성·패턴까지 4가지 체크로 자가진단하고, 서울 기온 데이터로 계절 열거동까지 계산해 보여드립니다."
 summary: "균열 위험도는 폭 하나가 아니라 폭·관통·진행성·패턴 4가지 축으로 갈립니다. 이 글은 각 체크의 공식 기준과 자가진단 순서를 실제 기온 데이터 분석과 함께 정리했습니다."
 date: 2026-08-05T11:38:00+09:00
-lastmod: 2026-07-29
+lastmod: 2026-08-05
 draft: false
 categories: ["하자 대응"]
 tags: ["인테리어기초", "하자보수"]
@@ -162,6 +162,17 @@ disclaimer_type: "legal_info"
 
 **Q. 균열 보수 비용은 대략 얼마인가요?**
 폭이 좁은 미세 균열은 실링·표면처리로 저렴하게 마무리되지만, 0.3mm 이상 깊은 균열은 에폭시 주입공법이 필요합니다. 견적 중개 플랫폼 집계 기준 에폭시 주입 시공은 평균 약 95만 원대(최저 7만 원대~최고 300만 원)로, 균열 규모와 누수 동반 여부에 따라 편차가 큽니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [바닥 타일 들뜸, 원인 갈리는 기준과 대응 3단계](https://plainpedia.com/homesense/posts/floor-tile-lifting-causes/)
+- [벽에 금 가면 위험할까? 균열 폭 기준 3가지로 구분](https://plainpedia.com/homesense/posts/wall-crack-danger-level-check/)
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

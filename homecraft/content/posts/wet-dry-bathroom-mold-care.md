@@ -4,7 +4,7 @@ slug: "wet-dry-bathroom-mold-care"
 description: "습식과 건식 욕실 중 곰팡이·청소 부담이 덜한 쪽을 고르려는 분을 위해, 구조 라벨이 아니라 표면 젖음 시간·환기·사용 습관 세 변수로 위험을 채점하는 프레임과 관리·전환 비용을 실제 숫자로 정리했습니다."
 summary: "곰팡이 위험을 가르는 건 습식·건식이라는 구조가 아니라 표면이 젖은 채 머무는 시간과 환기 구조입니다. 세 가지 변수로 내 욕실을 직접 채점해 관리 부담과 전환 비용까지 함께 판단하는 기준을 제시합니다."
 date: 2026-11-27T05:31:10+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-27
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["곰팡이습기", "기초살림"]
@@ -130,6 +130,17 @@ disclaimer_type: "none"
 
 **습식을 건식으로 바꾸면 비용이 많이 드나요?**
 바닥 배수를 재배치하고 방수층을 다시 잡아야 하는 경우가 많아 단순 교체보다 비용과 공사 기간이 늘어나는 편입니다. 방수 부실은 몇 년 뒤 누수 분쟁으로 이어질 수 있어 견적서에서 방수 항목을 반드시 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [실리콘 재시공 셀프 vs 업체, 3만원과 12만원의 차이](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-vs-pro/)
+- [욕실 환풍기 교체 셀프 vs 업체, 비용 판단 기준 3가지](https://plainpedia.com/homecraft/posts/bathroom-fan-diy-vs-pro-cost/)
+- [비데 셀프 설치 vs 기사 설치, 3만원 차이의 실제 조건](https://plainpedia.com/homecraft/posts/bidet-diy-vs-pro-install/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

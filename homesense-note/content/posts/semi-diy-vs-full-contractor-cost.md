@@ -4,7 +4,7 @@ slug: "semi-diy-vs-full-contractor-cost"
 description: "30평 아파트 반셀프와 풀시공의 비용 차이가 어디서 갈리는지, 명목 절감액과 숨은 비용을 뺀 실질 절감액까지 공정별 단가로 계산해 선택 기준을 정리했습니다."
 summary: "반셀프는 관리비와 마진이 빠져 명목상 20~30% 저렴하지만, 숨은 비용을 빼면 실질 절감은 그보다 작습니다. 시간·공정 지식·하자 리스크 감내라는 세 조건으로 갈립니다."
 date: 2026-07-13T08:56:07+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-13
 draft: false
 categories: ["업체 견적"]
 tags: ["셀프수리", "시공업체"]
@@ -172,6 +172,17 @@ disclaimer_type: "legal_info"
 **Q. 인테리어 초보가 반셀프에 도전해도 될까요?**
 
 공정 순서와 각 공정의 검수 기준을 이해하지 못한 상태라면 권하기 어렵습니다. 반셀프의 절감액은 사실상 발주자가 관리·감리 노동을 대신 떠맡는 대가입니다. 시간을 낼 수 없거나 하자 판단이 어렵다면 풀시공이 총비용에서 더 유리할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 업체 vs 개인 시공팀, 30평 넘으면 답이 갈린다](https://plainpedia.com/homesense/posts/interior-company-vs-private-team-30pyeong/)
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [인테리어 플랫폼 vs 직접 계약, 수수료로 갈리는 차이](https://plainpedia.com/homesense/posts/platform-vs-direct-interior-contract/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

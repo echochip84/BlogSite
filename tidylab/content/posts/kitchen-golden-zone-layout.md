@@ -4,7 +4,7 @@ slug: "kitchen-golden-zone-layout"
 description: "주방 골든존 배치는 매일 쓰는 그릇과 양념을 허리에서 눈높이 사이에 두는 원칙입니다. 사용빈도·무게·파손위험 세 축으로 자리를 정하는 법, 표준 주방 치수로 본 골든존의 실제 경계, 3인 가구 배치 시뮬레이션까지 한 번에 정리했습니다."
 summary: "매일 쓰는 그릇과 양념은 허리에서 눈높이 사이 골든존에, 무거운 것은 허리 아래 서랍에 둡니다. 상부장 첫 칸은 이미 골든존 밖이라, 자주 쓰는 물건을 그곳에 올리면 꺼낼 때마다 까치발을 서게 됩니다."
 date: 2026-08-12T19:13:32+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-12
 draft: false
 categories: ["주방 수납법"]
 tags: ["주방정리", "공간활용", "정리기초"]
@@ -177,6 +177,17 @@ disclaimer_type: "none"
 
 **Q. 수납용품부터 사서 정리를 시작하면 안 되나요?**
 수납용품을 먼저 사면 물건 양이 아니라 용품 크기에 자리를 맞추게 돼 실패하기 쉽습니다. 먼저 물건을 덜어내고 사용빈도로 자리를 정한 다음, 남은 공간에 맞는 용품을 사는 순서가 실패를 줄입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냉장고·싱크·화구 삼각동선, 요리 동작 줄이는 순서](https://plainpedia.com/tidylab/posts/kitchen-work-triangle-moves/)
+- [식기건조대 vs 식기세척기, 좁은 주방엔 뭐가 나을까](https://plainpedia.com/tidylab/posts/dish-rack-vs-dishwasher-space/)
+- [냉장고 칸별 배치, 문칸에 두면 안 되는 것](https://plainpedia.com/tidylab/posts/fridge-zone-food-placement/)
+- [싱크대 하부 수납, 배관 피해 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/sink-under-storage-moisture-free/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

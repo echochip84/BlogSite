@@ -4,7 +4,7 @@ slug: "air-freshener-vs-diffuser-cost"
 description: "방향제와 디퓨저는 무엇이 다를까요? 발향 원리부터 지속기간, 월·연간 비용, 안전 기준까지 숫자로 비교해 내 공간과 목적에 맞는 선택 기준을 정리했습니다. 반려동물·유해물질 확인 포인트까지 담았습니다."
 summary: "방향제는 즉각적이고 강한 향, 디퓨저는 은은하고 오래가는 향에 강점이 있어 목적이 서로 다릅니다. 지속기간과 월 비용, 안전 기준을 함께 따지면 무엇을 사야 할지 답이 나옵니다."
 date: 2026-07-21T09:06:28+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["기타"]
 tags: ["가전제품"]
@@ -154,6 +154,17 @@ disclaimer_type: "medical_info"
 **Q. 화장실에는 어떤 제품이 맞나요?**
 
 즉각적으로 냄새를 눌러야 하는 화장실은 스프레이형이나 강한 발향의 방향제가 유리합니다. 반대로 오래 머무는 거실·침실처럼 은은한 향을 지속적으로 원하는 공간은 리드디퓨저가 더 어울립니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준](https://plainpedia.com/homesense/posts/air-purifier-vs-ventilation-criteria/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [로봇청소기 vs 일반청소기, 유지비로 갈리는 선택](https://plainpedia.com/homesense/posts/robot-vacuum-vs-regular-cost/)
+- [빌트인 vs 스탠드형 가전, 공간 활용 갈리는 기준](https://plainpedia.com/homesense/posts/builtin-vs-standing-appliance-comparison/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

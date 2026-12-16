@@ -4,7 +4,7 @@ slug: "local-home-repair-subsidy"
 description: "지자체 집수리 지원사업은 전국이 같지 않습니다. 대상 주택·소득 요건·지원 방식 세 가지가 지역마다 어떻게 갈리는지 국가 수선유지급여와 서울·인천·경기 사례로 비교하고, 자부담 계산까지 정리했습니다."
 summary: "지자체 집수리 지원은 대상 주택·소득 요건·지원 방식 세 축에서 지역마다 갈립니다. 내가 국가형인지 지자체형인지부터 가른 뒤 거주지 공고를 확인하는 순서가 핵심입니다."
 date: 2026-07-17T09:37:13+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-17
 draft: false
 categories: ["최신 정보"]
 tags: ["정부지원", "인테리어기초"]
@@ -135,6 +135,17 @@ disclaimer_type: "none"
 
 **공시가격이 높으면 지원 대상에서 빠지나요?**
 서울 안심 집수리는 단독주택 공시가격 6억 5천만 원, 공동주택 6억 원 이하라는 상한을 둡니다. 이 상한을 넘으면 다른 요건을 충족해도 대상에서 제외됩니다. 다만 국가 수선유지급여나 일부 기초지자체 사업은 공시가격 상한 대신 소유주 자격과 주택 상태를 기준으로 삼기도 하므로, 한 제도에서 빠져도 다른 제도가 열려 있는지 확인하는 편이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [단열 지원사업, 신청 방법과 대상 조건 3가지](https://plainpedia.com/homesense/posts/insulation-support-apply-guide/)
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [에너지 효율 등급, 리모델링 지원 받는 조건 3가지](https://plainpedia.com/homesense/posts/energy-grade-remodeling-support/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

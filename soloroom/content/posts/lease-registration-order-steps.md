@@ -4,7 +4,7 @@ slug: "lease-registration-order-steps"
 description: "이사는 나가야 하는데 보증금을 못 받았다면 임차권등기명령이 첫 단추입니다. 신청 비용과 순서, 등기 완료 전 이사 금지 원칙, 반환의무가 말소의무보다 먼저라는 대법원 판례까지 4단계로 정리했습니다."
 summary: "보증금을 못 받고 이사해야 한다면 임차권등기명령으로 대항력을 묶어두는 것이 먼저입니다. 신청부터 집행권원 확보, 강제경매, 배당까지 4단계와 실제 비용을 순서대로 짚습니다."
 date: 2026-11-09T14:44:02+09:00
-lastmod: 2026-08-07
+lastmod: 2026-11-09
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "안전·사기예방"]
@@ -137,6 +137,17 @@ disclaimer_type: "legal_info"
 
 **Q. 임차권등기명령만 하면 보증금이 자동으로 돌아오나요?**
 아닙니다. 임차권등기명령은 대항력·우선변제권을 이사 후에도 유지시키는 담보 장치일 뿐, 돈을 받아내는 절차가 아닙니다. 임대인이 끝까지 안 주면 지급명령이나 반환소송으로 집행권원을 얻고, 강제경매를 신청해 배당으로 회수하는 후속 단계가 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [소액임차인 최우선변제, 보증금 지키는 조건 3가지](https://plainpedia.com/soloroom/posts/small-deposit-priority-refund/)
+- [자취 초기비용, 보증금 말고 더 드는 5가지 항목](https://plainpedia.com/soloroom/posts/solo-startup-hidden-costs/)
+- [깡통전세, 보증금 떼일 집 걸러내는 계산 3단계](https://plainpedia.com/soloroom/posts/underwater-jeonse-deposit-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

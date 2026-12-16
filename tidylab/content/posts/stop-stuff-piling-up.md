@@ -159,6 +159,17 @@ disclaimer_type: "none"
 **Q. 충동구매를 줄이는 가장 쉬운 방법은 무엇인가요?**
 장바구니에 담고 24시간 뒤에 다시 보는 보류 규칙과, 살 물건을 미리 목록으로 적어 두는 방법이 대표적입니다. 목록을 작성한 집단은 충동구매율이 약 30% 낮았다는 하버드 경영대학원의 연구 결과가 있어, 두 방법을 함께 쓰면 효과가 더 큽니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [정리하다 만 물건이 쌓이는 3곳, 임시 자리 없애기](https://plainpedia.com/tidylab/posts/clutter-drop-zones/)
+- [물건이 자꾸 쌓이는 식탁·소파, 정리 사각지대 3곳](https://plainpedia.com/tidylab/posts/clutter-hotspot-drop-zone/)
+- [버릴 물건 고르는 기준 6가지, 3초 판단법](https://plainpedia.com/tidylab/posts/declutter-what-to-toss/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 이 글의 수치는 아래 출처를 기준으로 하며, 통계 수치는 발표 시점에 따라 갱신될 수 있습니다. 이 글의 최종 확인일은 2026년 7월 8일입니다.

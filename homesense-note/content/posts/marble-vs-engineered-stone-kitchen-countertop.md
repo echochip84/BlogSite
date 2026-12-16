@@ -180,3 +180,14 @@ MMA 인조대리석보다는 내열성이 높지만, 200도 이상의 급격한 
 - [인조대리석 인테리어(4가지 종류 장단점 관리법)](https://realtymoa.com/%EC%9D%B8%EC%A1%B0%EB%8C%80%EB%A6%AC%EC%84%9D-%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4/) — 부동산모아
 
 이 글의 최종 확인일: 2026년 7월 10일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인덕션 vs 가스레인지, 주방 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/induction-gas-range-choice/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [붙박이장 vs 시스템옷장, 수납 효율 갈리는 기준](https://plainpedia.com/homesense/posts/builtin-vs-system-wardrobe/)
+- [오래된 가구, 필름 vs 도장 리폼 갈리는 기준](https://plainpedia.com/homesense/posts/furniture-film-vs-paint/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "rental-defect-landlord-repair"
 description: "자취방 하자 집주인 수선 요청, 세입자가 다 떠안는 게 아닙니다. 입주 3개월 차 원룸에서 천장 누수와 곰팡이를 발견한 실제 상황을 시간순으로 따라가며, 통지·증빙·조정 3단계와 자비수선 비용까지 짚어봅니다."
 summary: "구조·설비가 원인인 하자의 수선 책임은 원칙적으로 임대인에게 있습니다. 발견 즉시 통지하고 증거를 남긴 뒤, 응하지 않으면 내용증명과 분쟁조정으로 넘어가는 3단계를 실제 사례로 풀었습니다."
 date: 2026-11-29T04:25:43+09:00
-lastmod: 2026-08-11
+lastmod: 2026-11-29
 draft: false
 categories: ["자취 살림 입문"]
 tags: ["기초살림", "자취살림"]
@@ -164,3 +164,14 @@ disclaimer_type: "legal_info"
 - [주택임대차 투하 비용의 회수 — 필요비·유익비 상환청구](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=629&ccfNo=5&cciNo=3&cnpClsNo=1) — 찾기쉬운 생활법령정보(법제처)
 - [임대차분쟁조정위원회 조정제도·수수료 안내](https://adrhome.reb.or.kr/adrhome/reb/LO010100/03/10301000000002022101316) — 한국부동산원·LH 임대차분쟁조정위원회
 - [누수 보수 비용 가이드 — 부위별 단가](https://ohou.se/advices/12567) — 오늘의집
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 보증금 안 돌려줄 때, 순서대로 대응 3단계](https://plainpedia.com/homecraft/posts/deposit-return-delay-steps/)
+- [원룸 관리비 폭탄, 원인 4가지부터 점검하기](https://plainpedia.com/homecraft/posts/studio-maintenance-fee-causes/)
+- [원룸 에어컨, 벽걸이·이동식·창문형 뭐가 맞을까](https://plainpedia.com/homecraft/posts/studio-aircon-type-comparison/)
+- [자취 세탁, 소형 세탁기 vs 빨래방 비용 비교](https://plainpedia.com/homecraft/posts/small-washer-vs-laundromat-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->

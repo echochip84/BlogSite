@@ -4,7 +4,7 @@ slug: "impulse-buy-check-questions"
 description: "충동구매를 막는 건 의지력이 아니라 결제 직전 10초입니다. 사기 전 던질 3가지 질문과 충동구매 점검 체크리스트, 착용 단가 계산법까지 실제 수치로 정리했습니다."
 summary: "충동구매는 의지가 아니라 타이밍 문제입니다. 결제 직전 10초 동안 세 가지 질문을 던지면 후회할 지출의 상당수를 걸러낼 수 있습니다."
 date: 2026-11-07T16:52:30+09:00
-lastmod: 2026-08-17
+lastmod: 2026-11-07
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 
 **Q. 세 질문을 매번 기억하기 어려운데 어떻게 습관으로 만들죠?**
 스마트폰 잠금화면 위젯이나 결제앱 메모 첫 줄에 세 질문을 한 줄씩 적어 두시길 권합니다. 결제창이 뜰 때마다 눈에 들어오게 만들어 두면, 의지로 기억하려 애쓰지 않아도 자동으로 작동하는 개입 장치가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
+- [미니멀 라이프 vs 무지출 챌린지, 목적이 다르다](https://plainpedia.com/tidylab/posts/minimalism-vs-no-spend/)
+- [미니멀 후 허전함·불안, 리바운드 막는 법](https://plainpedia.com/tidylab/posts/minimalism-rebound-prevention/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

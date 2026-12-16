@@ -4,7 +4,7 @@ slug: "seasonal-appliance-keep-or-toss"
 description: "낡은 선풍기·히터·에어컨을 버릴지 둘지 고민이라면, 연식·사용빈도·공간비용 세 기준으로 정리비용까지 계산해 판단하는 법과 무상 처분 경로를 실제 수치로 정리했습니다."
 summary: "계절가전은 연식·연간 사용빈도·공간비용 세 가지로 판단합니다. 보관에도 공간비용·전기효율·감가라는 숨은 비용이 붙으므로, 좁은 집일수록 처분이 유리할 때가 많습니다."
 date: 2026-07-28T07:07:11+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-28
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "미니멀라이프"]
@@ -153,6 +153,17 @@ B씨가 이 제습기를 지금 처분하면 다음 장마에 15만~20만 원짜
 **버리긴 아까운데 중고로 파는 게 나을까요?**
 
 연식이 3년 이내이고 상태가 좋다면 중고 판매가 처분보다 이득일 수 있습니다. 다만 에어컨은 매수자가 세척비 10만~15만 원을 감안하므로 시세가 낮게 형성되고, 5년 넘은 소형가전은 신품 보급형 가격 자체가 낮아 거래가 잘 안 됩니다. 팔리지 않으면 무상수거로 넘기는 것이 시간 대비 합리적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [안 쓰는 가구·가전 버리기, 대형폐기물 신고 순서](https://plainpedia.com/tidylab/posts/bulk-waste-disposal-report-steps/)
+- [크리스마스 트리, 사기 vs 대여 계절 소품 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-decor-buy-vs-rent/)
+- [여름 인견 vs 겨울 극세사, 계절 침구 소재 고르는 기준](https://plainpedia.com/tidylab/posts/seasonal-bedding-fabric-choice/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

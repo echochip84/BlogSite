@@ -4,7 +4,7 @@ slug: "solo-health-insurance-need-check"
 description: "20대 자취생이 부모 실손보험에서 빠질 때 본인 명의 실비보험이 필요한 경우와 아닌 경우를 만성질환·가족력·비상금 세 조건으로 나눠 정리하고, 2026년 5세대 실손 구조와 월 보험료까지 실제 수치로 비교합니다."
 summary: "1인 가구는 아플 때 병원비를 혼자 감당해야 해 실비보험이 기본 안전망이지만, 젊고 건강하며 비상금이 충분하면 우선순위가 낮아질 수 있습니다. 만성질환·가족력·비상금 부족 중 하나라도 해당하면 20대에도 본인 명의 실손 가입을 검토할 때입니다."
 date: 2026-11-26T02:27:06+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-26
 draft: false
 categories: ["생활비 관리법"]
 tags: ["자취기초"]
@@ -163,6 +163,17 @@ disclaimer_type: "financial_info"
 
 **Q. 4세대에서 5세대로 갈아타는 게 무조건 이득인가요?**
 5세대가 4세대보다 보험료는 약 30% 저렴하지만, 비중증 비급여의 자기부담률이 30%에서 50%로 오르고 연간 한도도 줄어듭니다. 도수치료 등을 자주 이용한다면 오히려 손해일 수 있습니다. 전환은 6개월 내 철회가 가능하니 자신의 병원 이용 성향을 먼저 따져야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
+- [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
+- [체크카드 vs 신용카드, 자취 첫 카드 뭐가 이득](https://plainpedia.com/soloroom/posts/check-vs-credit-first-card/)
+- [청년미래적금, 자취 청년 갈아타기 조건 4가지](https://plainpedia.com/soloroom/posts/youth-future-savings-switch/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

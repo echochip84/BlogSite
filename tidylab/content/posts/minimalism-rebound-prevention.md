@@ -4,7 +4,7 @@ slug: "minimalism-rebound-prevention"
 description: "비운 뒤 허전해서 다시 사들이는 미니멀 리바운드를 막는 법. 보상소비의 심리 메커니즘과 진짜 필요를 가르는 기준, 금액대별 구매 유예 규칙과 청약철회 7일 활용까지 정리했습니다."
 summary: "비운 뒤의 허전함은 의지 문제가 아니라 예측 가능한 심리 반응입니다. 재구매 리바운드는 판단 기준과 금액대별 유예 규칙, 청약철회 7일이라는 세 장치로 막을 수 있습니다."
 date: 2026-07-19T16:11:59+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-19
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 **보상소비인지 진짜 필요인지 어떻게 구분하나요?**
 
 대체할 물건이 없고, 사흘 뒤에도 같은 물건을 원하며, 감정이 아니라 반복되는 불편에서 출발했다면 실제 필요일 가능성이 높습니다. 이 세 축 중 둘 이상이 어긋나면 감정을 달래려는 보상소비 신호로 보시는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [사기 전 10초, 충동구매 막는 질문 체크리스트](https://plainpedia.com/tidylab/posts/impulse-buy-check-questions/)
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

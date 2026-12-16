@@ -4,7 +4,7 @@ slug: "aircon-filter-diy-drying-mistakes"
 description: "벽걸이·스탠드·창문형 에어컨 필터 분리법은 모델마다 다릅니다. 물세척 가능한 필터 구분부터 냉방·전기요금 영향, 그리고 필터를 망가뜨리는 건조 실수 3가지까지 공식 기준으로 정리했습니다."
 summary: "필터 셀프 청소의 성패는 세척이 아니라 건조에서 갈립니다. 모델별 분리법과 물세척 가능 필터 구분, 그리고 곰팡이·변형을 부르는 건조 실수 3가지를 짚습니다."
 date: 2026-11-13T11:10:23+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-13
 draft: false
 categories: ["청소 노하우"]
 tags: ["살림도구", "기초살림"]
@@ -153,6 +153,17 @@ LG전자 공식 안내를 기준으로 보면, 벽걸이형은 다시 두 타입
 
 **필터를 빨리 말리려고 헤어드라이어를 써도 되나요?**
 권장하지 않습니다. 뜨거운 바람은 필터의 플라스틱 테두리와 망을 미세하게 변형시켜 재장착 시 틈을 만들고, 그 틈으로 걸러지지 않은 공기가 새면 여과 성능이 떨어집니다. 직사광선 건조도 같은 이유로 피하고, 바람이 통하는 그늘에서 완전히 말립니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전제품 셀프 청소 입문, 에어컨부터 세탁기까지 부위별 관리 기준](https://plainpedia.com/homecraft/posts/appliance-self-cleaning-guide/)
+- [에어컨 청소 셀프 vs 업체, 7만원 차이가 합리적인 조건 3가지](https://plainpedia.com/homecraft/posts/aircon-cleaning-diy-vs-pro/)
+- [타일 줄눈 곰팡이, 락스로 안 빠질 때 시도할 3가지 단계별 방법](https://plainpedia.com/homecraft/posts/tile-grout-mold-removal-steps/)
+- [가스레인지 기름때, 묵은 정도에 따라 달라지는 세제와 순서 3단계](https://plainpedia.com/homecraft/posts/gas-stove-grease-by-age/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "organizing-habit-66-days"
 description: "정리 습관 형성 기간은 21일이 아닙니다. 영국 UCL 연구가 밝힌 평균 66일, 사람에 따라 18~254일까지 벌어지는 실제 데이터와 21일 신화의 기원을 근거로 풀고, 며칠이 걸리든 습관을 굳히는 설계법을 알려드립니다."
 summary: "정리 습관이 21일이면 자동으로 밴다는 말은 성형외과 의사의 적응 관찰이 와전된 것입니다. 실제 연구 평균은 66일이고 행동 난이도에 따라 18~254일까지 벌어집니다."
 date: 2026-12-16T04:48:31+09:00
-lastmod: 2026-11-18
+lastmod: 2026-12-16
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -130,6 +130,17 @@ disclaimer_type: "none"
 
 **Q. 정리수납 전문가에게 맡기면 습관도 같이 생기나요?**
 대행은 공간을 한 번에 비워 출발선을 만들어 줄 수는 있지만, 유지 습관은 본인의 반복으로만 만들어집니다. 시간당 약 4만~7만 원, 30평 전체 50만~150만 원 수준의 비용을 들여 정리한 뒤에도 유지 루틴이 없으면 수개월 안에 되돌아갑니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

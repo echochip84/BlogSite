@@ -4,7 +4,7 @@ slug: "minimalist-emptiness-recovery"
 description: "미니멀 공허함, 비우고 나니 오히려 허전한 이유를 기능·정체성·기대 세 공백으로 나눠 짚고, 재구매 충동 없이 회복하는 방법과 전문가 상담이 필요한 신호까지 정리했습니다."
 summary: "비운 뒤 밀려오는 허전함은 실패가 아니라 예측 가능한 심리 반응입니다. 원인을 세 유형으로 나눠 짚으면 다시 채워 넣는 충동 없이 회복할 수 있습니다."
 date: 2026-11-27T03:01:55+09:00
-lastmod: 2026-10-31
+lastmod: 2026-11-27
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -150,3 +150,14 @@ disclaimer_type: "medical_info"
 - [Hedonic Adaptation to Positive and Negative Experiences](https://sonjalyubomirsky.com/wp-content/uploads/2024/07/Lyubomirsky-2010.pdf) — Sonja Lyubomirsky 외
 - [Why High Achievers Can Feel Lost After Success (arrival fallacy)](https://www.psychologytoday.com/us/blog/the-architecture-of-identity/202604/why-high-achievers-can-feel-lost-after-success) — Psychology Today
 - 긍정적-부정적 상황에서의 보상소비와 소비자 감정 및 소비자행복의 관계 — 한국학술지인용색인(KCI) 등재 소비자학 연구
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- [비싸게 산 물건 못 버릴 때, 매몰비용 함정](https://plainpedia.com/tidylab/posts/sunk-cost-trap-declutter/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

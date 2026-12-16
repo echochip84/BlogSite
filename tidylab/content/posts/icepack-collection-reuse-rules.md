@@ -4,7 +4,7 @@ slug: "icepack-collection-reuse-rules"
 description: "여름 배달로 쌓인 아이스팩, 수거함에 넣으면 다 재사용될까요? 물·전분·젤 종류별 배출법과 2026년 일부 지자체의 수거 종료까지, 잘못 버리기 전에 확인할 기준을 정리했습니다."
 summary: "아이스팩은 종류와 거주 지자체에 따라 배출법이 완전히 갈립니다. 젤(고흡수성수지) 타입은 뜯지 말고 종량제, 물·전분 타입은 내용물을 버리고 포장재만 분리배출하는 것이 기본입니다."
 date: 2026-11-17T01:31:08+09:00
-lastmod: 2026-08-24
+lastmod: 2026-11-17
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "미니멀라이프"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 **수거함에 넣은 아이스팩은 어디에 재사용되나요?**
 
 세척·소독·재포장을 거쳐 관내 전통시장이나 수산시장 상인에게 무료로 배부되는 방식이 일반적입니다. 다만 오염·훼손된 것, 규격이 맞지 않는 것은 재사용되지 못하고 폐기됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [여름 인견 vs 겨울 극세사, 계절 침구 소재 고르는 기준](https://plainpedia.com/tidylab/posts/seasonal-bedding-fabric-choice/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- [투명페트병 분리배출, 라벨 떼고 버리는 기준](https://plainpedia.com/tidylab/posts/pet-bottle-label-removal/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

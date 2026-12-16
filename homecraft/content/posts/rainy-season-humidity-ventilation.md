@@ -4,7 +4,7 @@ slug: "rainy-season-humidity-ventilation"
 description: "장마철 실내 습기, 제습기가 없어도 관리할 수 있습니다. 환기해도 되는 시간과 오히려 독이 되는 시간을 구분하는 판단 기준부터 문 개방 동선, 흡습재 배치, 실제 비용 계산까지 5단계로 정리해 실내 습도를 60% 아래로 낮추는 방법을 안내합니다."
 summary: "장마철 습기는 제습기 없이도 실내외 습도차를 따진 환기 타이밍, 문 개방 동선, 밀폐 공간 흡습재만으로 60% 아래 관리가 가능합니다. 핵심은 습한 날 무작정 창을 여는 대신 비 갠 낮 시간대에만 짧게 맞바람을 내고, 방 전체는 공기 순환으로, 옷장은 흡습재로 나눠 잡는 것입니다."
 date: 2026-09-09T14:14:08+09:00
-lastmod: 2026-07-16
+lastmod: 2026-09-09
 draft: false
 categories: ["계절 살림법"]
 tags: ["기초살림", "곰팡이습기"]
@@ -139,6 +139,17 @@ disclaimer_type: "none"
 **Q. 실내 습도가 몇 %를 넘으면 곰팡이가 생기나요?**
 
 상대습도 60%를 넘어서면서 곰팡이와 집먼지진드기가 번식하기 시작하고, 70% 이상이 오래 유지되면 곰팡이가 급격히 늘어납니다. 사람이 쾌적하게 느끼는 40~60% 범위의 상단, 즉 60% 아래를 목표로 관리하는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절별 살림 전환 루틴, 봄·여름·가을·겨울 핵심 관리축 7가지](https://plainpedia.com/homecraft/posts/seasonal-home-care-routine/)
+- [실내 습도 관리 입문, 40~60% 유지가 살림의 절반인 이유](https://plainpedia.com/homecraft/posts/indoor-humidity-control-basics/)
+- [장마철 빨래 냄새, 세탁·탈수·건조 3단계에서 원인이 갈린다](https://plainpedia.com/homecraft/posts/rainy-laundry-odor-by-stage/)
+- [겨울 결로가 반복되는 집, 창문·벽·가구 위치별 원인과 차단 순서](https://plainpedia.com/homecraft/posts/winter-condensation-by-location/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

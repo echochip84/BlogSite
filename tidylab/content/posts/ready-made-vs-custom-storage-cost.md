@@ -212,3 +212,14 @@ PB는 MDF보다 저렴하지만 나사 체결력과 습기 내성이 떨어집�
 - [국내 가구 제조사별 사용목재의 친환경 등급 조사](http://cucs.or.kr/?p=6717) — 소비자공익네트워크
 
 최종 확인일: 2026년 7월 10일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [선반 수납 셀프 vs 업체, 비용·하자 갈리는 기준](https://plainpedia.com/tidylab/posts/shelf-install-diy-vs-pro/)
+- [붙박이장 vs 시스템장, 전월세엔 뭐가 맞을까](https://plainpedia.com/tidylab/posts/builtin-vs-system-wardrobe-rental/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

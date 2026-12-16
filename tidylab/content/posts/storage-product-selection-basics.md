@@ -206,3 +206,14 @@ PP 수납함의 하중 한도는 소재 두께와 설계 구조에 따라 달라
 - [정리템의 배신…오히려 집 복잡해지는 아이템 5가지](https://lady.khan.co.kr/living/article/202602231619001/) — 레이디경향
 
 이 글의 최종 확인일 기준 자료이며, 제품 사양·가격은 제조사 정책에 따라 변동될 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납용품 사기 전, 치수 먼저 재야 하는 이유](https://plainpedia.com/tidylab/posts/storage-size-measure-first/)
+- [소재별 수납함 차이, PP·부직포·스틸 기초](https://plainpedia.com/tidylab/posts/storage-box-material-types/)
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [정리수납전문가 자격증, 등급·비용·활용처 기준](https://plainpedia.com/tidylab/posts/organizer-certification-cost-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

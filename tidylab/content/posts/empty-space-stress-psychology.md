@@ -4,7 +4,7 @@ slug: "empty-space-stress-psychology"
 description: "빈 공간 심리 효과의 근거를 주의회복·코르티솔·결정 피로 3가지 경로로 분해하고, 내 집의 회복 점수를 직접 매기는 프레임까지 제공합니다."
 summary: "빈 공간이 편안한 건 취향이 아니라 뇌의 처리 방식과 스트레스 호르몬 반응의 결과입니다. 3가지 심리 경로로 나눠 보면 어떤 비움이 실제로 효과가 있는지 판단할 수 있습니다."
 date: 2026-11-05T16:19:05+09:00
-lastmod: 2026-08-13
+lastmod: 2026-11-05
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["공간활용", "미니멀라이프"]
@@ -157,6 +157,17 @@ disclaimer_type: "none"
 
 **빈 공간을 유지하려고 셀프스토리지에 맡기는 건 좋은 방법인가요?**
 임시로는 유용하지만 판단 기준이 필요합니다. 소형 스토리지도 매달 비용이 나가므로, 보관료 누적액이 그 물건을 다시 살 값에 가까워지면 보관보다 처분이 합리적입니다. 창고행 전에 재구매가와 예상 보관 기간을 숫자로 적어 비교해 보시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [물건 다 비웠는데 허전할 때, 원인과 회복법](https://plainpedia.com/tidylab/posts/minimalist-emptiness-recovery/)
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [못 버리는 심리 4가지, 감정별 놓아주는 법](https://plainpedia.com/tidylab/posts/cant-declutter-psychology/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "rental-contract-checklist"
 description: "계약서에 도장 찍기 직전 마지막으로 확인할 것은 딱 8가지입니다. 등기부·시세·건축물대장·체납세금·중개사·집주인 신원·특약·보증보험을 스마트폰으로 점검하는 순서와 안전선 계산을 공식 기준으로 정리했습니다."
 summary: "원룸 계약 전 확인할 8가지는 서류 4개와 사람·계약 4개로 나뉩니다. 등기부만으로는 부족한 이유와 깡통 위험을 가르는 안전선 계산, 계약을 멈춰야 할 신호까지 순서대로 짚습니다."
 date: 2026-11-18T04:13:00+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-18
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["자취기초", "안전·사기예방"]
@@ -157,6 +157,17 @@ disclaimer_type: "legal_info"
 
 **집을 보여주는 사람이 집주인이 아니면 계약하면 안 되나요?**
 대리인과의 계약 자체가 금지되는 것은 아니지만, 소유자의 인감이 찍힌 위임장과 인감증명서, 대리인 신분증을 반드시 확인해야 합니다. 위임장의 날인과 인감증명서의 날인이 같아야 하며, 소유자에게 직접 전화해 위임 사실과 계약 조건을 확인하는 절차가 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [원룸 계약 당일 사기, 대항력 무력화 막는 특약 2줄](https://plainpedia.com/soloroom/posts/contract-day-lien-clause/)
+- [임대인 신분 확인, 대리인 계약 사기 막는 법 3가지](https://plainpedia.com/soloroom/posts/landlord-identity-proxy-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

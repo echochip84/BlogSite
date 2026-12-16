@@ -4,7 +4,7 @@ slug: "dryer-vs-drying-rack-cost"
 description: "건조기는 전기료 폭탄에 옷도 상한다는 통념부터 흔들립니다. 히트펌프식 1회 실비를 한전 단가로 직접 계산하고, 면·폴리에스터·울 소재별 수축률과 저온 코스 효과를 비교해 전기료·손상·공간 3축에서 답이 갈리는 조건을 정리했습니다."
 summary: "히트펌프 건조기의 1회 전기료는 200~300원 수준이라 통념 속 전기료 폭탄과는 거리가 멉니다. 옷감 손상은 건조기 자체가 아니라 소재와 온도에서 갈리며, 실제 선택은 전기료·손상·공간 세 축을 함께 봐야 답이 나옵니다."
 date: 2026-08-04T18:02:11+09:00
-lastmod: 2026-07-12
+lastmod: 2026-08-04
 draft: false
 categories: ["살림 도구 비교"]
 tags: ["기초살림", "생활비용", "세탁관리"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 
 **Q. 히트펌프식과 히터식 중 무엇을 골라야 하나요?**
 자주 돌리고 옷감 손상을 줄이려면 히트펌프식이 유리합니다. 60도 이하 저온으로 건조해 수축이 적고 전기료도 낮습니다. 사용 빈도가 주 3회 이상이면 히트펌프식의 운영비 이점이 커집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전 vs 수동 도구, 가구 구성과 생활 패턴에서 판단이 갈리는 기준](https://plainpedia.com/homecraft/posts/appliance-vs-manual-tool-choice/)
+- [무선청소기 vs 유선청소기, 평수와 사용 빈도에서 답이 달라지는 조건](https://plainpedia.com/homecraft/posts/cordless-vs-corded-vacuum/)
+- [렌탈 vs 구매, 정수기·공기청정기·비데 3종 비용 분기점 비교](https://plainpedia.com/homecraft/posts/rental-vs-buy-appliance-breakeven/)
+- [가전 소비전력 W로 월 전기료 계산, 누진 3구간 반영](https://plainpedia.com/homecraft/posts/appliance-watt-electricity-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

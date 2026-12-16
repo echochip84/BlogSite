@@ -4,7 +4,7 @@ slug: "one-room-lease-inspection-checklist"
 description: "원룸 계약 전 집 상태 점검 체크리스트를 수압·배수·곰팡이·서류까지 9가지로 정리했습니다. 서명 뒤에는 임차인이 입증해야 하는 하자, 5분 현장 확인으로 미리 걸러내는 기준을 안내합니다."
 summary: "원룸 계약서에 서명하기 전에 확인할 것은 인테리어가 아니라 수압·배수·곰팡이·온수 같은 숨은 하자입니다. 계약 후 발견하면 임차인이 입증 부담을 지므로, 현장에서 5분이면 끝나는 9가지 점검을 서명 전에 마쳐야 합니다."
 date: 2026-08-12T00:53:30+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-12
 draft: false
 categories: ["자취 살림 입문"]
 tags: ["곰팡이습기", "자취살림"]
@@ -149,6 +149,17 @@ disclaimer_type: "legal_info"
 
 **Q. 등기부등본은 언제 확인해야 하나요?**
 계약하기 전에 한 번, 잔금을 치르기 직전에 다시 한 번 확인해야 합니다. 근저당권과 선순위 보증금, 임차권 설정 여부를 보고, 주택도시보증공사 안심전세 앱으로 임대인 위험도를 함께 조회하면 보증금 위험을 크게 줄일 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취방 하자 발견 시, 집주인 수선 요청 3단계](https://plainpedia.com/homecraft/posts/rental-defect-landlord-repair/)
+- [원룸 관리비 폭탄, 원인 4가지부터 점검하기](https://plainpedia.com/homecraft/posts/studio-maintenance-fee-causes/)
+- [자취 월 고정비, 새는 돈 찾는 7개 점검표](https://plainpedia.com/homecraft/posts/fixed-cost-leak-check/)
+- [원룸 에어컨, 벽걸이·이동식·창문형 뭐가 맞을까](https://plainpedia.com/homecraft/posts/studio-aircon-type-comparison/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

@@ -4,7 +4,7 @@ slug: "interior-construction-license"
 description: "1,500만원 미만이면 무등록 시공이 합법인 것은 맞지만, 실내건축공사업 면허를 안 봐도 된다는 뜻은 아닙니다. 공사금액 합산과 하자담보책임까지 기준으로 따져 봅니다."
 summary: "1,500만원 미만 공사는 무등록 시공이 합법입니다. 그러나 공사금액은 쉽게 그 선을 넘고, 무등록 업체는 하자가 생겨도 기댈 제도가 없습니다."
 date: 2026-11-29T02:57:43+09:00
-lastmod: 2026-11-07
+lastmod: 2026-11-29
 draft: false
 categories: ["최신 정보"]
 tags: ["계약·분쟁", "시공업체"]
@@ -147,6 +147,17 @@ disclaimer_type: "legal_info"
 
 **Q. 업체가 등록 사업자인지 어디서 확인하나요?**
 건설산업지식정보시스템(키스콘)에서 상호나 사업자등록번호로 실내건축공사업 등록 여부를 무료로 조회할 수 있습니다. 계약 전에 등록 업종과 유효 여부를 함께 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 전 건축 규제, 꼭 확인할 허가 기준 5가지](https://plainpedia.com/homesense/posts/home-repair-permit-rules/)
+- [미등록 업체에 맡긴 집수리, 하자 나면 보상받을까](https://plainpedia.com/homesense/posts/unregistered-contractor-defect-claim/)
+- [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
+- [장기수선충당금, 활용 가능한 기준 3가지](https://plainpedia.com/homesense/posts/repair-reserve-fund-use/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

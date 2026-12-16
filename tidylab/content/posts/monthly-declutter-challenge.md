@@ -4,7 +4,7 @@ slug: "monthly-declutter-challenge"
 description: "한 달 비우기 챌린지를 의지가 아니라 구조로 완주하는 법을 다룹니다. 주차별 카테고리 과제와 30일 누적 목표를 숫자로 설계하고, 부피형·밀도형·추억형 물건을 순서대로 비우는 실전 체크리스트를 제시합니다."
 summary: "한 달 비우기 챌린지의 성패는 의지가 아니라 주차별 카테고리 배치와 누적 목표 설계에 달려 있습니다. 1주 부피형, 2·3주 밀도형, 4주 추억형 순으로 나누면 하루치 부담을 낮추면서 30일을 완주할 수 있습니다."
 date: 2026-08-03T10:12:40+09:00
-lastmod: 2026-07-29
+lastmod: 2026-08-03
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -176,6 +176,17 @@ disclaimer_type: "none"
 **추억이 담긴 물건은 어떻게 처리하나요**?
 
 대표 한 점만 남기고 나머지는 사진으로 기록한 뒤 기부·나눔으로 순환시키면 심리적 저항이 줄어듭니다. 감정이 큰 물건은 팔기보다 나눔이 수월하다는 연구 결과도 이를 뒷받침합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [집 전체 비우기, 방 순서대로 도는 체크리스트](https://plainpedia.com/tidylab/posts/home-decluttering-room-order/)
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 업데이트
 

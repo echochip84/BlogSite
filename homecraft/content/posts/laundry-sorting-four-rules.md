@@ -4,7 +4,7 @@ slug: "laundry-sorting-four-rules"
 description: "빨래를 한꺼번에 돌렸다가 옷이 물들거나 줄어든 적이 있다면, 분리세탁 기준을 색상·소재·오염도·용도 네 축으로 나누는 원리와 기준이 서로 충돌할 때 무엇을 먼저 따라야 하는지 공식 통계와 세탁 원리로 정리했습니다."
 summary: "분리세탁은 색을 나누는 일이 아니라 이염·수축·재오염·교차오염이라는 되돌릴 수 없는 네 가지 손상을 미리 갈라놓는 일입니다. 기준이 서로 부딪칠 때는 위생과 소재 손상을 색상보다 먼저 따지는 순서가 옷과 세탁비를 함께 지킵니다."
 date: 2026-12-06T03:09:14+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-06
 draft: false
 categories: ["세탁 관리법"]
 tags: ["세탁관리", "기초살림"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 **기준이 서로 충돌하면 무엇을 먼저 따르나요?**
 
 되돌릴 수 없는 손상부터 피하는 순서, 곧 용도(위생)·소재·색상·오염도 순으로 우선순위를 적용합니다. 위생 교차오염과 펠팅 수축은 복구가 어렵고, 이염은 부분 복구가 가능하며, 재오염은 다시 빨면 해결되기 때문입니다. 색이 같아도 위생 품목이면 위생을, 색이 달라도 소재가 섬세하면 소재를 먼저 따릅니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세탁 전 분류부터 건조까지, 빨래 전 과정의 판단 기준 7단계](https://plainpedia.com/homecraft/posts/laundry-full-process-guide/)
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- [니트·울 세탁, 늘어남 없이 돌리는 온도·코스·건조 조건 4가지](https://plainpedia.com/homecraft/posts/knit-wool-wash-no-stretch/)
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

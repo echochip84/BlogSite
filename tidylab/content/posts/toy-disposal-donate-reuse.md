@@ -169,3 +169,14 @@ disclaimer_type: "none"
 - [장난감·도서대여서비스 안내](https://central.childcare.go.kr/) — 중앙육아종합지원센터
 - [아름다운가게 물품기부 안내](https://www.beautifulstore.org/donation) — 아름다운가게
 - [장난감 자원순환 사업 소개](https://www.kogongjang.com/) — 코끼리공장
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [장난감 사기 vs 빌리기, 총량 관리엔 뭐가 나을까](https://plainpedia.com/tidylab/posts/toy-buy-vs-rent/)
+- [장난감이 계속 늘어나는 집, 총량 지키는 법](https://plainpedia.com/tidylab/posts/toy-amount-rotation-rules/)
+- [장난감 수납, 바구니 vs 서랍 뭐가 맞을까](https://plainpedia.com/tidylab/posts/toy-basket-vs-drawer/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

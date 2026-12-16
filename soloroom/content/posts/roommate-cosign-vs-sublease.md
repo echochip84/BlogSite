@@ -4,7 +4,7 @@ slug: "roommate-cosign-vs-sublease"
 description: "룸메이트 계약을 공동명의로 할지, 임대인 동의를 받은 전대차로 할지 몰라 고민하시나요. 세 가지 계약 방식의 법적 차이와 보증금·대항력 보호 여부를 조문과 판례로 정리했습니다."
 summary: "룸메이트 계약은 공동명의, 임대인 동의를 받은 전대차, 동의 없는 무단전대로 갈립니다. 계약서에 이름이 없으면 보증금과 대항력에서 법적 보호를 받지 못합니다."
 date: 2026-12-01T03:24:00+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-01
 draft: false
 categories: ["룸메이트 생활법"]
 tags: ["자취기초"]
@@ -145,6 +145,17 @@ disclaimer_type: "legal_info"
 
 **Q. 공동명의면 전입신고를 둘 다 해야 대항력이 생기나요?**
 공동임차인 중 한 명만 인도와 전입신고를 갖춰도 그 대항력은 임대차 전체에 미친다는 것이 대법원 2021다238650 판결의 취지입니다. 다만 각자 확정일자까지 갖춰 두는 편이 우선변제 순위에서 더 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [룸메이트 구하기, 후회 없이 시작하는 6단계 순서](https://plainpedia.com/soloroom/posts/find-roommate-6-steps/)
+- [룸메이트 중도 퇴거, 보증금 떼일 때 대처 3가지](https://plainpedia.com/soloroom/posts/roommate-leave-deposit-liability/)
+- [룸메이트 계약서, 서명 전 볼 조항 7가지](https://plainpedia.com/soloroom/posts/roommate-contract-clause-check/)
+- [룸메이트 갈등, 손절 부르는 5가지와 해결 순서](https://plainpedia.com/soloroom/posts/roommate-conflict-rule-reset/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

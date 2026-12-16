@@ -4,7 +4,7 @@ slug: "reduce-indoor-dust-interior"
 description: "실내 미세먼지는 조리 연기와 쌓인 먼지처럼 집 안에서 더 많이 생깁니다. 환기 동선, 주방 후드, 평형에 맞춘 공기청정기, 먼지 덜 쌓는 마감재까지 공기질을 바꾸는 인테리어 4가지를 25평 비용 시나리오와 함께 정리했습니다."
 summary: "실내 미세먼지는 대부분 조리 연기와 쌓인 먼지처럼 집 안에서 생기므로, 공기청정기 한 대보다 환기 동선·발생원 차단·마감재 선택을 함께 바꿔야 줄어듭니다. 이 글은 25평 기준 비용 시나리오와 평형별 공기청정기 계산법까지 담아 실제 적용 순서를 제시합니다."
 date: 2026-07-21T09:11:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["기타"]
 tags: ["하자보수"]
@@ -182,6 +182,17 @@ disclaimer_type: "none"
 **공기청정기는 우리 집 평수보다 얼마나 큰 걸 사야 하나요?**
 
 실제 사용할 면적의 약 1.5배 적용면적을 기준으로 고르면 소음과 정화 속도를 모두 잡기 쉽습니다. 20평 거실이라면 청정면적 30평 안팎, CADR 300 이상 제품이 적절합니다. 방마다 문을 닫고 쓰는 구조라면 큰 것 한 대보다 방별 소형 배치가 유리한 경우도 많습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냉방비, 에어컨 켜고도 줄이는 법 4가지](https://plainpedia.com/homesense/posts/cut-ac-cooling-cost-on/)
+- [트렌드 따라야 세련될까? 유행과 본질 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/interior-trend-vs-timeless/)
+- [새집증후군, 환기 3일이면 진짜 없어질까? 베이크아웃 실제 효과](https://plainpedia.com/homesense/posts/sick-house-syndrome-bakeout/)
+- [커튼 vs 시트지, 저비용 인테리어 효과 비교](https://plainpedia.com/homesense/posts/curtain-vs-adhesive-film-compare/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

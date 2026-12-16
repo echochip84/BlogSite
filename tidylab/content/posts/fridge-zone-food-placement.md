@@ -4,7 +4,7 @@ slug: "fridge-zone-food-placement"
 description: "냉장고 문칸은 냉장고 안에서 온도가 가장 높고 변동이 큰 자리입니다. 우유·달걀·날고기를 문칸에 두면 왜 빨리 상하는지, 식약처 보관 온도 기준과 칸별 온도 구역 원리로 어떤 식품을 어디에 둬야 하는지 정리했습니다."
 summary: "문칸은 문을 여닫을 때마다 실온 공기가 닿아 온도가 가장 높고 변동이 큰 자리라, 우유·달걀·날고기처럼 온도에 민감한 식품에는 맞지 않습니다. 이런 식품은 냉기가 일정한 안쪽 아래 칸에, 문칸에는 조미료·소스처럼 온도 변화에 둔한 식품을 두는 것이 기본 원칙입니다."
 date: 2026-07-21T08:51:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["주방 수납법"]
 tags: ["정리기초", "주방정리"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 
 **Q. 냉장고에 넣으면 식중독균이 죽나요?**
 냉장 보관은 세균을 죽이는 것이 아니라 증식 속도를 늦출 뿐입니다. 이미 오염된 식품이나 상온에 오래 둔 식품은 냉장고에 넣어도 안전해지지 않으므로, 보관 온도와 함께 보관 기간도 함께 관리해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [냉동실이 뒤죽박죽, 세워 파일링하는 법](https://plainpedia.com/tidylab/posts/freezer-standing-filing/)
+- [주방 골든존 배치, 매일 쓰는 것부터 손닿는 높이로](https://plainpedia.com/tidylab/posts/kitchen-golden-zone-layout/)
+- [냄비·프라이팬 세워 꽂기, 겹쳐 쌓으면 안 되는 이유](https://plainpedia.com/tidylab/posts/pot-pan-vertical-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

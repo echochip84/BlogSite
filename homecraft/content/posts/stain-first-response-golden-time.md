@@ -4,7 +4,7 @@ slug: "stain-first-response-golden-time"
 description: "커피를 쏟자마자 수도로 달려가 물부터 끼얹으셨나요? 얼룩 제거의 성패는 세제가 아니라 묻은 직후 10분에 무엇을 먼저 하느냐로 갈립니다. 문지르지 말고 흡수, 중화, 세척 순서를 지키는 골든타임 대응 원칙을 정리했습니다."
 summary: "얼룩은 묻은 직후 10분 안에 흡수, 중화, 세척 순서로 대응하면 대부분 지워집니다. 반대로 물부터 문질러 헹구면 얼룩을 섬유 깊숙이 밀어 넣어 고착시킵니다."
 date: 2026-08-02T09:38:48+09:00
-lastmod: 2026-07-15
+lastmod: 2026-08-02
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 **Q. 흡수, 중화, 세척 순서를 꼭 지켜야 하나요?**
 
 순서 자체가 성패를 가릅니다. 흡수를 건너뛰고 세제부터 문지르면 표면에 떠 있던 오염을 안으로 밀어 넣게 되고, 중화 없이 세척만 하면 타닌이나 땀 같은 얼룩은 성질이 약해지지 않은 채 물리적으로만 씻겨 잔여물이 남습니다. 흡수로 양을 줄이고 중화로 성질을 무너뜨린 뒤 세척하는 것이 가장 효율적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- [커피·와인·카레 색소 얼룩, 소재에 따라 대응이 달라지는 3가지 조건](https://plainpedia.com/homecraft/posts/pigment-stain-material-guide/)
+- [새집 냄새 정체, 포름알데히드·VOC 발생 원인과 줄이는 원칙 3가지](https://plainpedia.com/homecraft/posts/new-home-formaldehyde-voc-cause/)
+- [하수구 냄새가 올라오는 집, 트랩 건조·배관 틈 원인별 차단법 3가지](https://plainpedia.com/homecraft/posts/drain-odor-block-by-cause/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

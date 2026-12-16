@@ -4,7 +4,7 @@ slug: "minimal-spending-habits"
 description: "물건을 버리는 미니멀이 아니라 덜 사는 미니멀로 통장을 바꾸는 소비 습관 3가지. 이사하며 깨달은 실제 경험과 충동구매·구독 지출 데이터로 새는 돈을 막는 기준을 정리했습니다."
 summary: "미니멀 소비는 물건을 버리는 일이 아니라 애초에 덜 사는 일에서 시작합니다. 사기 전 멈추는 시간, 필요와 욕구를 가르는 질문, 새는 자동지출 차단이라는 세 가지 습관이 통장을 바꿉니다."
 date: 2026-08-23T14:14:52+09:00
-lastmod: 2026-08-10
+lastmod: 2026-08-23
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -147,6 +147,17 @@ disclaimer_type: "none"
 **Q. 소비를 줄이면 삶의 만족도가 떨어지지 않을까요?**
 
 무조건 안 쓰는 것이 아니라 가치 없는 지출을 줄여 가치 있는 곳에 쓰는 것이 핵심입니다. 소비 심리 연구들은 오히려 물건보다 경험에 쓴 돈의 만족이 더 오래간다고 봅니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
+- [미니멀 라이프 vs 무지출 챌린지, 목적이 다르다](https://plainpedia.com/tidylab/posts/minimalism-vs-no-spend/)
+- [미니멀리스트 유형 3가지, 성향 따라 방식이 갈린다](https://plainpedia.com/tidylab/posts/find-your-minimalist-type/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

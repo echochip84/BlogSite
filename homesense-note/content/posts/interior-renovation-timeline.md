@@ -4,7 +4,7 @@ slug: "interior-renovation-timeline"
 description: "30평 아파트 인테리어 공사 기간을 공정별 표준 소요일과 달력 환산으로 정리했습니다. 실작업 15~16일이 왜 달력으로 5~6주가 되는지, 공기 지연 요인까지 짚습니다."
 summary: "30평 전체 리모델링의 실제 작업일은 15~16일이지만 양생·자재 대기·주말을 더하면 달력으로 5~6주가 걸립니다. 공정별 소요일과 기간을 좌우하는 세 변수를 기준으로 일정을 역산하는 법을 정리했습니다."
 date: 2026-11-21T05:36:27+09:00
-lastmod: 2026-10-29
+lastmod: 2026-11-21
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초", "비용·견적"]
@@ -173,6 +173,17 @@ disclaimer_type: "none"
 
 **Q. 공사 기간이 늘어나는 가장 흔한 이유는 무엇인가요?**
 자재를 제때 정하지 못해 발주가 밀리는 경우가 가장 흔합니다. 수입 타일·세라믹 상판·맞춤 가구는 제작·입고에 1주 이상 걸리므로, 착공 전에 자재를 확정해 두는 것이 공기를 지키는 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 일정 계획, 공정 겹쳐 늘어지는 실수 4가지 점검](https://plainpedia.com/homesense/posts/renovation-schedule-overlap-check/)
+- [인테리어 공사 중 거주할까 이주할까, 비용 기준 3가지](https://plainpedia.com/homesense/posts/renovation-stay-or-move-cost/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

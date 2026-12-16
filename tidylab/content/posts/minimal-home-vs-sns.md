@@ -4,7 +4,7 @@ slug: "minimal-home-vs-sns"
 description: "SNS 미니멀 집 사진을 보고 내 현실에 자책하고 있다면, 그 비교가 왜 아픈지부터 짚습니다. 텅 빈 집이 미니멀의 정답이 아닌 이유와 비교 전 확인할 3가지 질문을 연구 근거로 정리했습니다."
 summary: "SNS 속 미니멀 집은 연출된 한 컷이고, 미니멀의 본질은 총량이 아니라 가치 기준입니다. 남의 하이라이트와 내 일상을 비교하는 상향비교를 멈추는 판단 프레임을 정리했습니다."
 date: 2026-10-29T09:29:29+09:00
-lastmod: 2026-08-11
+lastmod: 2026-10-29
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -133,6 +133,17 @@ SNS 미니멀 사진 앞에서 마음이 흔들릴 때, 아래 항목을 하나�
 
 **Q. 미니멀을 하는데 오히려 지출이 늘었습니다. 왜인가요?**
 SNS 속 분위기를 따라 수납용품·가구를 새로 사서 채우면, 비우려던 목적과 반대로 지출이 늘 수 있습니다. 미니멀의 시작은 사는 것이 아니라 이미 있는 것 중 안 쓰는 것을 덜어 내는 것입니다. 새로 살 물건 목록부터 만들었다면 방향을 다시 봐야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [미니멀 vs 맥시멀, 나에게 맞는 삶은](https://plainpedia.com/tidylab/posts/minimalist-maximalist-fit/)
+- [빈 공간이 스트레스를 줄이는 이유, 심리 근거](https://plainpedia.com/tidylab/posts/empty-space-stress-psychology/)
+- [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

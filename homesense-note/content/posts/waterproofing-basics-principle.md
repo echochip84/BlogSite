@@ -153,3 +153,14 @@ disclaimer_type: "none"
 - 방수공사 시공기준 및 하자 사례 — 한국건설기술연구원
 - 건설산업기본법 시행령 별표4 (하자담보책임기간) — 국가법령정보센터
 - 공동주택 누수 원인 및 방수 하자 상담 사례 — 한국소비자원
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [배관 누수 의심될 때, 확인 순서 4단계로 정리](https://plainpedia.com/homesense/posts/pipe-leak-check-4-steps/)
+- [목공사·전기공사·설비공사, 역할 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/carpentry-electric-plumbing-roles/)
+- [전화 견적만 받아도 될까? 실측 생략하면 커지는 분쟁 이유](https://plainpedia.com/homesense/posts/site-measurement-importance-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

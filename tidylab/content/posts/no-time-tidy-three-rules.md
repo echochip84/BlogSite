@@ -4,7 +4,7 @@ slug: "no-time-tidy-three-rules"
 description: "퇴근이 늦어 정리할 시간이 없다고 느끼는 직장인을 위한 글입니다. 시간이 아니라 결정 피로가 진짜 범인인 이유와, 하루 5분으로 집을 유지하는 3가지 규칙을 실제 시간 계산과 함께 정리했습니다."
 summary: "정리를 못 하는 건 시간이 아니라 매번 판단을 새로 하는 결정 피로 때문입니다. 즉시 처리·제자리 지정·퇴근 후 5분 리셋 세 규칙이면 몰아치기보다 총 시간이 줄어듭니다."
 date: 2026-08-17T11:38:15+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-17
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -142,6 +142,17 @@ disclaimer_type: "none"
 **Q. 2분 규칙은 정확히 어떻게 적용하나요?**
 
 지금 하려는 일이 2분 안에 끝난다면 미루지 말고 그 자리에서 처리하는 규칙입니다. 벗은 겉옷 걸기, 택배 상자 접어 버리기, 컵 하나 싱크대에 넣기처럼 나중에가 붙는 순간 쌓이는 일들이 대상입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [하루 5분 정리 루틴, 부담 없이 시작하는 법](https://plainpedia.com/tidylab/posts/five-minute-tidy-routine/)
+- [정해진 시간 vs 계기 방식, 정리 루틴 뭐가 오래갈까](https://plainpedia.com/tidylab/posts/organizing-time-vs-cue-routine/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

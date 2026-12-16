@@ -4,7 +4,7 @@ slug: "unregistered-contractor-defect-claim"
 description: "면허 없는 저가 업체와 계약했다가 하자·잠적을 겪었다면 보상은 끝난 걸까요. 실제 1,600만원 부분 리모델링 사례로 미등록 업체 시공 분쟁의 계약 효력과 손해배상 청구 경로를 짚습니다."
 summary: "미등록 업체와 맺은 공사 계약도 사법상 효력은 유효해 하자보수·손해배상 청구가 가능합니다. 오히려 무등록이라는 사실이 협상과 신고의 지렛대가 됩니다."
 date: 2026-11-19T02:30:52+09:00
-lastmod: 2026-08-21
+lastmod: 2026-11-19
 draft: false
 categories: ["최신 정보"]
 tags: ["계약·분쟁", "시공업체", "하자보수"]
@@ -147,6 +147,17 @@ J씨가 택한 순서는 **내용증명 → 신고 병행 → 지급명령**이�
 
 **Q. 형사 신고를 하면 내 손해배상도 자동으로 해결되나요?**
 아닙니다. 무등록 영업 신고는 행정·형사 절차이고, 하자보수비 회수는 별도의 민사 절차입니다. 다만 형사 신고 사실이 업체에 합의 압박으로 작용해 민사 협상을 빠르게 만드는 경우가 많습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 전 건축 규제, 꼭 확인할 허가 기준 5가지](https://plainpedia.com/homesense/posts/home-repair-permit-rules/)
+- [실내건축공사업 면허, 1500만원 넘으면 무면허 처벌](https://plainpedia.com/homesense/posts/interior-construction-license/)
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [집수리 세금, 돌려받는 절세·증빙 원리 5가지](https://plainpedia.com/homesense/posts/home-repair-tax-saving/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

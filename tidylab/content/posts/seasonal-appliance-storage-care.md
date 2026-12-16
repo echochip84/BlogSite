@@ -145,6 +145,17 @@ disclaimer_type: "none"
 
 결로가 잦은 베란다는 계절가전 보관처로 가장 불리한 위치입니다. 온도차로 표면에 물방울이 맺히면 모터 절연과 전기 회로에 습기가 침투할 수 있어, 건조한 실내 붙박이장이나 방 안쪽 수납을 우선 고려하시기 바랍니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [계절가전 보관 기초, 다음 해 바로 쓰는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-basics/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- [겨울 이불·패딩 보관, 부피 줄여 넣는 법](https://plainpedia.com/tidylab/posts/down-bedding-storage-compression/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [강력한파에 늘어나는 난방기구 사용, 화재예방도 챙기세요!](https://www.korea.kr/news/policyNewsView.do?newsId=148958463) — 대한민국 정책브리핑(소방청)

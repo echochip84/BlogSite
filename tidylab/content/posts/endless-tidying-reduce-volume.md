@@ -4,7 +4,7 @@ slug: "endless-tidying-reduce-volume"
 description: "정리해도 며칠이면 원상복귀되나요? 문제는 수납 실력이 아니라 물건 총량입니다. 적정 수납률 80% 개념으로 반복 정리의 근본 원인과 줄이기 순서를 짚어드립니다."
 summary: "정리가 끝없이 반복되는 집의 공통점은 수납 공간보다 물건 총량이 많다는 것입니다. 수납 기술이 아니라 총량을 적정 수납률 아래로 줄이는 것이 유지의 출발점입니다."
 date: 2026-12-06T01:48:58+09:00
-lastmod: 2026-11-08
+lastmod: 2026-12-06
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["정리기초", "미니멀라이프"]
@@ -133,6 +133,17 @@ disclaimer_type: "none"
 
 **Q. 총량을 줄였는데도 다시 늘어나면 어떻게 하나요?**
 물건이 들어오는 속도가 나가는 속도보다 빠르기 때문입니다. 새로 하나를 들이면 비슷한 하나를 내보내는 원인원아웃 규칙으로 유입을 통제하면 총량이 다시 공간을 넘지 않습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [버리기 먼저 vs 수납 먼저, 순서 바꾸면 결과가 갈린다](https://plainpedia.com/tidylab/posts/declutter-before-storage-order/)
+- [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
+- [물건을 자꾸 못 찾는 집, 정리 규칙 없는 탓 3가지](https://plainpedia.com/tidylab/posts/cant-find-things-at-home/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "rental-deposit-safe-contract"
 description: "원룸 보증금 지키기는 중개사에게 맡길 일이 아닙니다. 등기부·특약·대항력·확정일자·전세보증보험까지, 세입자가 직접 챙겨야 할 안전 계약 6단계를 공식 기준과 실제 계산으로 정리했습니다."
 summary: "원룸 보증금을 지키는 핵심은 등기부·특약·대항력 순서를 세입자가 직접 챙기는 것입니다. 근저당 안전선 계산과 확정일자·전입신고 타이밍까지 6단계로 정리합니다."
 date: 2026-10-28T19:51:12+09:00
-lastmod: 2026-07-16
+lastmod: 2026-10-28
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["자취기초", "안전·사기예방"]
@@ -174,6 +174,18 @@ disclaimer_type: "legal_info"
 
 **전세보증보험 가입이 거절되면 어떤 의미인가요?**
 보증기관이 그 집의 권리관계를 심사한 결과 보증금 반환 위험이 크다고 판단했다는 신호입니다. 가입이 거절되거나 보증한도가 보증금에 못 미치는 집은 다시 검토할 대상으로 보는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [전입신고·확정일자 차이, 이 순서 3단계면 안전](https://plainpedia.com/soloroom/posts/move-in-report-fixed-date-order/)
+- [원룸 등기부등본 보는 법, 근저당 80%면 위험](https://plainpedia.com/soloroom/posts/studio-property-registry-check/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [원룸 계약 당일 사기, 대항력 무력화 막는 특약 2줄](https://plainpedia.com/soloroom/posts/contract-day-lien-clause/)
+- [원룸 월세 vs 전세, 사회초년생 유리한 기준 5가지](https://plainpedia.com/soloroom/posts/wolse-jeonse-compare-guide/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

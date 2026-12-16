@@ -134,3 +134,14 @@ disclaimer_type: "none"
 - 부가가치세법 시행령 — 국가법령정보센터
 - 공동주택하자의 조사·보수비용 산정 및 하자판정기준 — 국토교통부
 - 집수리사업 지원 가이드라인(2023.2) — 국토교통부
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [공사 지연돼도 어쩔 수 없을까? 위약금 청구 기준 정리](https://plainpedia.com/homesense/posts/construction-delay-penalty-claim/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- [인테리어 예산, 견적서 금액만 믿으면 놓치는 항목 5가지](https://plainpedia.com/homesense/posts/interior-budget-items-checklist-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

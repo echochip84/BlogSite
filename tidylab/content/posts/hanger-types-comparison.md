@@ -4,7 +4,7 @@ slug: "hanger-types-comparison"
 description: "옷걸이 비교를 재질별로 정리했습니다. 철사·플라스틱·나무·벨벳 논슬립·정장용을 두께·하중·수납 효율·가격 기준으로 따져, 옷을 망치지 않고 봉을 정리하는 선택 기준을 계산 사례와 함께 안내합니다."
 summary: "옷걸이는 한 종류로 통일하는 것이 정답이 아닙니다. 미끄러지는 옷, 무거운 옷, 접어야 하는 옷을 구분해 두세 종류로 나눠 쓰는 것이 옷을 오래 입게 하는 선택입니다."
 date: 2026-07-21T09:02:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["옷장 정리실"]
 tags: ["수납용품", "정리기초"]
@@ -155,6 +155,17 @@ disclaimer_type: "none"
 **Q. 옷걸이만 바꿔도 수납 공간이 늘어나나요?**
 
 늘어납니다. 두께 15~18mm의 나무 옷걸이를 5mm 안팎의 슬림 벨벳으로 바꾸면 같은 봉에 대략 30~40퍼센트 더 걸 수 있습니다. 다만 옷 자체를 줄이지 않으면 다시 빽빽해지므로, 옷걸이 교체는 정리의 시작점이지 종착점은 아닙니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [행거 vs 서랍장, 원룸 옷 수납엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/clothes-rack-vs-drawer/)
+- [압축팩 vs 수납상자, 계절옷 보관 비교](https://plainpedia.com/tidylab/posts/seasonal-clothes-storage-compare/)
+- [옷 압축팩 vs 부직포 커버, 패딩엔 답이 갈린다](https://plainpedia.com/tidylab/posts/compression-bag-vs-cover/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

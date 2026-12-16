@@ -4,7 +4,7 @@ slug: "interior-tax-credit-steps"
 description: "인테리어 세액공제는 단일 제도가 아닙니다. 자가·임대·내진보강 경로별로 갈리는 절세 구조와 자본적 지출 구분, 증빙 준비부터 신고까지 신청 절차 4단계를 확인일 기준으로 정리했습니다."
 summary: "'인테리어 세액공제'라는 단일 국세 제도는 없고, 자가 매도·임대사업·내진보강 등 신분별로 절세 경로가 갈립니다. 대상 확인부터 신고 제출까지 공통 신청 절차 4단계를 기준으로 준비하면 놓치는 비용을 줄일 수 있습니다."
 date: 2026-07-15T08:52:22+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-15
 draft: false
 categories: ["최신 정보"]
 tags: ["정부지원"]
@@ -170,6 +170,17 @@ disclaimer_type: "financial_info"
 
 **Q. 신청 절차는 언제까지 마쳐야 하나요?**
 임대사업 관련 비용은 이듬해 5월 종합소득세 신고 때 반영하고, 양도소득세 필요경비는 양도일이 속한 달의 말일부터 2개월 이내 예정신고에서 반영합니다. 세목마다 기한이 다르므로 증빙은 지출 시점에 미리 확보해 두어야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [노후주택 개보수 지원사업, 신청 절차 4단계](https://plainpedia.com/homesense/posts/old-house-repair-subsidy-steps/)
+- [그린리모델링 보조금, 신청 절차 4단계](https://plainpedia.com/homesense/posts/green-remodeling-subsidy-steps/)
+- [리모델링 세액공제, 받을 수 있는 조건 3가지](https://plainpedia.com/homesense/posts/remodeling-tax-credit-conditions/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인
 

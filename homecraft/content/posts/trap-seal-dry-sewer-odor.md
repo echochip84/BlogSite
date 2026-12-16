@@ -4,7 +4,7 @@ slug: "trap-seal-dry-sewer-odor"
 description: "여행·출장 후 욕실에서 올라오는 하수 냄새는 트랩 봉수가 증발해 생깁니다. 봉수 마름 원리부터 부재 기간별 예방, 돌아온 뒤 냄새 차단 3단계까지 실제 대응 순서를 정리했습니다."
 summary: "장기 부재 후 욕실 하수 냄새의 주범은 트랩 봉수 증발입니다. 물 재충전만으로 끝나지 않는 이유와, 재충전·원인 제거·재발 방지로 이어지는 3단계 대응을 안내합니다."
 date: 2026-11-20T03:38:41+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-20
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["청소루틴", "기초살림"]
@@ -137,6 +137,17 @@ disclaimer_type: "none"
 
 **냄새가 나는데 배수구가 아니라 다른 곳이 원인일 수도 있나요?**
 그렇습니다. 세탁기 배수 연결부, 변기 바닥 실리콘, 오래 안 쓴 다용도실 바닥 배수구도 같은 봉수 증발이 일어납니다. 욕실 배수구에 물을 부어도 냄새가 남으면 집 안의 다른 배수 지점을 순서대로 확인해 보시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [샤워부스 유리문 물때, 구연산 농도·시간·도구 조건별 제거 3단계](https://plainpedia.com/homecraft/posts/shower-glass-limescale-citric/)
+- [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

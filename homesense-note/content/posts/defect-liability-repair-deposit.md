@@ -4,7 +4,7 @@ slug: "defect-liability-repair-deposit"
 description: "신축 아파트 입주자가 가장 많이 헷갈리는 하자담보책임 하자보수보증금 차이를 공동주택관리법 조문과 대법원 판례로 짚고, 왜 둘을 함께 챙겨야 하는지 기준을 정리했습니다."
 summary: "하자담보책임과 하자보수보증금은 같은 제도가 아니라 법적 근거가 다른 별개의 권리입니다. 보증금은 건축비의 3% 안팎 상한이 있어 그것만 믿으면 실제 보수비 차액을 놓치기 쉽습니다."
 date: 2026-12-14T04:19:00+09:00
-lastmod: 2026-11-28
+lastmod: 2026-12-14
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "계약·분쟁"]
@@ -140,3 +140,14 @@ disclaimer_type: "legal_info"
 - [하자보수보증금의 청구와 사용](https://www.hapt.co.kr/news/articleView.html?idxno=150353) — 한국아파트신문
 
 최종 확인일: 2026-11-28
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [하자보수 지연될 때, 지체상금 청구하는 절차 3단계](https://plainpedia.com/homesense/posts/defect-repair-delay-claim/)
+- [하자분쟁조정 vs 소송, 시간·비용으로 고르는 기준](https://plainpedia.com/homesense/posts/defect-mediation-vs-lawsuit/)
+- [건물 하자 vs 시공 하자, 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/defect-type-check-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

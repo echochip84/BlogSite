@@ -4,7 +4,7 @@ slug: "sink-drain-unclog-steps"
 description: "싱크대 배수구 막힘, 락스나 업체부터 찾기 전에 순서가 있습니다. 기름때 원인부터 거름망·뜨거운 물·뚫어뻥까지 3단계 셀프 해결과 업체 판단 기준, 실비용까지 한 번에 정리했습니다."
 summary: "가정 배수구 막힘의 절반 이상은 기름때가 원인입니다. 거름망 청소·뜨거운 물·뚫어뻥 3단계면 도구값 2만 원 안쪽으로 직접 해결되는 경우가 대부분입니다."
 date: 2026-07-21T09:03:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["셀프 수리"]
 tags: ["하자보수", "셀프수리", "인테리어기초"]
@@ -153,3 +153,14 @@ disclaimer_type: "none"
 - [싱크대에 끓는 물 붓지 마세요…배관 망가지고 곰팡이 범벅됩니다](https://v.daum.net/v/G1EhX25TFO) — 헬스코어데일리
 - [싱크대 막힐 때 단번에 뚫는 비결](https://www.mindgil.com/news/articleView.html?idxno=73777) — 마음건강 길
 - [싱크대·하수구 막힘 뚫음 비용 100% 공개(정찰제)](https://hasugukings.com/) — 하수구의 제왕
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- [변기 물 새는 소리, 셀프 해결 순서 3단계](https://plainpedia.com/homesense/posts/toilet-running-sound-self-fix/)
+- [욕실 실리콘 코킹, 셀프로 끝내는 순서 4단계](https://plainpedia.com/homesense/posts/bathroom-silicone-caulking-steps/)
+- [셀프로 하면 무조건 쌀까? 실패 시 재시공 비용 정리](https://plainpedia.com/homesense/posts/self-repair-failure-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

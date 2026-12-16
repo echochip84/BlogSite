@@ -4,7 +4,7 @@ slug: "konmari-vs-minimalism"
 description: "곤마리 정리법과 미니멀리즘은 같은 말일까요? 설렘 기준과 개수 줄이기가 어떻게 갈라지는지, 나에게 맞는 방법을 고르는 세 가지 질문까지 비교해 정리했습니다."
 summary: "곤마리는 설레는 물건을 남기는 선택의 기술이고, 미니멀리즘은 소유 자체를 줄이는 삶의 방식입니다. 두 방법은 출발점과 목표가 정반대라 헷갈리면 정리가 오히려 어긋납니다."
 date: 2026-11-15T16:42:51+09:00
-lastmod: 2026-08-22
+lastmod: 2026-11-15
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 **두 방법을 섞어서 써도 되나요?**
 
 많은 분이 그렇게 씁니다. 설렘 기준으로 1차 선별한 뒤 활용도 기준으로 2차 감량을 하면 자연스럽게 이어집니다. 다만 목표가 감정 충족인지 공간·시간 확보인지 먼저 정해두는 편이 혼선을 줄입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [미니멀 라이프 vs 무지출 챌린지, 목적이 다르다](https://plainpedia.com/tidylab/posts/minimalism-vs-no-spend/)
+- [미니멀 vs 맥시멀, 나에게 맞는 삶은](https://plainpedia.com/tidylab/posts/minimalist-maximalist-fit/)
+- [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

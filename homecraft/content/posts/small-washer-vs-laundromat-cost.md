@@ -4,7 +4,7 @@ slug: "small-washer-vs-laundromat-cost"
 description: "자취 소형 세탁기와 코인빨래방, 회당 실비용을 전기·수도·세제까지 뜯어 계산했습니다. 구입비가 몇 개월 만에 회수되는지 손익분기 시점과 건조 조건별 판단 기준까지 정리했습니다."
 summary: "주 1회 세탁하고 건조기가 필요 없는 자취생은 소형 세탁기가 약 9~10개월이면 본전을 넘깁니다. 반대로 빨래가 적거나 건조가 늘 필요하면 빨래방이 더 쌉니다."
 date: 2026-10-28T19:47:36+09:00
-lastmod: 2026-08-10
+lastmod: 2026-10-28
 draft: false
 categories: ["자취 살림 입문"]
 tags: ["생활비용", "세탁관리"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 **Q. 세탁기를 샀는데도 빨래방을 또 가야 하는 경우가 있나요?**
 
 있습니다. 소형 세탁기는 탈수력이 약하고 건조 기능이 없어, 겨울과 장마철에는 빨래방 건조기를 다시 쓰게 되는 이중 비용이 생깁니다. 건조 의존도가 높다면 이 추가 비용을 손익 계산에 반드시 넣어야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 밥, 전기밥솥 vs 즉석밥 한 달 비용 비교](https://plainpedia.com/homecraft/posts/rice-cooker-vs-instant-rice-cost/)
+- [원룸 에어컨, 벽걸이·이동식·창문형 뭐가 맞을까](https://plainpedia.com/homecraft/posts/studio-aircon-type-comparison/)
+- [원룸 관리비 폭탄, 원인 4가지부터 점검하기](https://plainpedia.com/homecraft/posts/studio-maintenance-fee-causes/)
+- [자취 보증금 안 돌려줄 때, 순서대로 대응 3단계](https://plainpedia.com/homecraft/posts/deposit-return-delay-steps/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

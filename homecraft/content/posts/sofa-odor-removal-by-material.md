@@ -4,7 +4,7 @@ slug: "sofa-odor-removal-by-material"
 description: "패브릭과 가죽 소파는 냄새가 배는 원리도, 빼는 방법도 다릅니다. 베이킹소다가 통하는 냄새와 오히려 가죽을 상하게 하는 경우를 나누고, 소재를 진단해 발생원부터 잡는 소재별 탈취 3단계를 클리닝 비용과 함께 공식·연구 자료로 정리했습니다."
 summary: "소파 냄새가 베이킹소다로 안 빠지는 이유는 냄새가 섬유 속 유분·세균층에 배어 있는데 가루는 표면 냄새만 흡착하기 때문이고, 가죽에는 오히려 유분을 뺏어 갈라짐을 부릅니다. 소재를 먼저 진단해 발생원 제거·표면 세척·재흡착 차단의 3단계로 접근해야 냄새가 되올라오지 않습니다."
 date: 2026-08-18T09:40:24+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-18
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -150,6 +150,17 @@ sources:
 **패브릭 소파 냄새가 심하면 꼭 전문 업체를 불러야 하나요?**
 
 표면 냄새는 베이킹소다·환기로도 줄지만, 유분과 세균이 섬유 속까지 밴 경우에는 고온 스팀으로 발생원을 녹여내는 습식 클리닝이 필요합니다. 셀프 시도를 여러 번 반복해도 냄새가 되올라온다면 그 지점이 전문 클리닝의 손익분기점입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- [옷장·신발장 퀴퀴한 냄새, 습기 원인부터 잡는 탈취 순서 4단계](https://plainpedia.com/homecraft/posts/closet-shoe-odor-humidity/)
+- [하수구 냄새가 올라오는 집, 트랩 건조·배관 틈 원인별 차단법 3가지](https://plainpedia.com/homecraft/posts/drain-odor-block-by-cause/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

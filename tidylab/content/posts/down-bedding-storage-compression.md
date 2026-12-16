@@ -4,7 +4,7 @@ slug: "down-bedding-storage-compression"
 description: "겨울 이불 패딩 보관, 부피만 보고 압축팩에 넣으면 다운·솜이 복원력을 잃습니다. 충전재별 압축 허용 기준과 부피는 줄이되 복원력은 살리는 보관법을 수치로 정리했습니다."
 summary: "다운·솜 충전재는 압축팩에 오래 두면 복원력을 잃어 보온성이 떨어집니다. 충전재 종류를 먼저 확인하고, 압축이 아닌 반압축·통기 보관으로 부피를 줄이는 것이 정답입니다."
 date: 2026-07-17T15:07:59+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-17
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "수납용품", "습기관리"]
@@ -154,6 +154,17 @@ disclaimer_type: "none"
 
 **Q. 보관할 때 방충제와 제습제는 같이 넣어도 되나요?**
 제습제는 권장되지만 나프탈렌 같은 방충제는 밀폐 공간 장기 노출 시 주의가 필요합니다. 세계보건기구는 나프탈렌을 발암 가능 물질로 분류하고 있어, 사용한다면 충전재에 직접 닿지 않게 하고 꺼낸 뒤 충분히 환기하시는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [여름 냉감패드·홑이불, 겨울 오기 전 보관하는 법](https://plainpedia.com/tidylab/posts/summer-bedding-storage/)
+- [계절가전 보관 기초, 다음 해 바로 쓰는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-basics/)
+- [선풍기·히터 보관, 고장 없이 넣어두는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-care/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

@@ -165,6 +165,17 @@ disclaimer_type: "legal_info"
 
 금액이 명확하고 상대의 이의 가능성이 낮으면 인지대가 저렴한 지급명령이 유리하고, 상대가 이의를 제기할 가능성이 높으면 처음부터 소액소송이 낫습니다. 소가 3,000만 원 이하는 변호사 없이 본인이 진행할 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적에 없는 추가 비용, 무조건 내야 할까? 대처 순서 3단계](https://plainpedia.com/homesense/posts/unexpected-extra-cost-response/)
+- [인테리어 분쟁 환급 기준, 소비자분쟁해결기준 4가지](https://plainpedia.com/homesense/posts/interior-dispute-refund-standards/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인
 
 - [분쟁조정 안내](https://www.kca.go.kr/odr/bj/ma/bjInfo.do) — 한국소비자원

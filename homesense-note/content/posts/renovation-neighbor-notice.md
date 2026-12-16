@@ -4,7 +4,7 @@ slug: "renovation-neighbor-notice"
 description: "인테리어 공사 전 이웃 통보, 동의서 한 장으로 끝나지 않습니다. 관리사무소 신고부터 안내문 필수 5항목, 인접 세대 개별 통보까지 민원을 실제로 막는 준비 절차를 공동주택관리법 근거와 함께 정리했습니다."
 summary: "인테리어 공사 전 이웃 통보는 관리사무소 신고·안내문 게시·인접 세대 개별 통보를 함께 준비해야 효과가 있습니다. 안내문에는 공사기간, 위치, 내용, 현장 연락처, 양해 문구 다섯 가지가 빠지면 안 됩니다."
 date: 2026-12-03T04:43:05+09:00
-lastmod: 2026-11-11
+lastmod: 2026-12-03
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "시공업체"]
@@ -143,6 +143,17 @@ disclaimer_type: "legal_info"
 **Q. 통보는 위아래층만 하면 되나요?**
 
 직상하층은 반드시 포함하고, 벽을 맞댄 좌우 세대와 같은 라인의 인접 세대까지 범위를 넓히는 것이 안전합니다. 소음과 진동은 구조체를 타고 예상보다 멀리 전달되므로, 민원은 바로 아래층이 아닌 대각선 세대에서 들어오기도 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 공사 소음, 층간소음처럼 항의받을까? 4가지](https://plainpedia.com/homesense/posts/interior-construction-noise-complaint/)
+- [인테리어 예산, 견적서 금액만 믿으면 놓치는 항목 5가지](https://plainpedia.com/homesense/posts/interior-budget-items-checklist-basics/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

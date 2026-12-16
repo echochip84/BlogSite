@@ -164,6 +164,17 @@ disclaimer_type: "none"
 **Q. 원룸처럼 방이 하나뿐인데 공간을 어떻게 나누나요?**
 벽을 세우는 게 아니라 시간과 용도로 나눕니다. 같은 자리라도 낮에는 작업, 밤에는 수면처럼 시간대로 역할을 정하고, 자는 구역·먹는 구역·일하는 구역의 물건이 서로 섞이지 않도록 물건별 정위치만 지켜도 한 공간이 여러 방처럼 정돈됩니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [주말 2시간 정리 플랜, 초보용 순서 체크리스트](https://plainpedia.com/tidylab/posts/weekend-2hour-tidy-plan/)
+- [집 정리 어디부터? 초보는 이 3곳부터 시작한다](https://plainpedia.com/tidylab/posts/where-to-start-organizing-3-spots/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인
 
 이 글의 수치와 기준은 아래 공식·학술 자료를 근거로 하며, 최종 확인일은 이 글 기준 가장 최근 갱신 시점입니다.

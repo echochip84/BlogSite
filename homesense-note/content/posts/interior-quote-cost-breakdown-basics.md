@@ -158,3 +158,14 @@ E씨가 B업체에 "폐기물 처리비는 어디에 포함되어 있나요?"라
 - 건설공사 표준품셈 및 원가계산 기준 — 한국건설기술연구원
 - 건설산업기본법상 공사원가 구성 항목 — 국가법령정보센터
 - 인테리어 견적 비교 가이드 — 한국소비자원
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- [인테리어 예산, 견적서 금액만 믿으면 놓치는 항목 5가지](https://plainpedia.com/homesense/posts/interior-budget-items-checklist-basics/)
+- [인테리어 공사 소음, 층간소음처럼 항의받을까? 4가지](https://plainpedia.com/homesense/posts/interior-construction-noise-complaint/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "mold-recurrence-root-cause"
 description: "곰팡이를 닦아도 두 달이면 같은 자리에 다시 생긴다면 환기 문제가 아닙니다. 결로·누수·단열 결함을 위치와 계절로 구분하는 판별법과 근본 해결 순서, 반복 비용까지 정리했습니다."
 summary: "곰팡이가 같은 자리에 재발하면 원인은 습한 공기가 아니라 그 벽이 계속 젖는 구조적 수분원입니다. 결로·누수·단열 결함을 위치와 계절로 구분해야 근본 해결이 시작됩니다."
 date: 2026-08-07T11:40:35+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-07
 draft: false
 categories: ["살림의 기초"]
 tags: ["곰팡이습기", "기초살림"]
@@ -145,6 +145,17 @@ disclaimer_type: "none"
 
 **곰팡이가 건강에 어떤 영향을 주나요?**
 미국 환경보호청은 곰팡이와 그 포자가 재채기·콧물·눈 충혈 같은 알레르기 반응을 일으킬 수 있고, 곰팡이 알레르기가 있는 천식 환자에게는 증상을 악화시킬 수 있다고 안내합니다. 증상이 지속된다면 곰팡이 제거와 별개로 의료기관 상담이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- [기름때는 알칼리, 물때는 산성 — 오염 종류별 세제 선택 기준 5가지](https://plainpedia.com/homecraft/posts/detergent-by-stain-type/)
+- [세탁기 냄새, 원인 3가지와 냄새 유형별 해결 순서](https://plainpedia.com/homecraft/posts/washing-machine-odor-by-type/)
+- [빨래 건조 후에도 냄새나는 4가지 원인과 해결 순서](https://plainpedia.com/homecraft/posts/laundry-smell-causes-fix/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

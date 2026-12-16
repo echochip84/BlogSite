@@ -4,7 +4,7 @@ slug: "organizing-start-order-roadmap"
 description: "정리 시작 순서가 막막한 완전 초보를 위한 7단계 로드맵입니다. 수납함부터 사지 말고 버리기부터 시작하는 이유, 공간별과 카테고리별 중 무엇을 고를지, 다시 어질러지지 않게 유지하는 법까지 한 번에 정리했습니다."
 summary: "정리의 첫 단계는 수납함 구매가 아니라 버릴 물건을 골라내는 것입니다. 작은 공간에서 착화해 카테고리로 확장하고 유지 루틴으로 마무리하는 7단계 순서를 따르면 초보도 중간에 포기하지 않습니다."
 date: 2026-07-21T09:09:46+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-21
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["정리기초"]
@@ -205,6 +205,18 @@ disclaimer_type: "none"
 
 **정리 대행 업체를 부르는 게 나을까요, 직접 하는 게 나을까요?**
 예산과 목적에 따라 다릅니다. 정리수납 컨설팅은 공간별로 보통 10만 원대에서 50만 원대까지 들며, 스스로 정리 감각을 익히고 싶다면 작은 공간부터 직접 해 보는 편이 장기적으로 유리합니다. 감당하기 어려운 대량 정리나 이사 직전이라면 대행이 시간을 크게 아껴 줍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 정리 어디부터? 초보는 이 3곳부터 시작한다](https://plainpedia.com/tidylab/posts/where-to-start-organizing-3-spots/)
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [물건이 계속 늘어나는 이유와 유입 막는 4규칙](https://plainpedia.com/tidylab/posts/stop-stuff-piling-up/)
+- [버릴 물건 고르는 기준 6가지, 3초 판단법](https://plainpedia.com/tidylab/posts/declutter-what-to-toss/)
+- [수납과 정리의 차이, 순서를 알아야 안 무너진다](https://plainpedia.com/tidylab/posts/declutter-before-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

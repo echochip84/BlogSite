@@ -4,7 +4,7 @@ slug: "ott-subscription-cost-cut"
 description: "방치된 OTT·음악 구독 3~4개가 매달 통신비만큼 샙니다. 2026년 최신 요금과 넷플릭스 공유 정책, 시간당 실사용 단가 계산으로 해지·공유·로테이션 순서를 정리했습니다."
 summary: "구독료는 소액이라는 착각이 매달 4만 원을 새게 합니다. 목록화 → 사용 빈도 점검 → 해지·공유·로테이션 순서로 끊으면 됩니다."
 date: 2026-12-15T04:51:07+09:00
-lastmod: 2026-07-18
+lastmod: 2026-12-15
 draft: false
 categories: ["생활비 관리법"]
 tags: ["생활비·예산"]
@@ -158,6 +158,17 @@ disclaimer_type: "none"
 
 **안 보는 구독인데 해지 버튼이 안 보이면 어떻게 하나요?**
 해지 메뉴는 보통 웹 로그인 후 계정·멤버십·결제 관리 안쪽에 있고, 앱에서는 숨겨 둔 경우가 많습니다. 그래도 못 찾으면 결제를 대행한 곳(앱스토어·구글플레이·통신사·카드사)에서 정기결제 자체를 끊는 방법이 있습니다. 정부도 2026년 9월 통합 구독관리 서비스를 예고한 상태입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
+- [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
+- [자취 실비보험, 20대 1인 가구 필요한 경우 3가지](https://plainpedia.com/soloroom/posts/solo-health-insurance-need-check/)
+- [체크카드 vs 신용카드, 자취 첫 카드 뭐가 이득](https://plainpedia.com/soloroom/posts/check-vs-credit-first-card/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

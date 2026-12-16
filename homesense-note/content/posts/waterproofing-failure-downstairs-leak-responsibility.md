@@ -4,7 +4,7 @@ slug: "waterproofing-failure-downstairs-leak-responsibility"
 description: "아랫집에 누수가 생기면 흔히 윗집을 의심하지만, 실제 책임은 누수 원인이 전유부분인지 공용부분인지에 따라 완전히 달라집니다. 책임이 갈리는 기준 3가지를 정리했습니다."
 summary: "누수 책임은 원인이 전유부분(세대 개별 배관·시설)인지 공용부분(공용배관·외벽 등)인지로 갈립니다. 전유부분이면 해당 세대가, 공용부분이면 관리주체가 책임집니다."
 date: 2026-07-22T08:50:28+09:00
-lastmod: 2026-07-07
+lastmod: 2026-07-22
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "계약·분쟁"]
@@ -142,3 +142,14 @@ disclaimer_type: "none"
 - 집합건물의 소유 및 관리에 관한 법률 제6조 — 국가법령정보센터
 - 공용부분과 전유부분의 구별 — 법률사무소 마정권
 - 아파트 누수, 관리사무소 책임 범위는 어디까지? — 기산홈서비스
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [새시 누수, 원인과 책임 소재 갈리는 기준](https://plainpedia.com/homesense/posts/sash-leak-cause-liability/)
+- [중대하자와 일반하자, 책임기간이 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-tiers/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

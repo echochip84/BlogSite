@@ -4,7 +4,7 @@ slug: "district-vs-individual-heating-cost"
 description: "지역난방과 개별난방은 요금 체계부터 다릅니다. 84㎡ 겨울 한 달 난방비를 공식 단가로 직접 계산해 비교하고, 난방 방식보다 단열과 습관이 더 크게 좌우하는 이유까지 짚습니다."
 summary: "난방 방식 자체가 난방비를 결정한다는 생각은 절반만 맞습니다. 같은 사용량이면 개별난방이 10% 안팎 저렴하지만, 단열과 난방 습관의 영향이 그 차이보다 큽니다."
 date: 2026-12-08T01:22:12+09:00
-lastmod: 2026-11-16
+lastmod: 2026-12-08
 draft: false
 categories: ["기타"]
 tags: ["비용·견적", "인테리어기초"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 **같은 평수인데 윗집·옆집보다 난방비가 많이 나오는 이유는 뭔가요?**
 
 세대의 위치(최상층·북향·모서리)와 창호·단열 상태, 그리고 설정 온도·사용 시간 같은 습관이 겹친 결과입니다. 난방 방식이 같아도 이 변수들 때문에 세대별 난방비는 크게 벌어집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [로봇청소기 vs 일반청소기, 유지비로 갈리는 선택](https://plainpedia.com/homesense/posts/robot-vacuum-vs-regular-cost/)
+- [공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준](https://plainpedia.com/homesense/posts/air-purifier-vs-ventilation-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

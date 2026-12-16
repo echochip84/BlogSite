@@ -4,7 +4,7 @@ slug: "minimalism-common-myths"
 description: "미니멀 오해 때문에 시작을 망설이시나요? 미니멀 라이프는 텅 빈 집이 아니라 무엇을 남길지 고르는 최적화입니다. 흔한 오해 다섯 가지를 실제 감가·보관비 계산과 심리 연구로 하나씩 뒤집어, 결핍이 아닌 균형의 기준을 정리했습니다."
 summary: "미니멀 라이프의 핵심은 물건을 다 버리는 것이 아니라 남길 것을 고르는 최적화입니다. 텅 빈 집·궁핍·추억 물건 처분 같은 다섯 가지 오해를 감가 계산과 심리 연구로 바로잡습니다."
 date: 2026-08-02T00:37:12+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-02
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초", "공간활용"]
@@ -164,6 +164,17 @@ disclaimer_type: "none"
 
 **Q. 한 번 크게 정리하면 미니멀 라이프가 완성되나요?**
 정리는 이벤트가 아니라 습관입니다. 스트레스나 기분에 따라 다시 사들이는 보상소비와 리바운드가 흔하므로, 유입을 관리하는 규칙이 있어야 상태가 유지됩니다. 한 번의 대청소보다 들어오는 물건을 거르는 기준이 더 중요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [못 버리는 심리 4가지, 감정별 놓아주는 법](https://plainpedia.com/tidylab/posts/cant-declutter-psychology/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- [물건 못 버리는 나, 저장강박일까 습관일까](https://plainpedia.com/tidylab/posts/hoarding-or-habit-check/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

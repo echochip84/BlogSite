@@ -4,7 +4,7 @@ slug: "water-filter-diy-replacement-cost"
 description: "정수기 필터 3단계의 교체 주기와 정품 필터 실제 가격을 비교하고, 자가 교체가 렌탈보다 정말 싼지 연간 비용 시나리오로 계산해 판단 기준을 정리했습니다."
 summary: "필터 단계마다 교체 주기가 다르고, 고단가 정품 필터는 방문관리 렌탈료의 60~70%에 달합니다. 필터 단가와 위생관리 부담을 함께 따져야 자가 교체 이득이 실제로 남습니다."
 date: 2026-11-07T09:10:19+09:00
-lastmod: 2026-08-08
+lastmod: 2026-11-07
 draft: false
 categories: ["살림 도구 비교"]
 tags: ["살림도구", "생활비용"]
@@ -142,6 +142,17 @@ disclaimer_type: "none"
 
 **Q. 정품이 아닌 범용 필터를 써도 괜찮나요?**
 규격이 맞으면 물리적으로 장착은 되지만, 여과 성능과 유량이 정품과 다를 수 있고 누수나 성능 저하 시 제조사 책임을 묻기 어렵습니다. 비용 차이가 크지 않다면 기종에 맞는 정품 또는 KC 인증 필터를 권합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전 vs 수동 도구, 가구 구성과 생활 패턴에서 판단이 갈리는 기준](https://plainpedia.com/homecraft/posts/appliance-vs-manual-tool-choice/)
+- [정수기 렌탈 위약금 과다, 소비자분쟁해결기준 3가지](https://plainpedia.com/homecraft/posts/rental-penalty-dispute-standards/)
+- [렌탈 vs 구매, 정수기·공기청정기·비데 3종 비용 분기점 비교](https://plainpedia.com/homecraft/posts/rental-vs-buy-appliance-breakeven/)
+- [건조기 vs 빨래건조대, 전기료·옷감 손상·공간 3축 비교 판단](https://plainpedia.com/homecraft/posts/dryer-vs-drying-rack-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

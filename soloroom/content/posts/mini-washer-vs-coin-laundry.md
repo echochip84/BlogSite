@@ -4,7 +4,7 @@ slug: "mini-washer-vs-coin-laundry"
 description: "미니세탁기와 코인빨래방, 자취 1년 총비용을 실제 수치로 계산했습니다. 미니세탁기 유지비 연 5천원의 진실과 거주 기간·이불 빈도별 손익분기표까지 비용으로 판단하세요."
 summary: "거주 1년 이상, 이불 빨래 분기 1회 이하, 자연건조가 가능하면 미니세탁기가 유리합니다. 하나라도 어긋나면 코인빨래방 병행이 총비용에서 앞섭니다."
 date: 2026-11-13T12:27:31+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-13
 draft: false
 categories: ["자취 가전 선택"]
 tags: ["자취가전", "생활비·예산"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 
 **Q. 6개월만 살 예정인데 미니세탁기를 사는 게 나을까요?**
 구입비 회수 기간이 보통 6~11개월이므로, 거주 예정 기간이 6개월 이하라면 코인빨래방 병행이 총비용에서 앞섭니다. 이사 시 처분·운반 부담과 중고 감가까지 고려하면 짧은 거주에서는 구입이 불리한 경우가 많습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 가전 배치, 자리·전기·소음 3대 제약 푸는 법](https://plainpedia.com/soloroom/posts/studio-appliance-placement-guide/)
+- [에어프라이어 vs 전자레인지, 원룸에 뭐가 먼저일까](https://plainpedia.com/soloroom/posts/airfryer-vs-microwave-studio/)
+- [1인 가구 가전, 전기료 아끼는 용량·등급 기준 4가지](https://plainpedia.com/soloroom/posts/solo-appliance-capacity-guide/)
+- [에너지효율등급 1등급, 5등급과 전기료 얼마나 차이날까](https://plainpedia.com/soloroom/posts/energy-grade-power-bill/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

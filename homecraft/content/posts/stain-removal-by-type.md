@@ -4,7 +4,7 @@ slug: "stain-removal-by-type"
 description: "커피·혈액·기름·땀 누렁이까지 얼룩마다 검색하지 마세요. 모든 얼룩은 단백질·유분·색소·산화 4가지 화학 유형으로 나뉘고, 유형만 판별하면 물 온도와 약제 선택이 자동으로 정해집니다. 유형별 대응 순서와 응급처치 기준을 정리했습니다."
 summary: "얼룩은 종류가 아니라 단백질·유분·색소·산화라는 4가지 화학 유형으로 나눠야 지워집니다. 유형만 가려내면 찬물이냐 온수냐, 효소냐 표백제냐가 한 번에 결정됩니다."
 date: 2026-07-23T10:16:04+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-23
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -199,6 +199,18 @@ disclaimer_type: "none"
 
 **얼룩 제거를 잘못해 옷이 상하면 세탁소에 배상받을 수 있나요?**
 본인이 직접 처리하다 생긴 손상은 배상 대상이 아니지만, 세탁소에 맡긴 뒤 발생한 사고는 소비자분쟁해결기준에 따라 배상받을 수 있습니다. 배상액은 구입가격에 내용연수·사용기간으로 정해지는 배상비율을 곱해 산정합니다. 구입 영수증과 사고 전 상태를 남겨 두면 분쟁 시 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- [땀 얼룩 누런때, 셔츠 깃·겨드랑이 부위별 제거 순서와 세제 선택](https://plainpedia.com/homecraft/posts/shirt-sweat-stain-by-part/)
+- [세탁물 곰팡이 얼룩, 소재별 제거 가능 여부와 3단계 처리 순서](https://plainpedia.com/homecraft/posts/mold-stain-fabric-by-material/)
+- [건조기 옷 줄어듦, 소재별 수축률 차이와 복원 가능한 3가지 방법](https://plainpedia.com/homecraft/posts/restore-shrunken-clothes-by-fabric/)
+- [패딩 집에서 세탁, 충전재 뭉침 없이 마무리하는 5단계 순서](https://plainpedia.com/homecraft/posts/down-jacket-home-wash-steps/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

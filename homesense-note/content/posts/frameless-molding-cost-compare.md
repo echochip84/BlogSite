@@ -4,7 +4,7 @@ slug: "frameless-molding-cost-compare"
 description: "무몰딩 시공비가 일반몰딩보다 왜 더 비싼지 공정 구조로 풀고, 32평 아파트 실제 견적으로 차액을 계산합니다. 마이너스몰딩까지 세 갈래를 비교해 우리 집 조건에 맞는 선택 기준을 정리했습니다."
 summary: "무몰딩은 일반몰딩보다 시공비가 통상 1.5배에서 3배가량 더 듭니다. 몰딩값이 빠지는 대신 목공과 도장 공정이 붙기 때문이며, 천장고·벽면 상태·거주기간 세 조건으로 무몰딩과 마이너스몰딩, 일반몰딩을 갈라야 합니다."
 date: 2026-07-20T16:07:05+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-20
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 
 **걸레받이도 없애는 게 더 깔끔한가요?**
 미관만 보면 깔끔하지만 벽 하단 보호 기능을 포기하는 선택입니다. 걸레받이는 청소기와 물걸레, 가구 충격으로부터 벽 하단을 막아 주는 역할을 합니다. 걸레받이를 없앨 때는 벽 하단 오염과 벽지 들뜸을 감안해 도장 마감이나 낮은 굽도리로 보완하는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [시스템창호 vs 일반창호, 단열 성능 차이 얼마나 날까?](https://plainpedia.com/homesense/posts/system-window-vs-standard-comparison/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [LED 조명 vs 일반 조명, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/led-vs-regular-lighting-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

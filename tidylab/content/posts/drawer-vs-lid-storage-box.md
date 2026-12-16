@@ -4,7 +4,7 @@ slug: "drawer-vs-lid-storage-box"
 description: "서랍형 뚜껑형 비교를 접근 빈도와 적재 방식 두 축으로 나눠 다섯 기준으로 점수화하고, 꺼내는 동작 비용까지 계산해 물건별로 어떤 정리함이 맞는지 판단 프레임을 제시합니다."
 summary: "자주 꺼내는 물건은 서랍형, 계절 단위로 재우는 물건은 적층 가능한 뚜껑형이 유리합니다. 이 글은 두 유형을 접근 빈도와 적재 방식 두 축으로 나눠 점수화한 판단 프레임을 제공합니다."
 date: 2026-07-25T16:52:51+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-25
 draft: false
 categories: ["수납용품 비교"]
 tags: ["수납용품", "공간활용", "정리기초"]
@@ -154,6 +154,17 @@ disclaimer_type: "none"
 **정리함을 샀는데 크기가 안 맞으면 반품되나요?**
 
 온라인 구매라면 전자상거래법상 상품을 받은 날부터 7일 이내에 단순변심으로도 청약철회가 가능합니다. 다만 이 경우 반품 배송비는 소비자가 부담합니다. 상세페이지 표시와 실제 규격이 다르면 반품비를 판매자가 부담합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [다이소 vs 브랜드 수납함, 가격값 하는 기준](https://plainpedia.com/tidylab/posts/daiso-vs-brand-storage-box/)
+- [스틸 선반 vs 원목 선반, 하중·녹·습기로 갈리는 선택](https://plainpedia.com/tidylab/posts/steel-vs-wood-shelf/)
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

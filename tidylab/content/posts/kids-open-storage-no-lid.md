@@ -4,7 +4,7 @@ slug: "kids-open-storage-no-lid"
 description: "뚜껑 달린 밀폐 수납이 깔끔해 보이지만, 아이가 안 치우는 진짜 원인은 여닫는 손동작의 마찰입니다. 소근육 발달 단계로 보면 아이 오픈 수납이 왜 던져넣기만으로 작동하는지, 발달 단계별 수납 방식 선택 기준까지 정리했습니다."
 summary: "아이가 치우지 않는 원인은 게으름이 아니라 뚜껑을 여닫는 손동작의 마찰입니다. 뚜껑을 없앤 오픈 바구니에 던져넣게 하면 대근육만으로 정리가 끝나 세 살도 스스로 치웁니다."
 date: 2026-08-05T14:32:06+09:00
-lastmod: 2026-07-29
+lastmod: 2026-08-05
 draft: false
 categories: ["아이방 정리법"]
 tags: ["아이방정리", "정리기초", "수납용품"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 **형제가 같이 쓰는 방도 오픈 수납이 되나요?**
 
 됩니다. 아이별로 바구니 색이나 위치를 나눠 각자 자기 것만 던져넣게 하면 소유 구분이 오히려 쉬워집니다. 뚜껑이 없어 내용물이 한눈에 보이므로 누구 물건이 섞였는지 즉시 확인됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [아이가 안 치우는 습관, 잔소리 없이 바꾸는 법](https://plainpedia.com/tidylab/posts/kids-tidy-habit-no-nagging/)
+- [블록·레고 쏟아지는 방, 조각 안 잃는 수납](https://plainpedia.com/tidylab/posts/lego-block-piece-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

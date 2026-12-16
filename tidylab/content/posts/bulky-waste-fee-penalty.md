@@ -185,3 +185,14 @@ A씨의 냉장고는 어떻게 처리할까요? 10년 된 냉장고도 함께 �
 - [관악구 대형폐기물 품목별 수거기준 및 비용](https://www.gwanak.go.kr/site/gwanak/08/10803020300002016091310.jsp) — 서울특별시 관악구청
 
 이 글의 최종 확인일은 2026년 7월 11일이며, 수수료와 과태료 기준은 지자체 조례 개정에 따라 변경될 수 있습니다. 배출 전 반드시 거주지 구청·시청 홈페이지에서 최신 기준을 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [안 쓰는 가구·가전 버리기, 대형폐기물 신고 순서](https://plainpedia.com/tidylab/posts/bulk-waste-disposal-report-steps/)
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [계절가전 보관 기초, 다음 해 바로 쓰는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

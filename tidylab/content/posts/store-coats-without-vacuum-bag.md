@@ -4,7 +4,7 @@ slug: "store-coats-without-vacuum-bag"
 description: "코트와 패딩을 압축팩에 눌러 넣으면 부피는 줄지만 다운 로프트가 꺾여 보온성이 떨어집니다. 코트 패딩 수납을 압축팩 없이 해결하는 빨래망·부직포커버·에어홀상자·롤링 4가지 방법과 소재별 선택 기준, 비용 비교까지 한 번에 정리했습니다."
 summary: "압축팩은 얇은 화섬·면옷에만 맞고, 다운 패딩·니트·모직에는 로프트 손상을 남깁니다. 세탁망·부직포커버·에어홀상자·롤링 4가지로 부피를 줄이면서 통풍까지 지키는 기준을 정리합니다."
 date: 2026-12-09T01:28:27+09:00
-lastmod: 2026-11-11
+lastmod: 2026-12-09
 draft: false
 categories: ["옷장 정리실"]
 tags: ["계절정리", "공간활용", "옷장정리"]
@@ -142,6 +142,17 @@ disclaimer_type: "none"
 
 **Q. 보관하기 전에 꼭 세탁해야 하나요?**
 네. 눈에 안 보이는 땀·피지·음식 얼룩이 보관 중 산화하면 황변과 좀벌레 피해의 원인이 됩니다. 완전히 건조한 뒤 넣는 것이 핵심이며, 덜 마른 채로 넣으면 어떤 수납법을 써도 곰팡이가 생깁니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [압축팩 vs 수납상자, 계절옷 보관 비교](https://plainpedia.com/tidylab/posts/seasonal-clothes-storage-compare/)
+- [옷 압축팩 vs 부직포 커버, 패딩엔 답이 갈린다](https://plainpedia.com/tidylab/posts/compression-bag-vs-cover/)
+- [옷이 많아도 입을 게 없는 이유와 해결법](https://plainpedia.com/tidylab/posts/closet-full-nothing-to-wear/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

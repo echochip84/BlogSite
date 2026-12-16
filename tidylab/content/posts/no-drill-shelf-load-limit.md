@@ -158,3 +158,14 @@ disclaimer_type: "none"
 - [KCC 석고보드 표준시방서](https://www.kccworld.co.kr/data/product/KCC_%EC%84%9D%EA%B3%A0%EB%B3%B4%EB%93%9C_%EC%8B%9C%EB%B0%A9%EC%84%9C.pdf) — KCC
 - [석고보드 시공방법 기술정보](http://kfbma.org/bbs/board.php?bo_table=statistics2&wr_id=3) — 한국내화건축자재협회
 - [점착과 접착의 차이 — 테이프 기초 기술 자료](https://www.kgk-tape.co.jp/korea/basicoftape.pdf) — KGK Tape
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [무타공 선반 vs 타공 선반, 전월세엔 뭐가](https://plainpedia.com/tidylab/posts/no-drill-vs-drill-shelf/)
+- [스틸 선반 vs 원목 선반, 하중·녹·습기로 갈리는 선택](https://plainpedia.com/tidylab/posts/steel-vs-wood-shelf/)
+- [트롤리 vs 붙박이 선반, 좁은 집 이동 수납](https://plainpedia.com/tidylab/posts/trolley-vs-shelf-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "container-lid-pairing-storage"
 description: "밀폐용기 뚜껑이 늘 사라지는 진짜 원인은 개수가 아니라 수납 방식입니다. 뚜껑 세로 파일링과 규격 통일 3규칙으로 짝을 잃지 않는 구조를 만드는 법, 정리대 비용과 30개 정리 계산까지 정리했습니다."
 summary: "뚜껑이 사라지는 원인은 규격이 제각각인 채로 겹쳐 쌓는 방식입니다. 뚜껑을 세로로 파일링하고 앞으로 살 용기 규격을 좁히면 짝을 잃는 일이 구조적으로 사라집니다."
 date: 2026-07-17T15:24:54+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-17
 draft: false
 categories: ["주방 수납법"]
 tags: ["정리기초", "주방정리"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 
 **Q. 플라스틱 밀폐용기는 언제 교체해야 하나요?**
 표면에 육안으로 보이는 흠집이 생기거나 색이 바래고 뚜껑 패킹이 늘어나 밀폐가 헐거워지면 교체 시점입니다. 미세 스크래치는 세균 부착률을 크게 높이므로, 짝이 안 맞는 낡은 뚜껑은 정리하면서 함께 폐기하는 편이 위생상 낫습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [밀폐용기 유리 vs 플라스틱, 주방엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/glass-plastic-container-pick/)
+- [양념·소스 뒤엉킴, 소분과 라벨로 찾는 법](https://plainpedia.com/tidylab/posts/sauce-spice-portion-labels/)
+- [냉동실이 뒤죽박죽, 세워 파일링하는 법](https://plainpedia.com/tidylab/posts/freezer-standing-filing/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

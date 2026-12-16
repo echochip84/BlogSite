@@ -4,7 +4,7 @@ slug: "mvno-vs-carrier-solo-choice"
 description: "결합할인이 있으니 통신3사가 남는다는 말, 자취생에게는 반은 맞고 반은 틀립니다. 결합할인·멤버십의 실제 값어치와 데이터 구간별 판단표, 2년 총비용 계산까지 근거와 함께 비교했습니다."
 summary: "1인 가구는 묶을 회선이 없어 결합할인 상한이 월 3,500원에 그치고 멤버십 상위 등급도 닿지 않습니다. 반대로 알뜰폰은 3사 망을 그대로 임대해 통화 품질이 같으면서 요금은 3분의 1 수준입니다."
 date: 2026-12-05T01:00:53+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-05
 draft: false
 categories: ["생활비 관리법"]
 tags: ["생활비·예산", "자취기초"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 
 **Q. 알뜰폰은 고객센터가 불편하다는데 괜찮을까요?**
 개통 지연·유심 불량·고객센터 대기 같은 불편은 실제로 알뜰폰 민원의 상위 항목입니다. 다만 개통만 지나면 대부분 앱과 홈페이지로 처리되고, 요금 차이가 워낙 커서 이 불편을 감수할 만한지가 판단의 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
+- [자취 통신비, 알뜰폰으로 월 2만원 만드는 법](https://plainpedia.com/soloroom/posts/mvno-phone-bill-cut/)
+- [체크카드 vs 신용카드, 자취 첫 카드 뭐가 이득](https://plainpedia.com/soloroom/posts/check-vs-credit-first-card/)
+- [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

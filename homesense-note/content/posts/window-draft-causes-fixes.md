@@ -4,7 +4,7 @@ slug: "window-draft-causes-fixes"
 description: "창호 바람 새는 이유는 기밀재 노후·창짝 처짐·시공 틈 세 가지로 갈립니다. 원인별 자가진단법과 셀프·업체·하자보수 청구 판단 기준, 실제 비용까지 정리했습니다."
 summary: "창문 외풍의 원인은 기밀재 노후, 창짝 처짐, 창틀 시공 틈 셋 중 하나입니다. 위치로 원인을 특정한 뒤 셀프 보수·업체 수리·하자보수 청구 중 무엇이 유리한지 골라야 돈이 새지 않습니다."
 date: 2026-07-21T08:51:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "인테리어기초", "자재선택"]
@@ -148,6 +148,17 @@ sources:
 
 **Q. 새시를 통째로 교체해야만 외풍이 사라지나요?**
 대부분은 아닙니다. 원인이 기밀재 노후나 호차 조정이면 수만 원에서 수십만 원 선의 부분 보수로 해결됩니다. 창틀 자체가 변형됐거나 단열이 근본적으로 취약한 경우에만 교체를 검토하며, 이때 비용은 24평 기준 수백만 원대로 크게 달라집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [하자보수 책임 기간, 공정마다 다른 이유 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-by-trade/)
+- [마루 바닥 삐걱거림, 원인별 대응 3가지](https://plainpedia.com/homesense/posts/floor-squeak-cause-fix/)
+- [건물 하자 vs 시공 하자, 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/defect-type-check-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

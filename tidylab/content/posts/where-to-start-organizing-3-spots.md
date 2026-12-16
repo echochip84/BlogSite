@@ -4,7 +4,7 @@ slug: "where-to-start-organizing-3-spots"
 description: "집 정리 시작하는 곳을 못 정해 매번 미루셨다면, 좁고 감정이 얽히지 않고 버림 기준이 명확한 현관·냉장고·욕실부터 시작하세요. 작은 성공이 다음을 부릅니다."
 summary: "정리 초보의 시작점은 가장 어질러진 큰 방이 아닙니다. 좁고, 감정이 없고, 버림 기준이 객관적인 현관·냉장고·욕실 수납장 3곳부터 손대면 작은 성공이 쌓여 나머지가 따라옵니다."
 date: 2026-07-21T09:12:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["정리기초"]
@@ -162,6 +162,17 @@ disclaimer_type: "none"
 **3곳을 다 끝내면 그다음은 어디로 가야 하나요?**
 
 성공 경험이 쌓였다면 사용 빈도가 높고 눈에 잘 띄는 곳, 예를 들어 주방 상부장·화장대·현관 옆 수납장으로 확장하시면 됩니다. 옷장·서재·추억 상자처럼 감정과 양이 큰 공간은 판단 속도가 붙은 뒤 후반부로 미루는 편이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [좁은 집이 더 잘 어질러지는 이유와 해결 순서](https://plainpedia.com/tidylab/posts/small-home-organizing-order/)
+- [수납과 정리의 차이, 순서를 알아야 안 무너진다](https://plainpedia.com/tidylab/posts/declutter-before-storage/)
+- [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

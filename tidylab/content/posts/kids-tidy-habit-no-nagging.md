@@ -4,7 +4,7 @@ slug: "kids-tidy-habit-no-nagging"
 description: "아이에게 정리를 시키려 잔소리만 반복하다 지치셨나요? 아이가 안 치우는 진짜 이유부터, 정리를 놀이로 바꾸고 루틴으로 고정하며 과정을 칭찬해 스스로 치우는 습관을 만드는 4단계 전환법까지, 발달 연구와 연령별 기준으로 정리했습니다."
 summary: "아이가 안 치우는 것은 게으름이 아니라 정리에 필요한 실행기능이 아직 덜 자랐고 방법을 배운 적이 없기 때문입니다. 잔소리 대신 놀이화·루틴화·과정 칭찬 세 장치로 접근하면 스스로 치우는 습관이 서서히 자리 잡습니다."
 date: 2026-07-18T00:21:48+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-18
 draft: false
 categories: ["아이방 정리법"]
 tags: ["정리기초", "아이방정리"]
@@ -159,6 +159,17 @@ disclaimer_type: "none"
 **칭찬을 많이 하는데도 왜 효과가 없을까요?**
 
 "착하다", "똑똑하다" 같은 사람 자체를 향한 칭찬은 오히려 도전을 회피하게 만들 수 있습니다. "블록을 색깔별로 나눠서 넣었네"처럼 구체적인 과정과 노력을 짚어 주는 칭찬이 다음 행동을 이끕니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [오픈 수납 원리, 뚜껑 없애야 아이가 치운다](https://plainpedia.com/tidylab/posts/kids-open-storage-no-lid/)
+- [그림책·전집 넘치는 방, 아이 책장 정리법](https://plainpedia.com/tidylab/posts/kids-bookshelf-rotation/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

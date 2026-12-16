@@ -4,7 +4,7 @@ slug: "home-repair-policy-changes"
 description: "집수리 정부 정책 변경으로 2026년에 실제로 달라진 지원 4가지를 수선유지급여 한도, 그린리모델링 이자지원 재개, 서울 안심 집수리 융자 전환, 주거급여 문턱까지 기관 자료로 정리했습니다."
 summary: "2026년 집수리 관련 정부 지원은 수선유지급여 인상, 그린리모델링 이자지원 재개, 서울 안심 집수리 이자지원 종료, 주거급여 문턱 완화 네 곳이 바뀌었습니다. 무상·보조·융자 세 방식으로 나눠 내 조건에 맞는 제도부터 확인하는 것이 핵심입니다."
 date: 2026-07-21T08:50:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["최신 정보"]
 tags: ["정부지원", "인테리어기초"]
@@ -142,6 +142,17 @@ disclaimer_type: "financial_info"
 수선유지급여는 주거급여 수급자 중 자가 거주 가구에 지급되므로, 주거급여 대상에서 벗어나면 수선유지급여도 받기 어렵습니다. 다만 2026년 선정 기준이 완화돼 새로 대상이 되는 가구가 있으니, 예전에 탈락했더라도 다시 확인해 볼 실익이 있습니다.
 
 > 본 글은 일반적인 정보 제공을 목적으로 하며, 특정 금융상품의 권유나 투자·대출 자문이 아닙니다. 개별 사안은 반드시 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [하자보수보증 법령, 최근 바뀐 핵심 3가지](https://plainpedia.com/homesense/posts/defect-warranty-law-changes/)
+- [건축자재 친환경 인증, 최근 바뀐 기준 3가지](https://plainpedia.com/homesense/posts/green-building-material-cert-changes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

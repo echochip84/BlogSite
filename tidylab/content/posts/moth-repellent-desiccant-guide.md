@@ -4,7 +4,7 @@ slug: "moth-repellent-desiccant-guide"
 description: "옷장과 이불 보관함에 방충제와 방습제를 그냥 하나씩 넣으셨나요. 화학·천연 방충제와 실리카겔·염화칼슘·숯 방습제를 소재별로 비교하고, 연간 비용과 식품 안전 주의까지 정리합니다."
 summary: "방충제는 벌레를, 방습제는 습기를 막는 서로 다른 도구입니다. 보관 대상의 소재와 밀폐도에 맞춰 조합을 골라야 옷을 버리지 않습니다."
 date: 2026-07-21T08:56:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "수납용품", "습기관리"]
@@ -171,6 +171,17 @@ disclaimer_type: "none"
 
 **Q. 염화칼슘 제습제를 옷 사이에 걸어도 되나요?**
 권장하지 않습니다. 염화칼슘은 흡수한 물이 고이는 구조라 새어 나오면 금속 단추를 부식시키고 가죽·실크에 얼룩을 남깁니다. 걸이형은 실리카겔 계열을 쓰고, 염화칼슘 통은 보관함 바닥에 세워 두시는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [장마철 제습, 제습기·제습제·통풍 뭐가 더 이득일까](https://plainpedia.com/tidylab/posts/rainy-season-dehumidify-compare/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- [여름 인견 vs 겨울 극세사, 계절 침구 소재 고르는 기준](https://plainpedia.com/tidylab/posts/seasonal-bedding-fabric-choice/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

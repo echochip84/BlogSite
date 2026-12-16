@@ -4,7 +4,7 @@ slug: "kimjang-fridge-space-reset"
 description: "김장철 냉장고 정리는 새 냉장고 구매가 아니라 사전 비우기·소분·구역 재편으로 해결합니다. 냉장실 채움 비율부터 김장 김치 보관 온도, 500L 계산 시나리오까지 기준으로 정리했습니다."
 summary: "김장철 냉장고 자리는 채워 넣는 문제가 아니라 냉기 순환을 확보하는 문제입니다. 사전 비우기, 소분, 구역 재편 세 단계로 새 냉장고 없이 자리를 만드는 기준을 정리했습니다."
 date: 2026-07-21T08:55:46+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "정리기초"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 **제철 과일은 냉장고에 바로 넣는 게 맞나요?**
 
 품목에 따라 다릅니다. 사과·배는 냉장 보관이 유리하지만 다른 과일의 숙성을 촉진하는 에틸렌을 많이 내뿜으므로 봉지에 따로 담아 격리합니다. 반면 감·바나나처럼 저온에 약한 과일은 실온에 두는 편이 낫습니다. 냉장고 자리를 아끼려면 저온에 둘 품목과 실온에 둘 품목부터 나누는 것이 먼저입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [현관 우산·우비, 장마철 안 젖고 안 쓰러지게 두는 법](https://plainpedia.com/tidylab/posts/wet-umbrella-entrance-care/)
+- [명절 후 남은 음식·선물, 다시 쌓이지 않게 정리하는 법](https://plainpedia.com/tidylab/posts/holiday-leftover-reset/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

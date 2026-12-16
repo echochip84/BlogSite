@@ -4,7 +4,7 @@ slug: "tile-grout-mold-removal-steps"
 description: "락스로 닦아도 줄눈 곰팡이가 2~3주 뒤 재발하는 이유와, 과탄산소다 페이스트로 균사까지 잡는 3단계 방법을 비용 비교와 함께 정리했습니다."
 summary: "락스는 곰팡이 색소를 표백할 뿐 다공성 줄눈 속 균사는 남깁니다. 과탄산소다 침투 제거 → 완전 건조 → 코팅·재시공의 3단계로 접근해야 재발이 끊깁니다."
 date: 2026-10-30T10:37:44+09:00
-lastmod: 2026-07-16
+lastmod: 2026-10-30
 draft: false
 categories: ["청소 노하우"]
 tags: ["곰팡이습기", "기초살림"]
@@ -154,6 +154,17 @@ disclaimer_type: "none"
 **코너의 실리콘 코킹 곰팡이도 같은 방법으로 되나요?** 표면 색은 같은 방법으로 옅어집니다. 다만 실리콘은 줄눈보다 균사가 더 깊이 파고들어, 검은 점이 실리콘 안쪽에 박혀 있으면 세정으로는 한계가 뚜렷합니다. 이 경우 기존 코킹을 긁어내고 새로 쏘는 재코킹이 근본 해법입니다.
 
 **줄눈 코팅제 셀프 시공과 업체 시공은 차이가 큰가요?** 표면을 막아 곰팡이·물때를 늦추는 원리는 같습니다. 셀프 키트는 1.5만~3만원대로 저렴하지만, 기존 곰팡이와 오염을 완전히 제거하지 않고 덧바르면 안쪽에서 다시 올라옵니다. 손상이 심하면 철거 후 재시공하는 업체 방식이 유지 기간이 더 깁니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- [욕실 물때, 흰색·분홍·검정 색깔별로 세제와 대응법이 다르다](https://plainpedia.com/homecraft/posts/bathroom-stain-by-color/)
+- [가스레인지 기름때, 묵은 정도에 따라 달라지는 세제와 순서 3단계](https://plainpedia.com/homecraft/posts/gas-stove-grease-by-age/)
+- [에어컨 필터 셀프 청소, 모델별 분리법과 건조 실수 3가지](https://plainpedia.com/homecraft/posts/aircon-filter-diy-drying-mistakes/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

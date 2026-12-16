@@ -4,7 +4,7 @@ slug: "cookware-material-by-cooking-style"
 description: "스테인리스·코팅·무쇠 냄비와 팬은 열전도율과 코팅 수명에서 갈립니다. 소비자원 마모 시험, 5년 총비용 계산, 요리 스타일 3분류로 신혼·자취인이 무엇을 먼저 사야 할지 판단 기준을 정리했습니다."
 summary: "정답은 소재가 아니라 요리 스타일입니다. 매일 계란·볶음이 많으면 코팅, 굽기·시어링이 잦으면 스테인리스나 무쇠, 국·조림이 많으면 무쇠가 유리하며 하나로 전부 해결하려는 선택이 가장 비쌉니다."
 date: 2026-07-27T13:22:39+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-27
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 **처음 사면 팬 하나로 다 되는 소재는 어떤 것인가요?**
 
 굳이 하나만 고른다면 코팅 팬이 무난합니다. 눌어붙음 걱정이 가장 적어 계란·볶음·부침을 두루 감당하기 때문입니다. 다만 코팅은 수명이 있어 1~2년마다 교체가 전제되며, 국·조림·굽기까지 자주 한다면 스테인리스 냄비나 무쇠 팬을 하나 더 두는 편이 장기적으로 이득입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- [코팅 프라이팬 수명, 벗겨지기 전에 잡는 관리 습관 5가지](https://plainpedia.com/homecraft/posts/nonstick-pan-lifespan-care/)
+- [숫돌 vs 샤프너 vs 전동 연마기, 칼 종류별 갈기 도구 선택 기준](https://plainpedia.com/homecraft/posts/knife-sharpening-tools-compared/)
+- [유리·스테인리스·플라스틱 밀폐용기, 용도별 선택 기준](https://plainpedia.com/homecraft/posts/food-container-material-choice/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인 정보
 

@@ -4,7 +4,7 @@ slug: "storage-products-more-clutter"
 description: "수납용품을 늘릴수록 집이 더 어수선해지는 원인을 총량 관점에서 짚습니다. 파킨슨 법칙과 물건 밀도 연구로 수납용품 과다의 메커니즘을 설명하고, 수납함을 사기 전 확인할 기준과 실제 비용 계산까지 정리했습니다."
 summary: "수납용품을 늘려도 정리가 안 되는 핵심 원인은 물건 총량을 줄이지 않은 채 저장 공간만 키웠기 때문입니다. 수납은 분류와 축소가 끝난 뒤의 마지막 단계이며, 그 순서를 뒤집으면 수납함이 늘수록 집은 더 복잡해집니다."
 date: 2026-07-18T00:28:45+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-18
 draft: false
 categories: ["수납용품 비교"]
 tags: ["공간활용", "수납용품"]
@@ -170,6 +170,17 @@ disclaimer_type: "none"
 **Q. 빈 수납함이 여러 개 있으면 정리가 잘 된 걸까요?**
 
 오히려 과잉 수납의 신호일 수 있습니다. 빈 공간은 물건을 채우도록 유도하기 때문에, 비어 있는 수납함은 앞으로 물건이 늘어날 여지를 남겨 둔 상태입니다. 남는 수납함은 정리 성공이 아니라 축소 여지로 보는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- [수납용품 사기 전, 치수 먼저 재야 하는 이유](https://plainpedia.com/tidylab/posts/storage-size-measure-first/)
+- [소재별 수납함 차이, PP·부직포·스틸 기초](https://plainpedia.com/tidylab/posts/storage-box-material-types/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

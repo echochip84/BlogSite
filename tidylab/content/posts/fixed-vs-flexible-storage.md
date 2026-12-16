@@ -4,7 +4,7 @@ slug: "fixed-vs-flexible-storage"
 description: "물건마다 자리를 고정할지 그때그때 편한 곳에 둘지 고민이라면, 두 방식의 유지 비용과 리바운드 위험부터 따져야 합니다. 고정 유동 수납 비교를 사용빈도·공유 여부·종류 변화 3가지 기준으로 나눠 집에 맞는 하이브리드 배치를 찾는 법을 정리했습니다."
 summary: "정답은 둘 중 하나가 아니라, 매일 쓰고 여러 명이 공유하는 물건은 자리를 고정하고 종류가 자주 바뀌는 물건은 유동으로 두는 하이브리드입니다. 고정은 습관화로 유지가 쉽지만 초기 설계가 필요하고, 유동은 유연하지만 리바운드 위험이 큽니다."
 date: 2026-07-31T08:36:30+09:00
-lastmod: 2026-07-29
+lastmod: 2026-07-31
 draft: false
 categories: ["정리 습관법"]
 tags: ["공간활용", "정리기초"]
@@ -147,6 +147,17 @@ sources:
 
 **Q. 가족과 함께 사는데 자리를 정해도 자꾸 흐트러집니다.**
 여러 사람이 쓰는 공유 물건일수록 자리 고정의 이득이 큽니다. 다만 나 혼자 정한 자리는 가족에게 남의 규칙이라 지켜지지 않습니다. 라벨을 붙이거나 가족이 함께 자리를 정하는 과정을 거쳐야 공유 물건의 정위치가 실제로 작동합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [작은 습관 vs 큰 결심, 정리 오래가는 방식은](https://plainpedia.com/tidylab/posts/small-habit-vs-big-cleanup/)
+- [정해진 시간 vs 계기 방식, 정리 루틴 뭐가 오래갈까](https://plainpedia.com/tidylab/posts/organizing-time-vs-cue-routine/)
+- [매일 조금 vs 몰아서 정리, 유지되는 습관은](https://plainpedia.com/tidylab/posts/daily-vs-batch-tidying/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

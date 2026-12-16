@@ -4,7 +4,7 @@ slug: "storage-box-material-types"
 description: "PP·부직포·스틸 수납함은 방수·통기·하중에서 성격이 완전히 다릅니다. 소재별 특성과 용도 적합성, 연간 비용까지 비교해 무엇을 어디에 넣어야 후회가 없는지 기준을 정리했습니다. 곰팡이와 녹을 피하는 실전 확인법도 함께 담았습니다."
 summary: "수납함은 크기보다 소재를 먼저 봐야 합니다. PP는 밀폐·방수, 부직포는 통기·경량, 스틸은 하중·통풍에 강하므로 넣을 물건과 습도 환경에 맞춰 골라야 죽은 수납과 곰팡이를 피할 수 있습니다."
 date: 2026-08-07T11:49:29+09:00
-lastmod: 2026-07-24
+lastmod: 2026-08-07
 draft: false
 categories: ["수납용품 비교"]
 tags: ["수납용품", "정리기초"]
@@ -168,6 +168,17 @@ disclaimer_type: "none"
 **저렴한 플라스틱 수납함은 왜 잘 깨지나요?**
 
 재생 원료 비율이 높거나 두께가 얇은 제품은 인장 강도가 떨어져 하중과 저온에서 균열이 생기기 쉽습니다. 특히 겨울철 베란다처럼 온도가 낮은 곳에서는 플라스틱이 취성을 띠어 모서리부터 깨지는 경우가 많습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- [플라스틱 vs 부직포 수납함, 습기·내구 비교](https://plainpedia.com/tidylab/posts/plastic-vs-nonwoven-storage-box/)
+- [수납함 샀는데 안 맞는 집, 실패 줄이는 법](https://plainpedia.com/tidylab/posts/storage-box-fit-mistakes/)
+- [다이소 vs 브랜드 수납함, 가격값 하는 기준](https://plainpedia.com/tidylab/posts/daiso-vs-brand-storage-box/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인일
 

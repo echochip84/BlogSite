@@ -4,7 +4,7 @@ slug: "fridge-cleanout-checklist"
 description: "냉장고 정리 체크리스트의 핵심은 수납이 아니라 버림 판단입니다. 유통기한과 소비기한을 가르는 기준, 지금 버려야 할 식품 7가지, 5분 주간 리셋 루틴까지 실제 기준과 계산으로 정리합니다."
 summary: "냉장고 정리의 90%는 배치가 아니라 무엇을 언제 버리느냐에 달려 있습니다. 버림 판단 3축과 지금 꺼내야 할 식품 7가지, 주간 리셋 루틴을 공식 기준과 함께 제시합니다."
 date: 2026-07-27T10:40:23+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-27
 draft: false
 categories: ["주방 수납법"]
 tags: ["주방정리", "정리기초", "공간활용"]
@@ -168,6 +168,17 @@ disclaimer_type: "none"
 
 **Q. 냉장고 정리는 얼마나 자주 해야 하나요?**
 주 1회 5분 정도의 주간 리셋을 권합니다. 장보기 전날 냉장실 앞칸만 훑어 먹을 것과 버릴 것을 가르는 방식입니다. 전체를 한 번에 뒤집는 대청소보다, 짧게 자주 비우는 쪽이 식품 손실과 냄새를 줄이는 데 효과적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냉장고 칸별 배치, 문칸에 두면 안 되는 것](https://plainpedia.com/tidylab/posts/fridge-zone-food-placement/)
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [밀폐용기 뚜껑 실종, 본체와 짝 안 잃는 수납법](https://plainpedia.com/tidylab/posts/container-lid-pairing-storage/)
+- [양념·소스 뒤엉킴, 소분과 라벨로 찾는 법](https://plainpedia.com/tidylab/posts/sauce-spice-portion-labels/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

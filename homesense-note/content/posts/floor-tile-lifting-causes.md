@@ -4,7 +4,7 @@ slug: "floor-tile-lifting-causes"
 description: "바닥 타일 들뜸 원인은 접착 불량·온도 팽창·수분 침투 세 갈래로 갈립니다. 통타음으로 원인을 진단하는 법, 하자 판정 기준(접착강도 0.392MPa·뒤채움 80%), 부분 보수와 전체 재시공의 손익분기를 실제 수치로 정리했습니다."
 summary: "타일 들뜸은 접착 불량·온도 팽창·수분 침투 중 어느 것이냐에 따라 하자 인정 여부와 보수 방법이 완전히 달라집니다. 통통 소리의 위치와 시기로 원인을 가르고, 부분 보수와 전체 재시공을 면적 비율로 판단하는 기준을 담았습니다."
 date: 2026-07-18T09:44:15+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-18
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "자재선택"]
@@ -143,6 +143,17 @@ disclaimer_type: "legal_info"
 
 **Q. 겨울에만 타일이 들뜨는 소리가 커지는 이유는 무엇인가요?**
 온도 변화로 타일과 바탕이 서로 다르게 팽창·수축하기 때문입니다. 신축줄눈이 없거나 접착제에 탄성이 부족하면 이 응력을 흡수하지 못해 계절이 바뀔 때 들뜸과 통타음이 두드러집니다. 위치가 벽·문턱 경계에 몰려 있다면 팽창형 들뜸일 가능성이 큽니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [화장실 냄새 역류, 원인별 해결 순서 3단계](https://plainpedia.com/homesense/posts/bathroom-odor-backflow-fix/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

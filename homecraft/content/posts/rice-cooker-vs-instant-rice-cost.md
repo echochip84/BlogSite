@@ -4,7 +4,7 @@ slug: "rice-cooker-vs-instant-rice-cost"
 description: "자취 전기밥솥 즉석밥 비용 비교를 60공기 기준으로 직접 계산했습니다. 공기당 313원 대 746원, 보온 습관 하나로 뒤집히는 손익분기까지 숫자로 정리했습니다."
 summary: "한 달 내내 밥을 먹는다면 전기밥솥이 즉석밥보다 공기당 두 배 이상 쌉니다. 단, 보온을 24시간 켜두면 이 계산이 절반까지 좁혀집니다."
 date: 2026-11-30T02:07:51+09:00
-lastmod: 2026-08-12
+lastmod: 2026-11-30
 draft: false
 categories: ["자취 살림 입문"]
 tags: ["생활비용", "자취살림"]
@@ -144,6 +144,17 @@ disclaimer_type: "none"
 
 **Q. 밥을 한 번에 지어두면 밥맛이 떨어지지 않나요?**
 상시 보온은 밥맛과 전기료 모두에 불리합니다. 지은 밥을 한 공기씩 소분해 냉동한 뒤 데워 먹으면 보온보다 맛 유지가 낫고 전기료도 아낍니다. 냉동실 공간을 감수할 수 있는지가 판단 기준입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 세탁, 소형 세탁기 vs 빨래방 비용 비교](https://plainpedia.com/homecraft/posts/small-washer-vs-laundromat-cost/)
+- [원룸 에어컨, 벽걸이·이동식·창문형 뭐가 맞을까](https://plainpedia.com/homecraft/posts/studio-aircon-type-comparison/)
+- [원룸 관리비 폭탄, 원인 4가지부터 점검하기](https://plainpedia.com/homecraft/posts/studio-maintenance-fee-causes/)
+- [자취 보증금 안 돌려줄 때, 순서대로 대응 3단계](https://plainpedia.com/homecraft/posts/deposit-return-delay-steps/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

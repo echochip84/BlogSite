@@ -4,7 +4,7 @@ slug: "check-vs-credit-first-card"
 description: "자취 첫 카드를 신용카드로 정하기 전에 소득공제율 차이와 실적·연회비 손익분기, 신용점수 형성까지 숫자로 따져 봅니다. 지출 통제가 약한 초기에 체크카드가 총이득이 큰 조건을 판단표로 정리했습니다."
 summary: "지출 흐름이 불안정한 자취 초기에는 소득공제 30퍼센트와 지출 통제라는 두 축에서 체크카드가 총이득이 큰 경우가 많습니다. 신용카드는 매달 실적을 안정적으로 채우고 연회비를 넘어서는 혜택을 실제로 쓸 때만 앞섭니다."
 date: 2026-12-14T05:43:55+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-14
 draft: false
 categories: ["생활비 관리법"]
 tags: ["자취기초", "생활비·예산"]
@@ -154,6 +154,17 @@ disclaimer_type: "financial_info"
 
 **실적 조건은 보통 얼마인가요?**
 체크카드는 월 20만~30만원, 신용카드는 월 30만원 조건이 흔합니다. 실적에는 세금·공과금·상품권 구매 등 제외 항목이 있으므로, 월세를 뺀 실제 결제만으로 조건을 채울 수 있는지 미리 계산해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
+- [알뜰폰 vs 통신3사, 자취생에게 남는 요금제](https://plainpedia.com/soloroom/posts/mvno-vs-carrier-solo-choice/)
+- [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
+- [자취 실비보험, 20대 1인 가구 필요한 경우 3가지](https://plainpedia.com/soloroom/posts/solo-health-insurance-need-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

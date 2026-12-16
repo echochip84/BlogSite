@@ -4,7 +4,7 @@ slug: "storage-size-measure-first"
 description: "수납용품 치수 측정은 겉치수가 아니라 넣을 공간의 내경부터 재야 합니다. 여유 공차와 반품 비용까지 계산하는 실측 순서를 예시와 공식으로 정리했습니다."
 summary: "수납함이 공간에 안 맞는 이유는 대부분 겉치수만 보고 샀기 때문입니다. 넣을 공간의 내경을 먼저 재고 여유 공차를 뺀 유효 수납 치수를 기준으로 골라야 반품을 피할 수 있습니다."
 date: 2026-07-29T11:40:53+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-29
 draft: false
 categories: ["수납용품 비교"]
 tags: ["수납용품", "정리기초", "공간활용"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 **제품 상세페이지의 치수만 믿어도 되나요?**
 
 표기 치수는 대개 외경 기준이며 손잡이나 돌출부가 빠져 있는 경우가 있습니다. 상세페이지 치수를 그대로 쓰되, 손잡이·잠금부 같은 돌출 요소가 포함된 값인지 확인하고 실측한 공간 치수와 비교하는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- [수납함 샀는데 안 맞는 집, 실패 줄이는 법](https://plainpedia.com/tidylab/posts/storage-box-fit-mistakes/)
+- [다이소 vs 브랜드 수납함, 가격값 하는 기준](https://plainpedia.com/tidylab/posts/daiso-vs-brand-storage-box/)
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 확인일
 

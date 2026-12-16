@@ -4,7 +4,7 @@ slug: "move-in-cleaning-cost-compare"
 description: "30평 입주 청소를 셀프로 할지 업체에 맡길지 비용으로 저울질하는 분을 위한 글입니다. 도구값과 시간까지 넣은 손익분기 계산, 평형별 실제 견적, 업체 추가비용 분쟁을 피하는 실무 기준을 정리했습니다."
 summary: "30평 입주 청소는 셀프 약 5만원대 도구값, 업체 35만~45만원선으로 갈립니다. 시간과 재청소 위험까지 넣어 계산하면 손익분기는 생각보다 낮습니다."
 date: 2026-08-10T19:41:07+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-10
 draft: false
 categories: ["청소 노하우"]
 tags: ["생활비용", "청소루틴"]
@@ -142,6 +142,17 @@ disclaimer_type: "none"
 
 **Q. 구축이라 곰팡이가 심한데 셀프로 감당되나요?**
 욕실 곰팡이와 주방 찌든 기름때는 셀프 후기에서 가장 많이 좌절하는 지점입니다. 오염이 눌어붙어 굳은 구축은 시간 대비 결과가 나빠, 이 경우는 업체 쪽으로 기울이는 편이 낫습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- [에어컨 청소 셀프 vs 업체, 7만원 차이가 합리적인 조건 3가지](https://plainpedia.com/homecraft/posts/aircon-cleaning-diy-vs-pro/)
+- [입주 전 셀프 청소, 업체 안 부를 때 확인할 포인트 10가지](https://plainpedia.com/homecraft/posts/move-in-self-cleaning-checklist/)
+- [로봇청소기 vs 무선청소기, 반려동물 가정에서 답이 달라지는 이유](https://plainpedia.com/homecraft/posts/robot-vs-cordless-pet-hair/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

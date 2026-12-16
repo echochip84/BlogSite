@@ -169,6 +169,17 @@ disclaimer_type: "none"
 
 자치법규정보시스템(elis.go.kr)에서 '저장강박'을 검색하면 조례 제정 여부를 확인할 수 있습니다. 조례가 없더라도 복지 예산이나 기업 후원금으로 사업을 운영하는 지자체가 있으므로, 주민센터에 직접 문의하는 것이 가장 빠릅니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [하루 5분 정리 루틴, 부담 없이 시작하는 법](https://plainpedia.com/tidylab/posts/five-minute-tidy-routine/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트 안내
 
 - [의정부시, 2026년 저장강박 의심 가구 주거환경 특수 청소사업 시행](https://www.metroseoul.co.kr/article/20260113500160) — 메트로서울

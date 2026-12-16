@@ -4,7 +4,7 @@ slug: "pre-monsoon-leak-inspection-points"
 description: "장마철 누수는 멀쩡한 집이 아니라 이미 약해진 곳에서 터집니다. 장마 4~6주 전에 창호·배수·방수층 등 누수 취약 부위를 점검하는 체크리스트와 비용 기준을 정리했습니다."
 summary: "장마철 누수는 겉으로 멀쩡해도 속으로 열화된 여섯 군데에서 시작됩니다. 장마 4~6주 전에 창호 실리콘, 배수구, 옥상 방수층, 외벽 균열, 배관 연결부, 저지대 역류를 점검하면 대부분의 피해를 예방할 수 있습니다."
 date: 2026-12-15T01:43:43+09:00
-lastmod: 2026-11-29
+lastmod: 2026-12-15
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수"]
@@ -138,6 +138,17 @@ disclaimer_type: "none"
 
 **방수 보수는 하자담보책임기간이 지나면 못 받나요?**
 방수공사의 하자담보책임기간은 사용검사일로부터 5년입니다(공동주택관리법 시행령 별표4, 2026년 11월 확인). 이 기간이 지나면 사업주체가 아니라 소유자가 자비로 보수해야 하므로, 기간 안에 하자를 발견하면 반드시 서면으로 청구해 두어야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [난방배관 누수, 바닥이 축축해지기 전 징후 4가지](https://plainpedia.com/homesense/posts/heating-pipe-leak-signs/)
+- [누수 곰팡이 vs 결로 곰팡이, 해결법이 갈리는 3가지](https://plainpedia.com/homesense/posts/leak-mold-vs-condensation-mold/)
+- [입주 전 10분 점검으로 하자 8할은 미리 잡는 법](https://plainpedia.com/homesense/posts/pre-move-in-inspection-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

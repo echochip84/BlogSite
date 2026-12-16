@@ -4,7 +4,7 @@ slug: "defect-liability-four-criteria"
 description: "같은 하자라도 누가 고치고 누가 배상하는지는 하자 원인 책임 구분의 4가지 축으로 갈립니다. 부위·원인·시점·판정 기준을 실제 판례와 국토부 기준으로 하나씩 짚어 드립니다."
 summary: "하자 책임은 부위·원인·시점·정량판정 4가지 기준의 교차로 결정됩니다. 이 4축을 순서대로 대입하면 우리집 하자를 누구에게 청구해야 하는지 스스로 판단할 수 있습니다."
 date: 2026-08-02T00:37:12+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-02
 draft: false
 categories: ["하자 대응"]
 tags: ["계약·분쟁", "인테리어기초", "하자보수"]
@@ -192,6 +192,18 @@ disclaimer_type: "legal_info"
 
 **Q. 구두로 여러 번 말했는데 왜 청구가 인정되지 않나요?**
 구두 요청이나 게시판 게시는 유효한 권리행사로 인정되지 않는 경우가 많습니다. 담보책임기간 안에 청구했다는 사실을 증명하려면 내용증명, 문자, 이메일처럼 날짜와 내용이 남는 서면 기록이 필요합니다. 이 기록 유무가 나중에 책임을 다투는 결정적 증거가 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [건물 하자 vs 시공 하자, 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/defect-type-check-criteria/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [곰팡이 닦아도 3일이면 다시 생기는 집의 공통 원인 2가지](https://plainpedia.com/homesense/posts/wall-mold-cause-response/)
+- [벽에 금 가면 위험할까? 균열 폭 기준 3가지로 구분](https://plainpedia.com/homesense/posts/wall-crack-danger-level-check/)
+- [창호 틈새 바람, 원인별 대처법 3가지](https://plainpedia.com/homesense/posts/window-draft-causes-fixes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

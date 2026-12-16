@@ -4,7 +4,7 @@ slug: "jeonse-fraud-warning-signs"
 description: "전세사기 예방은 계약 전에 위험신호를 걸러내는 데서 시작됩니다. 사회초년생 지훈 씨의 첫 원룸 계약을 따라가며 시세·등기부·신탁·이중계약·월세 보증금까지 8가지 신호를 짚습니다."
 summary: "전세사기는 보증금을 걸기 전에 8가지 위험신호로 대부분 걸러낼 수 있습니다. 시세·근저당·신탁·이중계약·미납국세·잔금일 근저당까지 계약 단계별로 무엇을 확인해야 하는지 정리했습니다."
 date: 2026-10-26T21:00:56+09:00
-lastmod: 2026-08-07
+lastmod: 2026-10-26
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "안전·사기예방"]
@@ -147,6 +147,17 @@ disclaimer_type: "legal_info"
 위임장과 인감증명서, 등기부상 소유자 신분증을 대조하고 보증금은 반드시 등기부상 소유자 명의 계좌로 입금해야 합니다. 서류가 위조된 사례가 있으므로 소유자와 영상통화 등으로 직접 확인하는 편이 안전합니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [깡통전세, 보증금 떼일 집 걸러내는 계산 3단계](https://plainpedia.com/soloroom/posts/underwater-jeonse-deposit-check/)
+- [임차권등기명령, 보증금 안 줄 때 쓰는 법 4단계](https://plainpedia.com/soloroom/posts/lease-registration-order-steps/)
+- [원룸 계약 전 확인 체크리스트, 사기 막는 8가지](https://plainpedia.com/soloroom/posts/rental-contract-checklist/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

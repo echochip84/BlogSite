@@ -4,7 +4,7 @@ slug: "renovation-before-after-moving"
 description: "이사 전 빈집 시공과 이사 후 거주 중 시공, 어느 쪽이 유리할까요. 공사 범위·잔금 일정·이중 주거비 3가지 기준으로 나눠 25평 총비용까지 직접 계산해 판단 기준을 드립니다."
 summary: "인테리어 시점은 빈집이 무조건 낫다는 통념과 달리 공사 범위와 일정에 따라 달라집니다. 공사 범위·잔금 여유일수·이중 주거비 3가지 기준으로 이사 전후를 가르는 법을 정리했습니다."
 date: 2026-12-02T04:13:14+09:00
-lastmod: 2026-11-10
+lastmod: 2026-12-02
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초"]
@@ -167,6 +167,17 @@ disclaimer_type: "none"
 
 **Q. 부분 공사만 할 건데도 짐을 다 빼야 하나요?**
 공정에 따라 다릅니다. 도배·필름·주방 교체는 가구를 중앙으로 옮기고 보양하면 거주 중 진행이 가능하지만, 바닥 철거가 포함되면 분진 때문에 짐을 비우는 편이 좋습니다. 공정별로 짐 처리 방식을 미리 업체와 협의하세요.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 공사 기간, 30평 기준 공정별로 며칠 걸릴까](https://plainpedia.com/homesense/posts/interior-renovation-timeline/)
+- [인테리어 조명 계획, 밝기보다 먼저 볼 기준 3가지](https://plainpedia.com/homesense/posts/lighting-plan-key-criteria/)
+- [인테리어 감리, 소규모 공사엔 낭비일까? 필요 기준 3가지](https://plainpedia.com/homesense/posts/interior-supervision-worth-it/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

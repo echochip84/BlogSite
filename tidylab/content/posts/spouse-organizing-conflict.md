@@ -4,7 +4,7 @@ slug: "spouse-organizing-conflict"
 description: "배우자 정리 습관 차이로 혼자만 치운다고 느끼신다면, 성향을 바꾸려는 대신 공용공간과 최소기준으로 갈등을 줄이는 3가지 판단 기준을 실제 경험과 연구로 정리했습니다."
 summary: "정리 성향 차이는 대부분 고쳐지지 않는 영구적 문제에 가깝습니다. 배우자를 바꾸는 대신 공용공간·최소기준·정신적 부담 세 축으로 관리하면 갈등이 크게 줄어듭니다."
 date: 2026-11-01T11:27:15+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-01
 draft: false
 categories: ["정리 습관법"]
 tags: ["미니멀라이프", "정리기초"]
@@ -136,6 +136,17 @@ disclaimer_type: "none"
 
 **Q. 제가 정리를 잘 못하는 쪽인데도 이 방법이 도움이 될까요?**
 네, 오히려 도움이 됩니다. 정리를 못하는 쪽도 공용공간의 최소기준 몇 가지는 충분히 지킬 수 있습니다. 모든 걸 잘하라는 요구가 아니라 딱 정한 몇 곳만 비우자는 합의라면 부담이 훨씬 적기 때문입니다. 완벽한 정리가 목표가 아니라는 점이 이 방식의 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

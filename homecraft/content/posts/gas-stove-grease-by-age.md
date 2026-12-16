@@ -4,7 +4,7 @@ slug: "gas-stove-grease-by-age"
 description: "가스레인지 기름때는 오늘 튄 것과 몇 달 눌어붙은 것이 다른 오염입니다. 묵은 정도 3단계로 진단해 중성세제·베이킹소다·과탄산소다를 맞게 골라 순서대로 지우는 방법과 세제별 pH 기준, 셀프·업체 비용까지 정리했습니다."
 summary: "기름때는 강한 세제부터 쓰는 게 아닙니다. 묵은 정도를 먼저 진단하고 중성세제·베이킹소다·과탄산소다를 단계로 올리면 힘을 덜 들이고 지워집니다."
 date: 2026-12-04T02:02:33+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-04
 draft: false
 categories: ["청소 노하우"]
 tags: ["기초살림", "주방위생"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 
 **강화유리 상판에 스크래퍼를 써도 되나요?**
 굳은 자국은 전용 스크래퍼를 30~45도 각도로 눕혀 밀면 상판 손상 없이 떼어낼 수 있습니다. 다만 세워서 긁거나 금속 수세미로 문지르면 미세 스크래치가 남으므로 각도와 힘 조절이 중요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- [레인지후드 기름때, 필터까지 녹이는 순서 3단계](https://plainpedia.com/homecraft/posts/range-hood-grease-filter-cleaning/)
+- [타일 줄눈 곰팡이, 락스로 안 빠질 때 시도할 3가지 단계별 방법](https://plainpedia.com/homecraft/posts/tile-grout-mold-removal-steps/)
+- [욕실 물때, 흰색·분홍·검정 색깔별로 세제와 대응법이 다르다](https://plainpedia.com/homecraft/posts/bathroom-stain-by-color/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

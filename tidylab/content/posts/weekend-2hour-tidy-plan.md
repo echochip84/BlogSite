@@ -4,7 +4,7 @@ slug: "weekend-2hour-tidy-plan"
 description: "주말 2시간 정리 계획을 세울 때 손대는 순서만 바꿔도 같은 시간에 결과가 두 배가 됩니다. 결정 피로를 피하는 네 단계 순서와 초보용 체크리스트를 시간 배분표와 함께 정리했습니다."
 summary: "주말 2시간 정리는 순서를 먼저 정해야 성공합니다. 리셋·표면·존별 수납·마무리 네 단계와 시간 배분표를 그대로 따라 하면 됩니다."
 date: 2026-07-21T09:11:46+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["정리기초"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 **2시간 안에 집 전체를 다 못 끝내면 실패인가요?**
 
 아닙니다. 한 번에 전부 끝내는 것이 목표가 아니라, 정해진 구역을 완결하는 것이 목표입니다. 오늘은 거실과 주방, 다음 주는 옷장처럼 구역을 나눠 순환하는 편이 리바운드를 막습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [좁은 집이 더 잘 어질러지는 이유와 해결 순서](https://plainpedia.com/tidylab/posts/small-home-organizing-order/)
+- [이사 전 정리 체크리스트, 버릴 물건 9곳 점검](https://plainpedia.com/tidylab/posts/moving-declutter-checklist/)
+- [한 달 정리 습관 만들기, 주차별 체크리스트](https://plainpedia.com/tidylab/posts/organizing-habit-30-day-plan/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 참고 자료
 

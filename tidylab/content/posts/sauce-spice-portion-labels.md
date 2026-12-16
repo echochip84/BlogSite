@@ -149,6 +149,17 @@ disclaimer_type: "none"
 **Q. 소분하면 설거지만 늘지 않나요?**
 규격을 통일하고 트레이로 묶으면 오히려 꺼내고 넣는 동작이 줄어 관리 시간이 짧아집니다. 방수 라벨을 쓰면 통을 붙인 채 씻어도 떨어지지 않아 추가 부담이 크지 않습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [밀폐용기 뚜껑 실종, 본체와 짝 안 잃는 수납법](https://plainpedia.com/tidylab/posts/container-lid-pairing-storage/)
+- [냉동실이 뒤죽박죽, 세워 파일링하는 법](https://plainpedia.com/tidylab/posts/freezer-standing-filing/)
+- [냉장고 정리 체크리스트, 버릴 식품 7가지](https://plainpedia.com/tidylab/posts/fridge-cleanout-checklist/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [소비자를 위한 식품 '소비기한 표시제'를 알아보아요](https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do?menu_no=3120&menu_grp=MENU_NEW01&bbs_no=bbs001&ntctxt_no=1093173) — 식품의약품안전처 식품안전나라

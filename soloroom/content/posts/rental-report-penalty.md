@@ -4,7 +4,7 @@ slug: "rental-report-penalty"
 description: "2026년 전월세 신고제는 계도기간이 끝나 실제 과태료가 부과됩니다. 신고 대상 금액 기준과 바뀐 과태료 3가지, 미신고 시 실제 부과액을 세입자 관점에서 확인 기준으로 정리했습니다."
 summary: "2026년 현재 전월세 신고는 계도기간이 종료돼 실제 과태료가 부과됩니다. 보증금 6천만원 초과 또는 월세 30만원 초과 계약을 30일 안에 신고하지 않으면 과태료 대상이 됩니다."
 date: 2026-12-10T01:51:05+09:00
-lastmod: 2026-08-11
+lastmod: 2026-12-10
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "안전·사기예방"]
@@ -144,6 +144,17 @@ A씨의 계약금액은 1억원 미만이고 지연은 3개월 이하 구간에 
 
 **Q. 계약 기간만 연장하는 갱신도 신고해야 하나요?**
 보증금과 월세 금액에 변동이 없이 기간만 연장하는 갱신계약은 신고 대상에서 제외됩니다. 금액이 조금이라도 바뀌면 신규 계약처럼 30일 안에 신고해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [청년 월세 지원, 2026년 상시 신청 조건 4가지](https://plainpedia.com/soloroom/posts/youth-rent-support-conditions/)
+- [임대인 신분 확인, 대리인 계약 사기 막는 법 3가지](https://plainpedia.com/soloroom/posts/landlord-identity-proxy-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

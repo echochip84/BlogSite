@@ -4,7 +4,7 @@ slug: "basket-material-by-room"
 description: "바구니 소재 비교의 핵심은 취향이 아니라 습도입니다. 플라스틱·스테인리스·라탄·패브릭 네 소재의 방수·통기·하중을 갈라 욕실·주방·거실·세탁실에 무엇을 둘지 기준으로 정리했습니다."
 summary: "물 튀는 욕실·주방에는 플라스틱과 스테인리스, 건조한 거실·침실에는 라탄과 패브릭이 기본 원칙입니다. 소재를 공간의 습도와 맞춰 고르면 곰팡이와 처짐으로 버리는 낭비를 막을 수 있습니다."
 date: 2026-07-29T12:21:05+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-29
 draft: false
 categories: ["수납용품 비교"]
 tags: ["수납용품", "습기관리", "공간활용"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 
 **소재별로 곰팡이가 생기는 습도 기준이 다른가요?**
 곰팡이가 생기는 습도 기준 자체는 소재와 무관합니다. 서울시 실내환경관리시스템 기준으로 상대습도 60% 이상이 오래 유지되면 위험이 커집니다. 차이는 소재가 물을 머금느냐입니다. 라탄·패브릭은 수분을 흡수해 국소 습도를 높이므로 같은 공간에서도 곰팡이가 먼저 생깁니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [소재별 수납함 차이, PP·부직포·스틸 기초](https://plainpedia.com/tidylab/posts/storage-box-material-types/)
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- [수납용품 사기 전, 치수 먼저 재야 하는 이유](https://plainpedia.com/tidylab/posts/storage-size-measure-first/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

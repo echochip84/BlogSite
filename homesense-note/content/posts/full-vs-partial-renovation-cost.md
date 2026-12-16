@@ -168,3 +168,14 @@ disclaimer_type: "none"
 - [민법 제667조·제668조 (하자담보책임)](https://www.law.go.kr/법령/민법) — 국가법령정보센터
 - [소비자분쟁해결기준 (인테리어 하자보수 기간)](https://www.law.go.kr/행정규칙/소비자분쟁해결기준) — 공정거래위원회
 - [인테리어 관련 소비자 피해구제 정보](https://www.data.go.kr/data/15113754/fileData.do) — 한국소비자원
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [인테리어 플랫폼 vs 직접 계약, 수수료로 갈리는 차이](https://plainpedia.com/homesense/posts/platform-vs-direct-interior-contract/)
+- [반셀프 vs 풀시공, 30평 기준 비용 차이](https://plainpedia.com/homesense/posts/semi-diy-vs-full-contractor-cost/)
+- [디자인 사무소 vs 시공 전문 업체, 비용 구조부터 다르다](https://plainpedia.com/homesense/posts/design-office-vs-builder-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

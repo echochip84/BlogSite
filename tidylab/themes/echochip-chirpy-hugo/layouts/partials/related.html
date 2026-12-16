@@ -1,12 +1,12 @@
 {{ $posts := where site.RegularPages "Section" "posts" }}
 {{ $related := site.RegularPages.Related . }}
-{{ if lt (len $related) 3 }}
+{{ if lt (len $related) 6 }}
   {{ $categoryRelated := where $posts "Params.categories" "intersect" .Params.categories }}
   {{ $related = union $related $categoryRelated }}
 {{ end }}
-{{ $related = first 3 (where $related "RelPermalink" "ne" .RelPermalink) }}
+{{ $related = first 6 (where $related "RelPermalink" "ne" .RelPermalink) }}
 {{ if eq (len $related) 0 }}
-  {{ $related = first 3 (where $posts "RelPermalink" "ne" .RelPermalink) }}
+  {{ $related = first 6 (where $posts "RelPermalink" "ne" .RelPermalink) }}
 {{ end }}
 
 {{ if gt (len $related) 0 }}

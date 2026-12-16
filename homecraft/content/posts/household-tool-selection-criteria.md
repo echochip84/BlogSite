@@ -4,7 +4,7 @@ slug: "household-tool-selection-criteria"
 description: "비싼 살림 도구가 좋은 도구라는 통념부터 흔들립니다. 한국소비자원 프라이팬 비교시험에서 1만 원대 제품이 3만 원대와 코팅 내구성이 같았던 데이터, 스테인리스 304와 430의 차이, 소재별 교체주기 대비 실사용 단가를 직접 계산해 초보 살림러가 도구를 고르는 3축 기준을 정리했습니다."
 summary: "좋은 살림 도구를 가르는 기준은 가격표가 아니라 소재 적합성, 용도, 교체주기 대비 단가 세 축입니다. 소비자원 시험에서 가격이 2.9배 차이 나도 코팅 내구성은 갈리지 않았고, 진짜 비용은 사서 오래 쓸수록 낮아지는 회당 단가에서 결정됩니다."
 date: 2026-08-25T12:36:34+09:00
-lastmod: 2026-07-15
+lastmod: 2026-08-25
 draft: false
 categories: ["살림 도구 비교"]
 tags: ["살림도구", "기초살림"]
@@ -193,6 +193,17 @@ disclaimer_type: "none"
 **초보 살림러가 가장 먼저 갖출 도구는 무엇인가요?**
 
 쓰는 빈도가 높은 도구부터 소재를 제대로 갖추시는 편이 효율적입니다. 매일 쓰는 칼·도마·프라이팬은 소재 적합성을 우선하고, 어쩌다 쓰는 특수 도구는 저렴하게 시작해 필요가 확인된 뒤 올리십시오. 처음부터 비싼 풀세트를 갖추기보다 3축 기준으로 하나씩 채우시길 권합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [무선청소기 vs 유선청소기, 평수와 사용 빈도에서 답이 달라지는 조건](https://plainpedia.com/homecraft/posts/cordless-vs-corded-vacuum/)
+- [가전 vs 수동 도구, 가구 구성과 생활 패턴에서 판단이 갈리는 기준](https://plainpedia.com/homecraft/posts/appliance-vs-manual-tool-choice/)
+- [숫돌 vs 샤프너 vs 전동 연마기, 칼 종류별 갈기 도구 선택 기준](https://plainpedia.com/homecraft/posts/knife-sharpening-tools-compared/)
+- [유리·스테인리스·플라스틱 밀폐용기, 용도별 선택 기준](https://plainpedia.com/homecraft/posts/food-container-material-choice/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

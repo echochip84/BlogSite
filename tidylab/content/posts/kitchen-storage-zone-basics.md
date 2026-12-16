@@ -203,3 +203,14 @@ disclaimer_type: "none"
 - [인체 공학이 바꾸는 집의 스탠다드](https://www.lxzin.com/styling/style-trend/detail/7945) — LX Z:IN
 - [싱크대 설치 준비하기 — 주방 표준 치수](https://www.lxzin.com/styling/style-guide/detail/647) — LX Z:IN
 - [주방 수납 전문가가 쓰는 정리법 5단계](https://www.woowarhanclean.com/article/?bmode=view&idx=170236050) — 우아한정리
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냄비·프라이팬 세워 꽂기, 겹쳐 쌓으면 안 되는 이유](https://plainpedia.com/tidylab/posts/pot-pan-vertical-storage/)
+- [냉장고 칸별 배치, 문칸에 두면 안 되는 것](https://plainpedia.com/tidylab/posts/fridge-zone-food-placement/)
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [주방 벽면 수납, 못 안 박고 자리 늘리는 법](https://plainpedia.com/tidylab/posts/kitchen-wall-storage-no-drill/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

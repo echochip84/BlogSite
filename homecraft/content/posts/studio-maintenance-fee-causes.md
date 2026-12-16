@@ -4,7 +4,7 @@ slug: "studio-maintenance-fee-causes"
 description: "원룸 관리비가 갑자기 두 배로 뛰었다면 원인은 실비·안분·정액·설비 네 갈래 중 하나입니다. 급증분을 네 축에 직접 배분해 원인을 가려내고 대응법까지 정리했습니다."
 summary: "관리비 급증은 계절 실비, 공용 안분, 정액 꼼수, 설비 오류 네 원인으로 갈립니다. 어느 축인지부터 가려야 대응이 달라집니다."
 date: 2026-08-11T08:51:17+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["자취 살림 입문"]
 tags: ["생활비용", "자취살림"]
@@ -144,6 +144,17 @@ disclaimer_type: "legal_info"
 먼저 내용증명 등으로 산출 근거를 공식 요청해 기록을 남기고, 조정이 필요하면 주택임대차분쟁조정위원회에 무료로 조정을 신청할 수 있습니다. 개별 사안은 전문가 확인이 필요합니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 월 고정비, 새는 돈 찾는 7개 점검표](https://plainpedia.com/homecraft/posts/fixed-cost-leak-check/)
+- [원룸 계약 전, 놓치면 후회하는 점검 9가지](https://plainpedia.com/homecraft/posts/one-room-lease-inspection-checklist/)
+- [원룸 에어컨, 벽걸이·이동식·창문형 뭐가 맞을까](https://plainpedia.com/homecraft/posts/studio-aircon-type-comparison/)
+- [자취 보증금 안 돌려줄 때, 순서대로 대응 3단계](https://plainpedia.com/homecraft/posts/deposit-return-delay-steps/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

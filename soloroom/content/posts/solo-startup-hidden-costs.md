@@ -4,7 +4,7 @@ slug: "solo-startup-hidden-costs"
 description: "자취 초기비용은 보증금과 월세가 전부가 아닙니다. 중개수수료·이사비·설비·생활용품·예비비까지 항목별 실제 금액과 절약형·표준·여유 총액 시나리오를 직접 계산해 정리했습니다."
 summary: "보증금과 월세를 뺀 자취 초기비용은 크게 다섯 항목입니다. 세 가지 예산 시나리오로 총액을 계산하면 최소 290만 원 안팎이 별도로 필요합니다."
 date: 2026-12-12T02:24:03+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-12
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "생활비·예산"]
@@ -177,6 +177,17 @@ disclaimer_type: "none"
 **Q. 풀옵션 원룸이면 가전을 살 필요가 없나요?**
 
 냉장고·세탁기·에어컨이 있어도 전자레인지·청소기·조리도구·침구·커튼처럼 채워야 할 항목이 남습니다. 옵션 원룸도 생활용품 세팅에 최소 30만 원 안팎은 예상하는 것이 현실적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [처음 자취 준비, 순서 안 지키면 꼬이는 7단계](https://plainpedia.com/soloroom/posts/solo-living-prep-order/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [원룸 월세 vs 전세, 사회초년생 유리한 기준 5가지](https://plainpedia.com/soloroom/posts/wolse-jeonse-compare-guide/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "electricity-progressive-rate-tiers"
 description: "여름마다 전기요금이 갑자기 뛰는 이유는 누진제 3단계 구조에 있습니다. 한전 2026 주택용 요금표를 직접 계산해 구간별 폭탄 지점과 여름철 완화 효과를 그래프로 보여드립니다."
 summary: "전기요금은 사용량이 구간을 넘을 때마다 다음 1kWh의 단가가 뛰는 3단계 누진제입니다. 여름철엔 구간이 넓어지지만 450kWh를 넘으면 완화 효과가 사라집니다."
 date: 2026-10-28T19:49:26+09:00
-lastmod: 2026-08-08
+lastmod: 2026-10-28
 draft: false
 categories: ["기타"]
 tags: ["비용·견적", "가전제품"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 
 **전기요금 전체 청구액은 어떻게 계산되나요?**
 기본요금과 전력량요금을 누진 구간대로 더한 뒤, 기후환경요금과 연료비조정요금을 사용량에 곱해 합칩니다. 그 소계에 부가가치세 10%와 전력산업기반기금이 더해져 최종 청구액이 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [대기전력, 플러그 뽑으면 전기료 얼마 줄까?](https://plainpedia.com/homesense/posts/standby-power-real-saving/)
+- [관리비 갑자기 폭탄? 원인 항목 찾는 법 5단계](https://plainpedia.com/homesense/posts/maintenance-fee-spike-cause/)
+- [트렌드 따라야 세련될까? 유행과 본질 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/interior-trend-vs-timeless/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

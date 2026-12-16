@@ -176,3 +176,14 @@ disclaimer_type: "legal_info"
 이 글 최종 확인일 기준 정보입니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [하자보수 책임 기간, 공정마다 다른 이유 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-by-trade/)
+- [화장실 냄새 역류, 원인별 해결 순서 3단계](https://plainpedia.com/homesense/posts/bathroom-odor-backflow-fix/)
+- [배관 누수 의심될 때, 확인 순서 4단계로 정리](https://plainpedia.com/homesense/posts/pipe-leak-check-4-steps/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

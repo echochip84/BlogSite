@@ -4,7 +4,7 @@ slug: "shower-glass-limescale-citric"
 description: "식초로 닦았는데 자국이 남는 유리문 물때, 원인은 농도와 시간입니다. 물때 상태별 구연산 2%·5%·10% 3단계 기준과 코팅 손상 없이 제거하는 도구·순서를 정리했습니다."
 summary: "유리문 물때는 탄산칼슘 석회 성분이라 산이 충분한 농도와 시간으로 반응해야 녹습니다. 식초 원액 대신 물때 상태에 맞춘 구연산 3단계로 코팅 손상 없이 제거합니다."
 date: 2026-08-03T21:23:43+09:00
-lastmod: 2026-07-15
+lastmod: 2026-08-03
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["기초살림", "세탁관리", "청소루틴"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 **대리석 바닥이 있는 욕실에서도 구연산을 써도 되나요?**
 
 유리문에만 국한해 쓰고 대리석·천연석 바닥이나 벽에는 닿지 않게 해야 합니다. 산성 성분이 천연석의 광택을 영구적으로 손상시킬 수 있으므로, 흘러내린 용액은 즉시 물로 씻어내야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [샤워 후 2분 루틴 체크리스트 6항목, 물때·곰팡이 동시에 막는 습관](https://plainpedia.com/homecraft/posts/shower-drying-routine-check/)
+- [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
+- [욕실 트랩 건조 냄새, 장기 부재 후 하수 냄새 차단 3단계](https://plainpedia.com/homecraft/posts/trap-seal-dry-sewer-odor/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

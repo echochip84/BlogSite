@@ -4,7 +4,7 @@ slug: "organizing-habit-reset-checklist"
 description: "잘 지키던 정리 습관이 무너지기 시작할 때 나타나는 붕괴 신호 8가지와 심각도별 복구 순서를 정리했습니다. 정리 습관 점검 체크리스트로 지금 내 상태가 잠깐의 실수인지 시스템이 무너진 것인지 가려내고, 자책 대신 순서대로 되돌리는 방법을 확인하세요."
 summary: "정리 습관이 무너지는 것은 의지 문제가 아니라 유지 시스템이 새고 있다는 신호입니다. 표면 쌓임부터 구역 포기까지 8가지 신호를 심각도로 나눠 점검하고, 자책을 끊은 뒤 표면·유입·지정석 순으로 복구하면 됩니다."
 date: 2026-08-01T13:24:40+09:00
-lastmod: 2026-07-30
+lastmod: 2026-08-01
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초", "미니멀라이프"]
@@ -179,6 +179,17 @@ disclaimer_type: "none"
 
 **디지털 정리도 같이 무너진 것 같은데 관련이 있나요?**
 네, 물리적 정리 습관이 흔들릴 때 사진·파일·다운로드 폴더도 함께 쌓이는 경우가 많습니다. 둘 다 결정을 미루는 같은 패턴에서 나오기 때문입니다. 우선순위는 매일 쓰는 물리 공간이 먼저이고, 디지털은 주 1회 짧게 잡는 것으로 충분합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

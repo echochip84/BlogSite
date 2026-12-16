@@ -4,7 +4,7 @@ slug: "tidy-by-category-not-room"
 description: "방 하나씩 치우면 왜 늘 제자리로 돌아올까요. 같은 물건이 여러 곳에 흩어져 총량이 안 보이기 때문입니다. 품목별로 모아 한 번에 판단하는 5단계 순서와, 장소별이 오히려 나은 예외까지 근거와 함께 정리했습니다."
 summary: "정리가 매번 실패하는 이유는 의지가 아니라 단위 설정에 있습니다. 장소가 아니라 품목 단위로 물건을 한자리에 모으면 총량이 보이고 판단 속도가 빨라집니다."
 date: 2026-07-21T09:10:46+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-21
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["미니멀라이프", "정리기초"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 **Q. 이 방법은 곤도 마리에 정리법과 같은 건가요?**
 
 핵심 원칙이 같습니다. 곤도 마리에의 정리 규칙 중 네 번째가 "장소가 아니라 품목별로 정리하라"이며, 이 글은 그 원칙의 근거와 국내 생활 여건에 맞춘 적용 방법을 함께 다룹니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [물건이 계속 늘어나는 이유와 유입 막는 4규칙](https://plainpedia.com/tidylab/posts/stop-stuff-piling-up/)
+- [정리가 끝없이 반복되는 집, 총량을 못 줄인 3가지](https://plainpedia.com/tidylab/posts/endless-tidying-reduce-volume/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

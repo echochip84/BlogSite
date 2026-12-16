@@ -4,7 +4,7 @@ slug: "studio-aircon-type-comparison"
 description: "원룸 에어컨 유형 비교로 벽걸이·이동식·창문형의 냉방능력과 전기요금, 소음, 원상복구를 6평 기준 실제 계산으로 따져 내 방에 맞는 한 대를 고르는 기준을 정리했습니다."
 summary: "원룸 냉방은 냉방능력이 아니라 배기 구조·창문 형태·거주 기간으로 갈립니다. 6평 8시간 기준 월 냉방비를 직접 계산해 세 유형을 나란히 비교합니다."
 date: 2026-11-08T13:21:00+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-08
 draft: false
 categories: ["자취 살림 입문"]
 tags: ["살림도구", "자취살림"]
@@ -135,6 +135,17 @@ sources:
 
 **전기요금은 어떤 타입이 가장 적게 나오나요?**
 같은 냉방능력이라면 1등급 인버터 벽걸이·창문형이 가장 유리하고 이동식이 가장 불리합니다. 이동식은 배기 구조상 효율이 낮아 같은 시간을 틀어도 더 오래, 더 세게 돌기 때문입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 관리비 폭탄, 원인 4가지부터 점검하기](https://plainpedia.com/homecraft/posts/studio-maintenance-fee-causes/)
+- [자취 세탁, 소형 세탁기 vs 빨래방 비용 비교](https://plainpedia.com/homecraft/posts/small-washer-vs-laundromat-cost/)
+- [자취 밥, 전기밥솥 vs 즉석밥 한 달 비용 비교](https://plainpedia.com/homecraft/posts/rice-cooker-vs-instant-rice-cost/)
+- [원룸 계약 전, 놓치면 후회하는 점검 9가지](https://plainpedia.com/homecraft/posts/one-room-lease-inspection-checklist/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

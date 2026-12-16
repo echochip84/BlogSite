@@ -4,7 +4,7 @@ slug: "wolse-jeonse-compare-guide"
 description: "원룸을 구하는 사회초년생이 월세와 전세 사이에서 무엇을 고를지, 보증금 마련 여력·기회비용·거주기간·대출조건·전세사기 위험 다섯 가지 기준으로 2년 총비용을 직접 계산해 비교했습니다. 전세가 무조건 이득이라는 통념이 어떤 조건에서 뒤집히는지 실제 숫자로 짚습니다."
 summary: "전세는 대출 이자만 부담하고 보증금을 돌려받으므로 대개 월세보다 2년 실질 주거비가 낮습니다. 다만 보증금 마련 여력·거주기간·전세사기 위험·대출조건에 따라 월세가 더 합리적인 경우가 분명히 존재합니다."
 date: 2026-11-25T04:27:25+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-25
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["자취기초", "생활비·예산"]
@@ -148,6 +148,17 @@ disclaimer_type: "financial_info"
 
 **전세 계약할 때 전세사기 위험은 어떻게 줄이나요?**
 계약 전 등기부등본으로 선순위 근저당과 압류를 확인하고, 선순위 채권과 내 보증금의 합이 시세의 70% 이내인지 계산하는 것이 기본입니다. 여기에 전입신고와 확정일자로 대항력·우선변제권을 갖추고 전세보증금 반환보증에 가입하면 위험을 크게 낮출 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [원룸 vs 오피스텔 vs 고시원, 첫 자취 예산별 선택](https://plainpedia.com/soloroom/posts/oneroom-officetel-gosiwon-cost/)
+- [원룸 가계약금, 계약 취소 때 돌려받는 기준 4가지](https://plainpedia.com/soloroom/posts/studio-reservation-deposit-refund/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

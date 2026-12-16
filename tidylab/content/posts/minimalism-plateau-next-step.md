@@ -4,7 +4,7 @@ slug: "minimalism-plateau-next-step"
 description: "미니멀 정체기는 비울 게 없어서가 아니라 비우기라는 방법 하나로 갈 수 있는 거리를 다 와서 생깁니다. 정체기를 세 유형으로 가려 진단하고, 축을 비우기에서 유입 관리로 옮기는 다음 3단계를 실제 비용 계산과 함께 정리했습니다."
 summary: "더는 못 비우는 정체기는 미니멀라이프의 끝이 아니라 2단계의 입구입니다. 유형 진단·유입 관리·유지 루틴 세 단계로 넘어가는 법을 계산 예시와 함께 보여드립니다."
 date: 2026-12-12T04:46:08+09:00
-lastmod: 2026-11-14
+lastmod: 2026-12-12
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -127,6 +127,17 @@ disclaimer_type: "none"
 
 **배우자나 가족과 성향이 달라 더 못 비울 땐 어떻게 하나요?**
 공용 물건을 비우려 설득하기보다 내 영역부터 끝내고, 집 전체가 아니라 들어오는 물건의 양을 함께 관리하는 선에서 합의하는 편이 현실적입니다. 미니멀라이프의 기준은 개수가 아니라 유입 통제이기 때문입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- [미니멀 라이프 흔한 오해, 다 버리는 게 아니다](https://plainpedia.com/tidylab/posts/minimalism-common-myths/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

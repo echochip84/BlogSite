@@ -4,7 +4,7 @@ slug: "recycling-sort-confusing-items"
 description: "영수증·거울·칫솔·아이스팩처럼 헷갈리는 품목의 재활용 분리배출 기준을 재질·이물질·크기 세 가지 원칙으로 정리하고, 오분류를 스스로 걸러내는 판단법까지 담았습니다."
 summary: "헷갈리는 품목은 재질이 하나인가, 이물질이 묻었는가, 손바닥보다 큰가 세 가지로 갈립니다. 영수증·거울·칫솔·아이스팩 등 7품목의 정확한 배출처를 기준과 함께 정리했습니다."
 date: 2026-07-17T15:13:17+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-17
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "미니멀라이프", "정리기초"]
@@ -166,6 +166,17 @@ disclaimer_type: "none"
 
 **Q. 헷갈릴 때 그냥 재활용함에 넣는 게 낫지 않나요?**
 그 반대입니다. 재활용이 안 되는 품목이 섞이면 선별 라인 전체가 오염돼 멀쩡한 재활용품까지 함께 버려질 수 있습니다. 판단이 서지 않을 때는 종량제봉투에 넣는 쪽이 전체 재활용률에는 더 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [투명페트병 분리배출, 라벨 떼고 버리는 기준](https://plainpedia.com/tidylab/posts/pet-bottle-label-removal/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- [여름 인견 vs 겨울 극세사, 계절 침구 소재 고르는 기준](https://plainpedia.com/tidylab/posts/seasonal-bedding-fabric-choice/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

@@ -4,7 +4,7 @@ slug: "standby-power-real-saving"
 description: "대기전력 절감 효과가 정말 있는지 반신반의하는 분을 위해, 가정 대기전력 비중과 플러그 차단 시 실제 절감액을 공식 실측 데이터로 계산했습니다. 뽑을 가치 있는 가전과 뽑으면 오히려 손해인 가전을 나눠 정리했습니다."
 summary: "대기전력은 가정 전기 사용량의 약 11%로, 방치하면 4인 가구 기준 연 6만원 안팎이 새어 나갑니다. 다만 모뎀·공유기처럼 뽑을 수 없는 기기를 빼면 실제 절감액은 연 3만원대이며, 셋톱박스 한 대가 그 절반을 차지합니다."
 date: 2026-11-18T03:07:04+09:00
-lastmod: 2026-08-25
+lastmod: 2026-11-18
 draft: false
 categories: ["기타"]
 tags: ["가전제품", "비용·견적"]
@@ -158,6 +158,17 @@ disclaimer_type: "none"
 
 **Q. 절전형 멀티탭을 쓰면 전기가 정말 0이 되나요?**
 개별 스위치를 끄면 그 라인의 대기전력은 0W로 완전히 차단됩니다. 다만 멀티탭 자체에 표시등(LED)이 있으면 그 표시등이 미세한 전력을 소비하므로, 스위치를 껐을 때 표시등도 함께 꺼지는 제품인지 확인하는 편이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [트렌드 따라야 세련될까? 유행과 본질 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/interior-trend-vs-timeless/)
+- [새집증후군, 환기 3일이면 진짜 없어질까? 베이크아웃 실제 효과](https://plainpedia.com/homesense/posts/sick-house-syndrome-bakeout/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "design-office-vs-builder-cost"
 description: "인테리어 디자인 사무소와 시공 전문 업체는 값을 매기는 방식 자체가 다릅니다. 설계비 요율과 턴키 마진의 차이, 30평 아파트 총액 비교, 어느 쪽을 골라야 할지 판단 기준까지 정리했습니다."
 summary: "디자인 사무소는 설계·감리 용역에 별도로 값을 매기고, 시공 전문 업체는 시공 도급 안에 디자인을 얹어 팝니다. 이 구조 차이를 알면 같은 공사도 총액과 책임 소재가 어떻게 갈리는지 보입니다."
 date: 2026-07-21T08:53:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["업체 견적"]
 tags: ["시공업체"]
@@ -166,6 +166,17 @@ disclaimer_type: "legal_info"
 **30평 아파트 리모델링에도 디자인 사무소가 필요한가요?**
 
 표준 리모델링이고 예산이 빠듯하다면 시공 전문 업체의 턴키가 합리적입니다. 반면 벽을 트는 구조 변경, 맞춤 가구, 특수 조명처럼 설계 난이도가 높다면 디자인 사무소를 검토할 값어치가 있습니다. 공사의 복잡도가 기준입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [반셀프 vs 풀시공, 30평 기준 비용 차이](https://plainpedia.com/homesense/posts/semi-diy-vs-full-contractor-cost/)
+- [인테리어 업체 vs 개인 시공팀, 30평 넘으면 답이 갈린다](https://plainpedia.com/homesense/posts/interior-company-vs-private-team-30pyeong/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

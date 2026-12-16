@@ -9,6 +9,7 @@
   {{ if eq .Data.Plural "tags" }}{{ $exclude = true }}{{ end }}
 {{ end }}
 {{ if eq .Type "archives" }}{{ $exclude = true }}{{ end }}
+{{ if .Params.noindex }}{{ $exclude = true }}{{ end }}
 {{ if not $exclude }}
   {{ $modified := .Lastmod }}
   {{ if lt $modified .Date }}{{ $modified = .Date }}{{ end }}

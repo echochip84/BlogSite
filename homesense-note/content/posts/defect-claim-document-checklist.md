@@ -4,7 +4,7 @@ slug: "defect-claim-document-checklist"
 description: "하자보수 청구 서류는 사진 몇 장이 전부가 아닙니다. 구두 요청으로 8개월을 허비한 입주자의 실제 준비 과정을 따라가며, 담보기간 역산부터 내용증명·교섭경위서·하자심사 신청서까지 서류 5종을 짚습니다."
 summary: "하자보수 청구는 구두로 아무리 요청해도 법적으로 인정되지 않습니다. 사진·하자내역서·내용증명·교섭경위서·비용 산출명세서 5종을 갖춰야 청구가 유효하며, 인도일 기준 담보기간 안에 서면으로 남겨야 합니다."
 date: 2026-08-04T08:39:59+09:00
-lastmod: 2026-07-24
+lastmod: 2026-08-04
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "인테리어기초", "정부지원"]
@@ -162,6 +162,17 @@ disclaimer_type: "legal_info"
 **사진은 어떻게 찍어야 증거로 인정되나요?**
 
 위치를 알 수 있는 전경 사진과 하자를 확대한 근접 사진을 함께 남기고, 촬영 날짜가 기록되게 찍는 것이 좋습니다. 부위별·공종별로 어디가 어떤 하자인지 하자내역서와 번호를 맞춰두면 심사에서 특정이 쉬워집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [결로 원인 3가지, 근본적으로 해결하는 법](https://plainpedia.com/homesense/posts/condensation-causes-root-solution/)
+- [누수 신고 전, 확인할 체크리스트 5가지](https://plainpedia.com/homesense/posts/leak-report-checklist/)
+- [결로·곰팡이 예방, 겨울 전 확인할 5가지](https://plainpedia.com/homesense/posts/condensation-mold-prevention-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

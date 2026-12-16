@@ -4,7 +4,7 @@ slug: "30-day-tidy-habit-challenge"
 description: "30일 정리 습관 챌린지를 하루 10분, 한 칸씩 설계하는 법을 다룹니다. 주차별 커리큘럼과 한 사람의 30일 기록, 놓친 날 규칙까지 따라 하면 정리가 의지가 아니라 시스템으로 남습니다."
 summary: "하루 한 칸씩 30일을 반복하면 정리는 의지가 아니라 시스템이 됩니다. 주차별 커리큘럼과 실제 30일 기록, 중간에 빠진 날을 처리하는 규칙을 그대로 따라 하면 됩니다."
 date: 2026-11-21T03:07:32+09:00
-lastmod: 2026-10-28
+lastmod: 2026-11-21
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -144,6 +144,17 @@ disclaimer_type: "none"
 
 **몰아서 하는 대청소는 아예 하면 안 되나요?**
 대청소 자체가 나쁜 것은 아닙니다. 문제는 대청소만으로 유지하려 할 때 몇 주 뒤 원상태로 돌아가는 되돌림입니다. 큰 정리는 출발점으로 한 번 쓰되, 그 상태를 지키는 일은 매일의 작은 반복에 맡기는 것이 유지에 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [하루 5분 정리 루틴, 부담 없이 시작하는 법](https://plainpedia.com/tidylab/posts/five-minute-tidy-routine/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

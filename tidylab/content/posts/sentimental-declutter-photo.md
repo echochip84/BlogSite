@@ -4,7 +4,7 @@ slug: "sentimental-declutter-photo"
 description: "추억 물건 정리가 어려운 심리적 이유부터, 사진으로 기억을 대체하고 대표품 한 점만 남기는 선별 기준까지 연구 근거로 정리했습니다. 셀프스토리지 비용과 기부 세액공제 활용법도 함께 확인해 보세요."
 summary: "추억은 물건이 아니라 기억에 저장됩니다. 사진으로 기억을 보존하면 처분 저항이 줄어든다는 연구를 근거로, 무엇을 찍고 무엇을 실물로 남길지 판단 기준을 제시합니다."
 date: 2026-07-21T08:54:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -137,6 +137,17 @@ disclaimer_type: "none"
 **사진 파일이 사라질까 봐 실물을 못 버리겠어요.**
 
 저장 장치 한 곳에만 두면 유실 위험이 있으므로, 원본과 복사본을 서로 다른 매체와 클라우드에 나눠 두는 방식이 안전합니다. 파일 소실 위험은 백업 습관으로 관리할 수 있는 문제이며, 물건이 물리적 공간을 계속 차지하는 비용과는 별개의 사안입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

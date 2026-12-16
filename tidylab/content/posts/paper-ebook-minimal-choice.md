@@ -4,7 +4,7 @@ slug: "paper-ebook-minimal-choice"
 description: "쌓이는 책을 전자책으로 바꿀지 고민하는 애서가를 위해 종이책과 전자책의 비용·공간·이해도 차이를 실제 수치와 연구로 비교하고, 깊이 읽을 책과 가볍게 읽을 책을 나눠 선택하는 혼합 전략과 책 처분 방법까지 정리했습니다."
 summary: "애서가에게 정답은 전부 전자책도 전부 종이책도 아니며, 책을 읽는 방식으로 나눠 깊이 읽을 책만 종이로 남기는 혼합 전략이 미니멀과 독서 질을 함께 지킵니다. 비용·공간·이해도를 기준으로 전환할 책과 남길 책을 가르는 방법을 수치로 정리했습니다."
 date: 2026-12-13T02:21:35+09:00
-lastmod: 2026-11-15
+lastmod: 2026-12-13
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -173,6 +173,17 @@ disclaimer_type: "none"
 
 **책을 몇 권까지 남기는 게 적당한가요?**
 절대 기준은 없습니다. 핵심은 숫자가 아니라 책장에 손이 닿고 다시 읽을 책만 남기는 것입니다. 새 책이 한 권 들어오면 한 권을 내보내는 원인원아웃 규칙을 두면 총량이 무한정 늘지 않습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [미니멀 vs 맥시멀, 나에게 맞는 삶은](https://plainpedia.com/tidylab/posts/minimalist-maximalist-fit/)
+- [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
+- [곤마리 정리법 vs 미니멀리즘, 무엇이 다를까](https://plainpedia.com/tidylab/posts/konmari-vs-minimalism/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

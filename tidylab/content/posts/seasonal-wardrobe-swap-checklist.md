@@ -4,7 +4,7 @@ slug: "seasonal-wardrobe-swap-checklist"
 description: "환절기 옷 교체를 통째로 바꾸다 매번 헤매셨나요? 기온 트리거로 시점을 잡고 7단계 순서로 넣고 빼는 법, 간절기 옷 상시존 원칙과 보관 실패 비용까지 정리했습니다."
 summary: "환절기 옷 교체의 핵심은 옷장을 통째로 비우는 것이 아니라 기온 트리거로 시점을 잡고 7단계 순서를 지키는 것입니다. 간절기 옷은 교체 대상에서 빼고, 보관 전 세탁으로 손실을 막는 것이 실패를 줄이는 기준입니다."
 date: 2026-08-01T15:39:11+09:00
-lastmod: 2026-07-21
+lastmod: 2026-08-01
 draft: false
 categories: ["옷장 정리실"]
 tags: ["정리기초", "옷장정리"]
@@ -136,6 +136,17 @@ disclaimer_type: "none"
 
 **안 입는 옷은 어떤 기준으로 버리면 되나요?**
 1년 동안 한 번도 손이 가지 않은 옷, 사이즈나 길이가 맞지 않아 불편한 옷, 얼룩이나 보풀이 심한 옷이 우선 대상입니다. 교체 시점은 모든 옷을 손에 쥐어 보는 유일한 순간이라 비움 판단을 함께 내리기에 가장 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [압축팩 vs 수납상자, 계절옷 보관 비교](https://plainpedia.com/tidylab/posts/seasonal-clothes-storage-compare/)
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [옷이 많아도 입을 게 없는 이유와 해결법](https://plainpedia.com/tidylab/posts/closet-full-nothing-to-wear/)
+- [옷장 습기·곰팡이, 장마철 옷 지키는 법](https://plainpedia.com/tidylab/posts/monsoon-closet-mold-prevention/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

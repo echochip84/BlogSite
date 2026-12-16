@@ -4,7 +4,7 @@ slug: "small-kids-room-zone-layout"
 description: "좁은 아이방에 놀이·학습·수면을 다 넣어야 한다면 바닥 삼등분이 아니라 수직·시간 배치가 답입니다. 이층·수납침대 안전기준과 6㎡ 방 배치 비용까지 정리했습니다."
 summary: "좁은 아이방은 세 기능을 바닥에 나란히 나누면 전부 좁아집니다. 수면을 위로 올리고 벽을 세 번째 바닥으로 쓰면 같은 면적이 두 배로 넓어집니다."
 date: 2026-07-17T15:20:46+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-17
 draft: false
 categories: ["아이방 정리법"]
 tags: ["공간활용", "아이방정리"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 **세 구역을 다 나누기엔 방이 너무 작을 때는 어떻게 하나요?**
 
 놀이 구역은 별도 면적을 주지 말고 학습 구역과 시간대로 겹쳐 쓰면 됩니다. 낮에는 러그를 펴 놀이터로, 저녁에는 러그를 걷고 책상을 쓰는 식으로 같은 바닥을 두 번 활용하는 것이 좁은 방의 기본 원칙입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [연령별 아이방 정리, 3살과 7살이 다른 이유](https://plainpedia.com/tidylab/posts/kids-room-organizing-by-age/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

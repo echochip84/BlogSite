@@ -4,7 +4,7 @@ slug: "solo-living-prep-order"
 description: "생애 첫 자취 준비, 마음에 드는 방부터 보러 다니면 예산이 꼬이고 보증금·초기 비용에서 손해가 납니다. 예산 역산부터 방 고르기, 계약 특약, 전입신고·확정일자, 입주 세팅, 첫 달 생활비까지 순서대로 짚는 7단계 자취 준비 순서 안내입니다."
 summary: "자취 준비는 방을 먼저 고르는 게 아니라 예산 역산으로 시작해 계약·전입신고·확정일자까지 순서를 지켜야 보증금이 안전합니다. 이 순서를 건너뛰면 위험 매물에 밀리거나 우선변제권을 놓쳐 돈으로 되돌아옵니다."
 date: 2026-11-24T03:40:14+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-24
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["자취기초", "방구하기·이사", "생활비·예산"]
@@ -208,6 +208,17 @@ disclaimer_type: "legal_info"
 보증금을 뺀 실제 현금은 중개보수·이사비·가전·생활용품·첫 달 월세·공과금 예치를 합쳐 원룸 기준 대략 210만~250만 원입니다. 여기에 보증금이 별도로 목돈으로 필요하므로, 예산은 이 둘을 합쳐 계산해야 입주 직후 돈이 마르지 않습니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 초기비용, 보증금 말고 더 드는 5가지 항목](https://plainpedia.com/soloroom/posts/solo-startup-hidden-costs/)
+- [원룸 vs 오피스텔 vs 고시원, 첫 자취 예산별 선택](https://plainpedia.com/soloroom/posts/oneroom-officetel-gosiwon-cost/)
+- [원룸 계약 전 확인 체크리스트, 사기 막는 8가지](https://plainpedia.com/soloroom/posts/rental-contract-checklist/)
+- [전입신고·확정일자 차이, 이 순서 3단계면 안전](https://plainpedia.com/soloroom/posts/move-in-report-fixed-date-order/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

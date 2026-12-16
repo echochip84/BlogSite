@@ -142,3 +142,14 @@ T씨가 계약 해지를 요구하자 업체는 "이미 자재를 발주했다"�
 - 인테리어시 보통 계약금 몇프로 지급하나요? — 숨고
 - 인테리어 계약서 작성 시 주의할 점 — 토스피드
 - [인테리어] 안전한 공사비 지급방법 — 덴탈아리랑
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [공사 지연돼도 어쩔 수 없을까? 위약금 청구 기준 정리](https://plainpedia.com/homesense/posts/construction-delay-penalty-claim/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

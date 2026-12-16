@@ -4,7 +4,7 @@ slug: "unclog-toilet-without-overflow"
 description: "변기 막힘 뚫는 방법을 물이 넘치지 않게 하는 순서 중심으로 정리했습니다. 트랩·사이펀 구조 원리부터 압축기와 뚫어뻥 사용법, 셀프로 될 때와 업체를 불러야 할 때의 판단 기준, 한국소비자원이 밝힌 하수도 서비스 추가비용 피해 통계까지 한 번에 확인하세요."
 summary: "변기가 막혀 물이 차오를 때는 먼저 물 내림을 멈추고 수위부터 낮춘 뒤, 압축기를 밀착해 당기는 힘으로 뚫는 것이 넘침을 막는 핵심입니다. 고형물이 걸렸거나 여러 번 반복해도 그대로면 무리하지 말고 방문 견적으로 업체를 부르는 편이 안전합니다."
 date: 2026-11-26T01:26:09+09:00
-lastmod: 2026-08-08
+lastmod: 2026-11-26
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["기초살림", "청소루틴"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 
 **물티슈는 변기에 버려도 되나요?**
 권하지 않습니다. 물에 녹는다고 표기된 제품도 일반 휴지처럼 빠르게 풀리지 않아 트랩과 하수관에 걸리기 쉽습니다. 막힘의 반복 원인이 되므로 휴지통에 버리는 습관이 가장 확실한 예방입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [변기 물탱크 세균·분홍때, 뚜껑 열어본 적 없다면 확인할 3가지](https://plainpedia.com/homecraft/posts/toilet-tank-pink-stain-serratia/)
+- [욕실 실리콘 셀프 재시공, 순서에서 실패하는 원인 4가지](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-mistakes/)
+- [욕실 환풍기 소음, 먼지 축적이 원인일 때 셀프 청소 순서](https://plainpedia.com/homecraft/posts/bathroom-fan-noise-dust-cleaning/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

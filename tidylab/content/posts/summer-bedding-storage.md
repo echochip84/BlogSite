@@ -4,7 +4,7 @@ slug: "summer-bedding-storage"
 description: "여름 냉감패드와 홑이불을 겨울 전에 보관하는 법을 소재별로 정리했습니다. 압축해도 되는 침구와 안 되는 침구를 가르는 기준, 곰팡이를 막는 습도 숫자, 옷장 3층 배치와 제습제 용량까지 실전으로 다룹니다."
 summary: "냉감패드는 소재 때문에 함부로 압축하면 기능이 상합니다. 보관의 성패는 결국 습도 60% 싸움이며, 침구별로 압축 여부부터 갈라야 합니다."
 date: 2026-11-29T05:55:43+09:00
-lastmod: 2026-11-02
+lastmod: 2026-11-29
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "공간활용", "습기관리"]
@@ -143,6 +143,17 @@ disclaimer_type: "none"
 
 **Q. 압축팩에 넣은 여름 이불은 얼마나 오래 둬도 괜찮나요?**
 솜이불·차렵이불은 보통 반년 안팎까지는 큰 문제 없이 보관할 수 있습니다. 다만 구스·덕다운은 장기 압축 시 복원력이 떨어지므로 압축 보관 자체를 피하는 편이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [제습기·가습기 비수기 보관, 곰팡이 냄새 막는 관리](https://plainpedia.com/tidylab/posts/dehumidifier-humidifier-storage-care/)
+- [여름 인견 vs 겨울 극세사, 계절 침구 소재 고르는 기준](https://plainpedia.com/tidylab/posts/seasonal-bedding-fabric-choice/)
+- [겨울 이불·패딩 보관, 부피 줄여 넣는 법](https://plainpedia.com/tidylab/posts/down-bedding-storage-compression/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "kids-bookshelf-front-vs-standard"
 description: "아이 책장을 새로 살 때 전면 책장과 일반 책장 중 무엇을 고를지 노출 방식·수납량·가격·안전까지 5가지 기준으로 비교했습니다. 아이 나이와 책 권수에 따라 갈리는 선택 기준과 권당 단가를 직접 계산한 사례를 함께 담았습니다."
 summary: "전면 책장은 표지 노출로 읽기를 유도하고, 일반 책장은 같은 값에 훨씬 많은 책을 수납합니다. 아이가 어리고 스스로 책을 안 꺼낸다면 전면, 책이 많고 공간이 좁다면 일반이 유리합니다."
 date: 2026-07-29T09:51:20+09:00
-lastmod: 2026-07-24
+lastmod: 2026-07-29
 draft: false
 categories: ["아이방 정리법"]
 tags: ["수납용품", "아이방정리", "공간활용"]
@@ -168,6 +168,17 @@ disclaimer_type: "none"
 **중고로 사도 괜찮을까요?**
 
 구조가 단순한 책장은 중고 활용이 합리적입니다. 다만 벽 고정 부품이 빠져 있는 경우가 많으니 고정장치 유무를 확인하고, 없으면 별도 앵글 브래킷으로 보완하시길 권합니다. 마감재가 벗겨졌거나 선반이 처진 제품은 하중을 못 버티므로 피하는 편이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [그림책·전집 넘치는 방, 아이 책장 정리법](https://plainpedia.com/tidylab/posts/kids-bookshelf-rotation/)
+- [장난감 수납, 바구니 vs 서랍 뭐가 맞을까](https://plainpedia.com/tidylab/posts/toy-basket-vs-drawer/)
+- [장난감 사기 vs 빌리기, 총량 관리엔 뭐가 나을까](https://plainpedia.com/tidylab/posts/toy-buy-vs-rent/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

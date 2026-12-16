@@ -4,7 +4,7 @@ slug: "interior-dispute-refund-standards"
 description: "인테리어 하자·부실시공 분쟁에서 소송 없이 환급·배상받는 공적 기준을 정리했습니다. 소비자분쟁해결기준의 하자보수·지체상금·계약해제·분쟁조정 네 가지 축과 3,500만 원 리모델링의 실제 환급 계산까지, 발주자가 상담 전에 확인할 것을 담았습니다."
 summary: "인테리어 분쟁은 소송만이 답이 아니며, 공정거래위원회 소비자분쟁해결기준과 한국소비자원 분쟁조정으로 하자보수·지체상금·환급을 청구할 수 있습니다. 조정이 성립하면 재판상 화해와 같은 효력이 생겨 소송 없이도 강제집행이 가능합니다."
 date: 2026-11-13T13:32:20+09:00
-lastmod: 2026-08-13
+lastmod: 2026-11-13
 draft: false
 categories: ["업체 견적"]
 tags: ["계약·분쟁", "비용·견적", "정부지원"]
@@ -157,6 +157,17 @@ disclaimer_type: "legal_info"
 **Q. 조정 결과를 업체가 안 지키면 어떻게 하나요?**
 
 조정이 성립하면 그 내용은 재판상 화해와 같은 효력을 가집니다. 업체가 이행하지 않으면 법원에서 집행문을 받아 강제집행을 신청할 수 있어, 별도의 본안 소송 없이도 배상을 강제할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [공사 지연돼도 어쩔 수 없을까? 위약금 청구 기준 정리](https://plainpedia.com/homesense/posts/construction-delay-penalty-claim/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

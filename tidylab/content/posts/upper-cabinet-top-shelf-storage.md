@@ -4,7 +4,7 @@ slug: "upper-cabinet-top-shelf-storage"
 description: "상부장 높은 곳 수납이 매번 실패하는 이유는 게으름이 아니라 인체치수에 있습니다. 한국 성인 평균 신장과 표준 상부장 높이를 직접 비교해, 맨 위 칸에 무엇을 올릴지 판단하는 기준과 손잡이 바구니·발판·승강식 하드웨어의 비용까지 짚었습니다."
 summary: "상부장 맨 위 칸은 한국 성인 평균 신장으로도 팔을 최대한 뻗어야 손끝이 겨우 닿는 높이라 매일 쓰는 물건 자리로는 맞지 않습니다. 연 몇 회만 쓰는 가볍고 안 깨지는 물건만 손잡이 바구니에 담아 통째로 올렸다 내리는 방식이 가장 안전합니다."
 date: 2026-07-26T09:30:04+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-26
 draft: false
 categories: ["주방 수납법"]
 tags: ["공간활용", "주방정리", "수납용품"]
@@ -159,6 +159,17 @@ disclaimer_type: "none"
 
 **Q. 승강식 풀다운 하드웨어는 설치할 만한가요?**
 주방을 리모델링하거나 상부장을 새로 짜는 상황이라면 검토할 가치가 있습니다. 선반 전체가 손 높이까지 내려오므로 접근성은 가장 좋지만, 하드웨어값에 목공·설치 비용이 더해져 손잡이 바구니보다 비용이 훨씬 큽니다. 기존 상부장만 개선하려는 경우라면 손잡이 바구니가 비용 대비 효율이 높습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [싱크대 하부 수납, 배관 피해 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/sink-under-storage-moisture-free/)
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [주방 골든존 배치, 매일 쓰는 것부터 손닿는 높이로](https://plainpedia.com/tidylab/posts/kitchen-golden-zone-layout/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

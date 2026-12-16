@@ -4,7 +4,7 @@ slug: "interior-contract-pressure"
 description: "상담 자리에서 오늘만 할인이라는 말에 서둘러 계약하면 정말 이득일까요. 즉시 계약 할인의 실제 구조와 비교·숙려의 원칙, 가계약금 요구 대응까지 근거와 함께 짚습니다."
 summary: "즉시 계약 할인은 소비자 이득처럼 보이지만 비교·검증 시간을 뺏는 영업 기법에 가깝습니다. 압박 자리에서 판단을 지키는 3가지 대응을 근거와 함께 정리했습니다."
 date: 2026-11-04T09:22:47+09:00
-lastmod: 2026-08-18
+lastmod: 2026-11-04
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "시공업체"]
@@ -127,6 +127,17 @@ disclaimer_type: "legal_info"
 최소 2곳, 가능하면 3곳을 권합니다. 한 곳만 보면 그 금액이 비싼지 싼지 판단할 기준 자체가 없습니다. 견적서는 같은 공사 범위·자재 등급으로 맞춰 비교해야 의미가 있고, 이 비교 과정을 압박으로 건너뛰게 만드는 것이 즉시 할인의 핵심 기능입니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 계약 해지, 계약금 다 날릴까? 환불 기준 3가지](https://plainpedia.com/homesense/posts/interior-contract-cancellation-refund/)
+- [인테리어 A/S 기간, 계약 전 확인할 보증 범위 3가지](https://plainpedia.com/homesense/posts/interior-as-warranty-basics/)
+- [인테리어 구두 계약, 계약서 없으면 커지는 분쟁 3가지](https://plainpedia.com/homesense/posts/interior-no-contract-disputes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

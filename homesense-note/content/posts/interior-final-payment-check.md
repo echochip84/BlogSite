@@ -4,7 +4,7 @@ slug: "interior-final-payment-check"
 description: "인테리어 준공 정산 체크리스트를 잔금 지급 전에 정리했습니다. 계약 대조·하자 검수·추가비 정산·보증 서면화·유보액·서류 수령까지 6가지를 법 기준과 30평 계산 사례로 짚습니다."
 summary: "잔금은 하자를 바로잡을 유일한 협상 카드입니다. 계약 대조와 하자 검수를 끝내고 유보액을 정한 뒤에 치러야 손해를 막습니다."
 date: 2026-07-31T08:36:23+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-31
 draft: false
 categories: ["업체 견적"]
 tags: ["계약·분쟁", "하자보수", "비용·견적"]
@@ -142,6 +142,17 @@ sources:
 
 **Q. 추가공사비를 준공 정산 때 한꺼번에 청구받았는데 다 줘야 하나요?**
 서면 합의 없이 진행된 추가공사비는 그대로 인정하기 어렵습니다. 계약서에 "추가 공사는 서면 합의 후 진행" 조항이 있다면, 서면 근거가 없는 청구는 정산 전에 근거 자료를 요구해 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [인테리어 견적서, 받자마자 확인할 5가지](https://plainpedia.com/homesense/posts/interior-estimate-checklist/)
+- [인테리어 업체 검증, 계약 전 확인할 5가지](https://plainpedia.com/homesense/posts/verify-interior-contractor/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

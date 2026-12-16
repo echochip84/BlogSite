@@ -4,7 +4,7 @@ slug: "solo-woman-home-security"
 description: "여성 1인가구 방범은 값비싼 CCTV가 아니라 택배·문패·SNS로 새는 거주 정보 차단부터 시작해야 우선순위가 맞습니다. 현관·창문 잠금, 방문자 대응, 안심이 앱, 안심홈세트 무료 지원까지 비용과 함께 7가지를 정리했습니다."
 summary: "여성 1인가구 방범의 1순위는 CCTV 설치가 아니라 거주지가 어디인지 새어 나가는 정보를 막는 일입니다. 정보 차단·물리적 잠금·방문자 확인·공공 지원 순으로 접근하면 대부분 무료이거나 몇 만원으로 해결됩니다."
 date: 2026-11-29T01:30:43+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-29
 draft: false
 categories: ["원룸 안전 점검"]
 tags: ["자취기초", "안전·사기예방"]
@@ -172,6 +172,17 @@ SNS는 스스로 여는 정보 창구입니다. 개인정보 포털과 인터넷
 **혼자 사는 것을 티 내지 않으려면 어떻게 해야 하나요?**
 
 현관에 남성 신발이나 큰 사이즈 우산을 함께 두고, 택배 수령인은 실명 대신 이니셜이나 남성 이름으로 등록하는 방법이 있습니다. SNS에 실시간 위치·귀가 시간·집 내부가 드러나는 사진을 올리지 않는 것도 같은 맥락의 정보 차단입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [혼자 사는 집 안전, 입주 첫날 점검할 9가지](https://plainpedia.com/soloroom/posts/solo-home-safety-move-in-check/)
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [좁은 원룸 넓어 보이는 법, 6평을 12평처럼 쓰기](https://plainpedia.com/soloroom/posts/small-studio-look-bigger/)
+- [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

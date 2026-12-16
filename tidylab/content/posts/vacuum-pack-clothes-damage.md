@@ -154,3 +154,14 @@ disclaimer_type: "none"
 
 이 글의 최종 확인일 기준 정보입니다.
 - [IDFB Testing Regulations (다운·페더 압축·회복 시험 규정)](https://www.nichiukyo.org/wp-content/uploads/2024/07/IDFB_Testing_Regulations_v202306.pdf) — International Down and Feather Bureau
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- [수납용품 사기 전, 치수 먼저 재야 하는 이유](https://plainpedia.com/tidylab/posts/storage-size-measure-first/)
+- [소재별 수납함 차이, PP·부직포·스틸 기초](https://plainpedia.com/tidylab/posts/storage-box-material-types/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

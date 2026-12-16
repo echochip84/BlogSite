@@ -4,7 +4,7 @@ slug: "small-deposit-priority-refund"
 description: "집이 경매로 넘어가도 소액임차인 최우선변제로 보증금 일부를 지킬 수 있습니다. 지역별 기준 금액과 대항요건·배당요구, 낙찰가 2분의 1 한도까지 세입자가 놓치기 쉬운 조건을 확인일 기준으로 정리했습니다."
 summary: "소액임차인 최우선변제는 보증금이 지역별 기준액 이하일 때 근저당권자보다 먼저 일정액을 돌려받는 제도입니다. 다만 대항요건과 배당요구를 갖춰야 하고, 실제 수령액은 낙찰가의 절반을 넘지 못합니다."
 date: 2026-11-23T04:11:47+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-23
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["방구하기·이사", "안전·사기예방"]
@@ -153,3 +153,14 @@ disclaimer_type: "legal_info"
 - [주택임대차 > 보증금의 회수 > 배당요구](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=629&ccfNo=5&cciNo=2&cnpClsNo=5) — 찾기쉬운 생활법령정보
 - [주택임대차보호법 시행령 제10조·제11조](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=130113) — 국가법령정보센터
 - [전세보증금반환보증 상품개요](https://www.khug.or.kr/hug/web/ig/dr/igdr000001.jsp) — 주택도시보증공사
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [자취 초기비용, 보증금 말고 더 드는 5가지 항목](https://plainpedia.com/soloroom/posts/solo-startup-hidden-costs/)
+- [청년 월세 지원, 2026년 상시 신청 조건 4가지](https://plainpedia.com/soloroom/posts/youth-rent-support-conditions/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->

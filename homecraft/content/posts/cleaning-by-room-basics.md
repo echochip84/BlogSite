@@ -4,7 +4,7 @@ slug: "cleaning-by-room-basics"
 description: "주방·욕실·거실은 지배하는 오염과 표면 재질이 서로 달라 같은 세제로 닦으면 효율이 떨어지거나 재질이 상합니다. 공간별 청소법 입문으로 오염과 세제의 pH를 짝지어 세제 3종으로 온 집을 관리하는 기준을 정리했습니다."
 summary: "청소는 때를 미는 힘이 아니라 오염과 세제의 화학 반응입니다. 주방은 알칼리, 욕실은 산성, 거실은 중성이라는 방향만 잡으면 세제 3종으로 대부분의 집안 청소가 해결됩니다."
 date: 2026-08-07T11:49:30+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-07
 draft: false
 categories: ["청소 노하우"]
 tags: ["기초살림", "청소루틴"]
@@ -189,6 +189,18 @@ disclaimer_type: "none"
 **대리석 욕실인데 구연산을 써도 되나요?**
 
 권하지 않습니다. 대리석·천연석은 탄산칼슘이 주성분이라 산성 세제와 만나면 표면이 부식되어 얼룩처럼 흐려집니다. 천연석 구간은 산성 대신 전용 중성 세제로 관리하고, 물때는 물기를 그때그때 닦아 애초에 쌓이지 않게 하는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가스레인지 기름때, 묵은 정도에 따라 달라지는 세제와 순서 3단계](https://plainpedia.com/homecraft/posts/gas-stove-grease-by-age/)
+- [욕실 물때, 흰색·분홍·검정 색깔별로 세제와 대응법이 다르다](https://plainpedia.com/homecraft/posts/bathroom-stain-by-color/)
+- [바닥 재질별 청소법, 원목·타일·대리석에 쓰면 안 되는 세제가 다르다](https://plainpedia.com/homecraft/posts/floor-cleaning-by-material/)
+- [타일 줄눈 곰팡이, 락스로 안 빠질 때 시도할 3가지 단계별 방법](https://plainpedia.com/homecraft/posts/tile-grout-mold-removal-steps/)
+- [입주 전 셀프 청소, 업체 안 부를 때 확인할 포인트 10가지](https://plainpedia.com/homecraft/posts/move-in-self-cleaning-checklist/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "green-building-material-cert-changes"
 description: "건축자재 친환경 인증 기준 변경을 부처 개편·환경표지 고시 개정·법정 방출기준 확대 3가지로 정리하고, 의무와 자발적 인증을 구분해 현장에서 등급을 확인하는 법까지 짚습니다."
 summary: "건축자재 친환경 인증은 법정 방출기준·환경표지·HB마크 세 갈래이며, 최근 바뀐 것은 소관 부처명·환경표지 고시·법정 대상자재입니다. 마크 유무보다 등급과 의무 여부를 구분하는 것이 핵심입니다."
 date: 2026-07-30T12:34:08+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-30
 draft: false
 categories: ["최신 정보"]
 tags: ["자재선택", "정부지원"]
@@ -170,6 +170,17 @@ disclaimer_type: "none"
 **시험성적서는 얼마나 믿을 수 있고 유효기간은 어떻게 확인하나요?**
 
 방출량 시험성적서는 공인시험기관이 챔버법으로 측정한 결과라 신뢰도가 높지만, 발급 시점과 대상 제품의 로트가 실제 납품 자재와 같은지 확인해야 합니다. 환경표지 인증도 유효기간이 있어 만료 90일 전 연장 신청이 필요하므로, 자재 카탈로그의 인증번호가 현재도 유효한지 조회해 보는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [하자보수보증 법령, 최근 바뀐 핵심 3가지](https://plainpedia.com/homesense/posts/defect-warranty-law-changes/)
+- [집수리 정부 정책, 최근 바뀐 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-policy-changes/)
+- [장기수선충당금, 활용 가능한 기준 3가지](https://plainpedia.com/homesense/posts/repair-reserve-fund-use/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

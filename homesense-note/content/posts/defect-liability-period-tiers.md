@@ -4,7 +4,7 @@ slug: "defect-liability-period-tiers"
 description: "중대하자 일반하자 구분이 헷갈려 보수 청구 시점을 놓치는 입주자를 위해, 담보책임기간이 2년·3년·5년·10년으로 갈리는 세 가지 기준을 공식 법령과 하자 통계로 정리했습니다."
 summary: "모든 하자의 보수 책임기간은 10년이 아닙니다. 부위·공종·기산일 세 가지 기준으로 2년에서 10년까지 갈리며, 우리 집 하자가 몇 년짜리인지 스스로 판별하는 법을 다룹니다."
 date: 2026-12-04T05:16:43+09:00
-lastmod: 2026-11-12
+lastmod: 2026-12-04
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "계약·분쟁"]
@@ -166,6 +166,17 @@ B씨가 지금 해야 할 판단은 분명합니다. 5년일 가능성을 전제
 공동주택관리법상 하자보수 의무는 기간 내 발생한 하자에 한합니다. 다만 기간이 지났더라도 민법상 하자담보책임이나 불법행위 손해배상으로 다툴 여지가 남는 경우가 있어, 사안별로 전문가 확인이 필요합니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [난방배관 누수, 바닥이 축축해지기 전 징후 4가지](https://plainpedia.com/homesense/posts/heating-pipe-leak-signs/)
+- [하자보수 지연될 때, 지체상금 청구하는 절차 3단계](https://plainpedia.com/homesense/posts/defect-repair-delay-claim/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

@@ -4,7 +4,7 @@ slug: "freebie-clutter-trap"
 description: "공짜 사은품·증정품·판촉물이 왜 자꾸 쌓이는지 심리와 숨은 공간 비용을 계산으로 풀고, 받을지 거절할지 가르는 3가지 판단 관문과 비우기 체크리스트까지 정리했습니다."
 summary: "공짜로 받은 물건의 진짜 비용은 0원이 아니라 그것이 점유한 집 공간입니다. 공짜 효과의 심리, 숨은 임대료 계산법, 받을지 거절할지 정하는 3가지 관문을 다룹니다."
 date: 2026-11-14T15:56:13+09:00
-lastmod: 2026-08-21
+lastmod: 2026-11-14
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -138,6 +138,17 @@ disclaimer_type: "none"
 **오래된 판촉 화장품이나 잡화는 그냥 써도 되나요?**
 
 확인 후 판단하시기 바랍니다. 한국소비자원 조사에서 일부 저가 판촉·기획 제품과 해외직구 잡화에서 유해물질이 기준을 크게 넘겨 검출된 사례가 확인된 만큼, 성분·인증 표시가 없는 오래된 증정품은 피부에 닿는 용도라면 특히 신중해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [비싸게 산 물건 못 버릴 때, 매몰비용 함정](https://plainpedia.com/tidylab/posts/sunk-cost-trap-declutter/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- [선물·기념품 쌓이는 집, 죄책감 없이 정리](https://plainpedia.com/tidylab/posts/guilt-free-gift-decluttering/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

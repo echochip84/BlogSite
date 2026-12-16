@@ -4,7 +4,7 @@ slug: "new-apt-defect-report-steps"
 description: "신축 아파트 하자 접수는 사전방문·접수·보수확인·분쟁조정 4단계 법정 절차입니다. 입주 45일 전 골든타임부터 15일 조치기한, 담보책임기간까지 순서대로 정리했습니다."
 summary: "신축 아파트 하자 접수는 사전방문·접수·보수 확인·분쟁조정 4단계로 진행됩니다. 각 단계의 법정 기한과 담당 주체, 증거 기록 방법을 순서대로 짚어 드립니다."
 date: 2026-07-24T09:26:22+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-24
 draft: false
 categories: ["하자 대응"]
 tags: ["공간인테리어", "하자보수"]
@@ -155,6 +155,17 @@ disclaimer_type: "legal_info"
 **Q. 사업주체가 하자가 아니라고 하면 어떻게 하나요?**
 
 사업주체는 하자가 아니라고 판단한 이유를 서면으로 통보해야 합니다. 그 서면을 근거로 하자심사·분쟁조정위원회에 판정을 신청할 수 있습니다. 전문가로 구성된 위원회가 하자 여부를 심사합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [업체가 하자보수 거부, 대응 순서 4단계](https://plainpedia.com/homesense/posts/defect-repair-refusal-response/)
+- [하자보수 지연될 때, 지체상금 청구하는 절차 3단계](https://plainpedia.com/homesense/posts/defect-repair-delay-claim/)
+- [구축 아파트 매수 전, 숨은 하자 점검 항목 8가지](https://plainpedia.com/homesense/posts/old-apartment-hidden-defect-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

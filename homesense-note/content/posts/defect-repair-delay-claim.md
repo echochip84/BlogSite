@@ -4,7 +4,7 @@ slug: "defect-repair-delay-claim"
 description: "시공사가 하자보수를 미룰 때 지체 책임을 물리는 방법을 공동주택관리법과 민법 근거로 정리했습니다. 이행 최고 내용증명부터 하자보수보증금, 지연손해금 계산까지 3단계 절차를 실제 수치로 확인하세요."
 summary: "하자보수 지연에 지체 책임을 물리는 첫걸음은 지체상금이 아니라 상당한 기간을 정한 서면 이행 최고입니다. 지체상금 약정 유무에 따라 이후 근거가 갈리며, 공동주택 입주자는 지자체 신고와 하자보수보증금이 더 현실적인 지렛대입니다."
 date: 2026-10-31T11:23:07+09:00
-lastmod: 2026-08-12
+lastmod: 2026-10-31
 draft: false
 categories: ["하자 대응"]
 tags: ["계약·분쟁", "하자보수"]
@@ -141,6 +141,17 @@ disclaimer_type: "legal_info"
 
 **Q. 내용증명만 보내도 법적 효력이 있나요?**
 내용증명 자체가 강제력을 갖는 것은 아니지만, 하자를 지적하고 보수를 요구한 사실과 그 시점을 증명하는 핵심 증거가 됩니다. 이 최고 시점이 지체책임의 기산점이자 담보책임기간 준수의 근거가 되므로, 이후 조정·소송에서 반드시 필요한 서면입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [하자분쟁조정 vs 소송, 시간·비용으로 고르는 기준](https://plainpedia.com/homesense/posts/defect-mediation-vs-lawsuit/)
+- [하자보수 보증금, 반환 청구하는 법 3단계](https://plainpedia.com/homesense/posts/defect-repair-deposit-claim/)
+- [하자보수 책임 기간, 공정마다 다른 이유 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-by-trade/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

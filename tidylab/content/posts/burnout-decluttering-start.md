@@ -4,7 +4,7 @@ slug: "burnout-decluttering-start"
 description: "번아웃과 장기 무기력으로 집에 손을 못 대고 있다면, 대청소가 아니라 무기력 정리 시작에 맞춘 저부하 순서가 먼저입니다. 뇌를 다시 켜는 3단계 순서와 상태 구분법을 정리했습니다."
 summary: "번아웃 회복기의 정리는 깨끗함이 아니라 '멈춘 몸을 다시 움직이게 하는 순서'의 문제입니다. 오늘 5분, 평면 한 곳의 쓰레기부터 비우는 저부하 3단계 순서를 제안합니다."
 date: 2026-11-20T05:57:46+09:00
-lastmod: 2026-10-27
+lastmod: 2026-11-20
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -168,6 +168,17 @@ disclaimer_type: "medical_info"
 2주 이상 거의 매일 우울하고 흥미가 사라지거나, 수면·식사·위생 같은 기본 생활이 무너지면 번아웃을 넘어 우울증을 의심할 수 있습니다. 이때는 정리법보다 의료기관 방문이 우선입니다.
 
 > 본 글은 건강 정보 제공을 목적으로 하며 진단·치료 행위를 대신하지 않습니다. 증상이 있다면 의료기관을 방문하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

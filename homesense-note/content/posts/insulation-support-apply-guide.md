@@ -4,7 +4,7 @@ slug: "insulation-support-apply-guide"
 description: "단열 지원사업은 무상 시공·에너지바우처·이자지원 세 갈래로 나뉩니다. 제도별 대상 조건과 지원 금액, 단열 지원사업 신청 방법을 표와 실제 계산으로 비교해 내게 맞는 경로를 고르는 기준까지 정리했습니다."
 summary: "단열 지원은 저소득층 무상 시공, 에너지바우처, 소득 무관 그린리모델링 이자지원 세 제도로 나뉩니다. 내 소득과 주택 소유 여부에 따라 신청할 제도가 달라집니다."
 date: 2026-07-20T13:48:09+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-20
 draft: false
 categories: ["최신 정보"]
 tags: ["정부지원"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 
 **무상 시공을 한 번 받으면 다시는 못 받나요?**
 일정 기간이 지나면 다시 신청할 수 있습니다. 저소득층 에너지효율개선사업은 난방 시공은 2년, 냉방 지원은 8년이 지나지 않으면 재수혜 대상에서 제외되며, 그 기간이 지나면 다시 신청 자격이 생깁니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [지자체 집수리 지원사업, 지역마다 다른 조건 3가지](https://plainpedia.com/homesense/posts/local-home-repair-subsidy/)
+- [집수리 지원금, 10년 안 된 집도 받을 수 있을까? 대상 조건 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-eligibility/)
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

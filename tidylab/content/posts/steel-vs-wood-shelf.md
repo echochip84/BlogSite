@@ -4,7 +4,7 @@ slug: "steel-vs-wood-shelf"
 description: "습한 다용도실에서 철제 선반이 오히려 녹과 결로에 취약해지는 이유를 부식 원리로 짚고, 스틸·원목·스테인리스를 하중과 습도 환경 두 축으로 나눠 고르는 기준을 업계 실측 스펙과 5년 총소유비용 계산으로 비교해 정리했습니다."
 summary: "철제 선반이 무조건 튼튼하다는 통념은 건조한 실내에서만 맞습니다. 결로가 잦은 다용도실에서는 코팅 손상부의 녹이 먼저 오고, 선반 소재는 하중이 아니라 습도 환경으로 갈립니다."
 date: 2026-11-18T01:34:02+09:00
-lastmod: 2026-08-07
+lastmod: 2026-11-18
 draft: false
 categories: ["수납용품 비교"]
 tags: ["수납용품", "공간활용", "습기관리"]
@@ -156,6 +156,17 @@ disclaimer_type: "none"
 
 **Q. 이미 산 철제 선반에 녹이 슬기 시작했으면 어떻게 하나요?**
 녹이 번지기 전에 물기를 마른 천으로 자주 닦아 주는 것이 가장 효과적입니다. 방청제는 기존 녹을 완전히 제거한 뒤 발라야 의미가 있고, 녹 위에 덧발라도 안쪽에서 계속 진행됩니다. 절단면·용접부처럼 코팅이 얇은 부위부터 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [무타공 선반이 자꾸 떨어질 때, 하중의 진실](https://plainpedia.com/tidylab/posts/no-drill-shelf-load-limit/)
+- [서랍형 vs 뚜껑형 정리함, 물건별 선택 기준](https://plainpedia.com/tidylab/posts/drawer-vs-lid-storage-box/)
+- [무타공 선반 vs 타공 선반, 전월세엔 뭐가](https://plainpedia.com/tidylab/posts/no-drill-vs-drill-shelf/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

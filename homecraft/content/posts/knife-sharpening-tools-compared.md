@@ -4,7 +4,7 @@ slug: "knife-sharpening-tools-compared"
 description: "무딘 칼을 갈려는데 숫돌·샤프너·전동 연마기 중 뭘 사야 할지 막막하다면, 도구마다 날을 만드는 원리와 5년 총비용, 칼 강재 경도별 궁합을 비교해 내 칼에 맞는 칼 갈기 도구를 고르는 기준을 담았습니다. 세라믹·고경도 칼의 예외까지 함께 짚습니다."
 summary: "칼 갈기 도구는 '무엇을 가느냐'가 먼저입니다. 매일 쓰는 평범한 스테인리스 칼은 1000방 숫돌 하나면 충분하고, 롤형 샤프너와 전동은 편한 대신 금속을 많이 깎아 좋은 칼일수록 수명을 앞당깁니다."
 date: 2026-11-16T09:13:30+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-16
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -177,6 +177,17 @@ sources:
 **Q. 세라믹 칼도 숫돌로 갈 수 있나요?**
 
 일반 숫돌로는 갈리지 않습니다. 세라믹은 경도가 매우 높아 물숫돌·다이아몬드가 아닌 도구로는 날이 서지 않고, 충격에 약해 이가 잘 나갑니다. 다이아몬드 전용 연마기가 있어야 하며, 없다면 날이 다했을 때 교체하는 소모품으로 보는 편이 현실적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- [유리·스테인리스·플라스틱 밀폐용기, 용도별 선택 기준](https://plainpedia.com/homecraft/posts/food-container-material-choice/)
+- [식기세척기 vs 손설거지, 물·전기·시간 비용에서 답이 갈리는 조건](https://plainpedia.com/homecraft/posts/dishwasher-vs-handwash-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

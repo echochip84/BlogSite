@@ -4,7 +4,7 @@ slug: "diy-interior-scope-limits"
 description: "셀프 인테리어로 어디까지 할 수 있는지 자격·위험·원상복구 기준으로 세 층위를 나눠 정리했습니다. 도배·페인트는 되지만 전기 배선·가스·구조·방수는 왜 안 되는지, 셀프로 아낀 돈과 실패 시 치르는 비용까지 실제 수치로 비교합니다."
 summary: "셀프 인테리어 가능 범위는 자유 공정, 경미한 전기공사, 자격·허가 필수 공정의 세 층위로 나뉩니다. 이 경계를 판단하는 기준과 잘못 넘었을 때의 비용을 정리했습니다."
 date: 2026-07-21T08:56:28+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-21
 draft: false
 categories: ["셀프 수리"]
 tags: ["인테리어기초", "셀프수리"]
@@ -187,6 +187,17 @@ disclaimer_type: "legal_info"
 
 **Q. 전세나 월세 집도 셀프 인테리어를 해도 되나요?**
 임차 주택은 원상복구 의무가 있으므로 못을 박거나 벽지를 바꾸는 것도 집주인 동의를 받는 것이 안전합니다. 필름이나 탈부착 제품처럼 원상복구가 쉬운 방식 위주로 하시고, 구조·설비를 건드리는 공정은 소유주가 아닌 임차인이 임의로 진행하지 않는 것이 원칙입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [셀프로 하면 무조건 쌀까? 실패 시 재시공 비용 정리](https://plainpedia.com/homesense/posts/self-repair-failure-cost/)
+- [콘센트 교체, 전기기사 안 불러도 될까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/outlet-switch-self-replacement/)
+- [싱크대 배수구 막힘, 셀프 해결 순서 3단계](https://plainpedia.com/homesense/posts/sink-drain-unclog-steps/)
+- [수전 물이 안 잠긴다면, 카트리지 셀프 교체 5단계](https://plainpedia.com/homesense/posts/faucet-cartridge-replacement/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

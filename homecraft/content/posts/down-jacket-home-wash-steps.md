@@ -4,7 +4,7 @@ slug: "down-jacket-home-wash-steps"
 description: "구스다운 패딩도 울코스와 중성세제, 건조기 테니스공이면 집에서 세탁할 수 있습니다. 충전재 뭉침을 막는 세탁·건조 5단계와 세탁소 대비 비용까지 정리했습니다."
 summary: "패딩은 세탁이 아니라 건조 단계에서 승부가 납니다. 울코스 물세탁 뒤 저온 건조기와 테니스공으로 공기층을 되살리면 충전재 뭉침 없이 마무리됩니다."
 date: 2026-07-24T10:19:28+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-24
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -146,6 +146,17 @@ disclaimer_type: "none"
 
 **패딩은 한 겨울에 몇 번이나 세탁하는 게 좋나요?**
 잦은 세탁은 오히려 충전재를 지치게 하므로 한 시즌에 1회, 시즌 종료 후 보관 전 세탁이 기본입니다. 부분 오염은 전체 세탁 대신 중성세제 희석액으로 국소 처리하는 편이 낫습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- [건조기 옷 줄어듦, 소재별 수축률 차이와 복원 가능한 3가지 방법](https://plainpedia.com/homecraft/posts/restore-shrunken-clothes-by-fabric/)
+- [니트·울 세탁, 늘어남 없이 돌리는 온도·코스·건조 조건 4가지](https://plainpedia.com/homecraft/posts/knit-wool-wash-no-stretch/)
+- [세탁물 곰팡이 얼룩, 소재별 제거 가능 여부와 3단계 처리 순서](https://plainpedia.com/homecraft/posts/mold-stain-fabric-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

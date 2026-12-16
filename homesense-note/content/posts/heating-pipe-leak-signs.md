@@ -4,7 +4,7 @@ slug: "heating-pipe-leak-signs"
 description: "난방배관 누수는 바닥이 젖기 한참 전부터 보일러 압력과 난방 온도로 먼저 신호를 보냅니다. 온수배관 누수를 축축해지기 전에 잡아내는 조기 징후 4가지와 자가 확인 순서, 담보책임 3년 기준 비용 판단까지 정리했습니다."
 summary: "난방배관 누수는 바닥이 축축해지기 전 보일러 압력 저하, 편난방, 보충수 빈도, 미세 얼룩 순으로 신호를 냅니다. 이 4가지를 조합해 누수와 단순 압력 변동을 가르는 법을 설명합니다."
 date: 2026-11-24T05:11:15+09:00
-lastmod: 2026-11-02
+lastmod: 2026-11-24
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수"]
@@ -155,6 +155,17 @@ disclaimer_type: "legal_info"
 
 **Q. 담보책임기간이 지나면 보수비를 전부 자비로 내야 하나요?**
 난방·배관 설비의 하자담보책임기간은 공동주택관리법 시행령 기준 3년이라, 이 기간이 지난 뒤 발생한 누수는 세대가 부담하는 것이 일반적입니다. 다만 개인 누수 관련 보험이나 일상생활배상책임 특약으로 아랫집 피해분이 보장되는 경우가 있어 가입 내역을 먼저 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [하자보수 지연될 때, 지체상금 청구하는 절차 3단계](https://plainpedia.com/homesense/posts/defect-repair-delay-claim/)
+- [누수 곰팡이 vs 결로 곰팡이, 해결법이 갈리는 3가지](https://plainpedia.com/homesense/posts/leak-mold-vs-condensation-mold/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

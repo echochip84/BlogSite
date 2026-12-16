@@ -4,7 +4,7 @@ slug: "clutter-drop-zones"
 description: "의자 위·식탁 모서리·현관에 정리하다 만 물건이 계속 쌓이나요? 애매한 물건을 판단하기 전에 임시 자리 자체를 없애는 공간 해법과 3곳별 실전 방법을 정리했습니다."
 summary: "정리하다 만 물건이 다시 쌓이는 진짜 원인은 물건이 아니라 그 물건이 놓이는 임시 자리입니다. 자리를 물리적으로 없애면 쌓임 자체가 멈춥니다."
 date: 2026-11-23T01:07:49+09:00
-lastmod: 2026-08-12
+lastmod: 2026-11-23
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["공간활용", "정리기초"]
@@ -139,6 +139,17 @@ disclaimer_type: "none"
 **현관에 쌓이는 택배 상자와 물건은 어떻게 관리하나요?**
 
 현관은 물건이 잠시 머무는 곳일 뿐 보관하는 곳이 아니라는 규칙을 정합니다. 빈 택배 상자는 그날 바로 분리배출하고, 들어온 물건은 현관에서 멈추지 않고 곧장 제자리로 옮기는 동선을 만듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [버리기 먼저 vs 수납 먼저, 순서 바꾸면 결과가 갈린다](https://plainpedia.com/tidylab/posts/declutter-before-storage-order/)
+- [물건이 자꾸 쌓이는 식탁·소파, 정리 사각지대 3곳](https://plainpedia.com/tidylab/posts/clutter-hotspot-drop-zone/)
+- [물건이 계속 늘어나는 이유와 유입 막는 4규칙](https://plainpedia.com/tidylab/posts/stop-stuff-piling-up/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

@@ -179,3 +179,14 @@ disclaimer_type: "none"
 - [전기배선 설치 및 수리 평균 비용](https://soomgo.com/prices/%EC%A0%84%EA%B8%B0-%EB%B0%B0%EC%84%A0-%EC%84%A4%EC%B9%98-%EC%88%98%EB%A6%AC) — 숨고
 
 이 글 최종 확인일 기준 자료입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [전등 교체, 전기기사 꼭 불러야 할까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/light-fixture-replace-diy/)
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- [셀프 조명 교체 전, 안전 체크 4가지](https://plainpedia.com/homesense/posts/light-replacement-safety-check/)
+- [수전 물이 안 잠긴다면, 카트리지 셀프 교체 5단계](https://plainpedia.com/homesense/posts/faucet-cartridge-replacement/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "laundry-shop-vs-home-wash"
 description: "세탁소와 집세탁 사이에서 고민된다면 옷값이 아니라 취급표시·소재·오염 종류로 판단하세요. 정장·코트·니트·패딩·셔츠 5종의 세탁소 비용과 집세탁 원가를 직접 비교합니다."
 summary: "세탁 방법은 옷값이 아니라 취급표시·소재·오염 종류 세 가지로 갈립니다. 정장과 울 코트는 세탁소, 와이셔츠와 패딩은 집세탁이 비용·품질 모두 유리합니다."
 date: 2026-07-30T07:07:01+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-30
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -156,6 +156,17 @@ disclaimer_type: "none"
 
 **Q. 실크 블라우스는 집에서 빨 수 있나요?**
 실크는 동물성 단백질 섬유라 물과 마찰에 약하고 얼룩이 남기 쉬워 기본적으로 세탁소를 권합니다. 취급표시에 물세탁 가능 표시가 있는 경우에만, 중성세제를 푼 미온수에 담가 비비지 않고 눌러 빤 뒤 그늘에 뉘어 말리는 방식으로 조심스럽게 시도할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세탁 전 분류부터 건조까지, 빨래 전 과정의 판단 기준 7단계](https://plainpedia.com/homecraft/posts/laundry-full-process-guide/)
+- [패딩 집에서 세탁, 충전재 뭉침 없이 마무리하는 5단계 순서](https://plainpedia.com/homecraft/posts/down-jacket-home-wash-steps/)
+- [드럼 vs 통돌이, 세탁력·물 사용량·옷감 손상 기준 비교](https://plainpedia.com/homecraft/posts/drum-vs-toploader-washer/)
+- [셀프 탈취 vs 전문 업체, 비용·효과 기준으로 판단이 갈리는 조건](https://plainpedia.com/homecraft/posts/odor-removal-diy-vs-pro/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

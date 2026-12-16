@@ -4,7 +4,7 @@ slug: "toilet-tank-pink-stain-serratia"
 description: "변기 물탱크 분홍때의 정체는 물때가 아니라 세라티아균입니다. 물때와의 구분법, 안전한 청소법, 3개월 관리 주기와 비용까지 근거와 함께 정리했습니다."
 summary: "변기 물탱크의 분홍때는 광물질 물때가 아니라 세라티아균이 만든 생물막입니다. 물리적으로 긁어내고 번식 조건을 끊어야 재발하지 않습니다."
 date: 2026-11-04T14:52:14+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-04
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["청소루틴", "기초살림"]
@@ -160,6 +160,17 @@ disclaimer_type: "medical_info"
 **분홍때와 일반 물때는 어떻게 구분하나요?**
 
 손으로 만졌을 때 미끈거리는 막이면 세라티아균 생물막, 손톱에 딱딱하게 걸리는 흰 결정이면 광물질 물때일 가능성이 높습니다. 물때는 산성 세제로 녹지만 분홍때는 살아 있는 세균이라 물리적으로 긁어내고 번식 조건을 끊어야 사라집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 환풍기 소음, 먼지 축적이 원인일 때 셀프 청소 순서](https://plainpedia.com/homecraft/posts/bathroom-fan-noise-dust-cleaning/)
+- [욕실 환풍기 교체 셀프 vs 업체, 비용 판단 기준 3가지](https://plainpedia.com/homecraft/posts/bathroom-fan-diy-vs-pro-cost/)
+- [변기 막힌 날, 물 안 넘치게 뚫는 순서 5단계](https://plainpedia.com/homecraft/posts/unclog-toilet-without-overflow/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

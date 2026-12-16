@@ -4,7 +4,7 @@ slug: "seasonal-bedding-fabric-choice"
 description: "계절 침구 소재 비교의 핵심은 가격이 아니라 흡습·통기·보온이라는 물성입니다. 인견과 극세사가 계절별로 답이 갈리는 이유를 공정수분율 수치와 내 방 조건 계산으로 정리했습니다."
 summary: "여름엔 흡습·통기가 좋은 인견, 겨울엔 체온을 가두는 극세사가 유리합니다. 비싼 사계절 침구 하나로 버티기 어려운 이유를 소재 물성으로 설명합니다."
 date: 2026-08-10T19:43:02+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-10
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "수납용품", "습기관리"]
@@ -139,6 +139,17 @@ disclaimer_type: "none"
 
 **Q. 인견 이불은 세탁이 까다롭다는데 관리가 어렵나요?**
 인견은 물에 젖으면 강도가 약해지고 수축·변색이 올 수 있어 30도 이하 찬물에 중성세제로 약하게 세탁하고 그늘에 펴서 말리는 것이 안전합니다. 세탁 편의만 보면 물세탁에 강한 극세사가 관리는 더 수월합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- [여름 냉감패드·홑이불, 겨울 오기 전 보관하는 법](https://plainpedia.com/tidylab/posts/summer-bedding-storage/)
+- [크리스마스 트리, 사기 vs 대여 계절 소품 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-decor-buy-vs-rent/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

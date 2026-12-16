@@ -4,7 +4,7 @@ slug: "dehumidifier-vs-aircon-cost"
 description: "제습기가 에어컨 제습보다 무조건 싸다는 건 절반만 맞습니다. 공간 크기·가동 시간·바깥 기온에 따라 전기료가 역전되는 조건을 실제 계산과 소비자원 시험 데이터로 짚어 선택 기준을 정리했습니다."
 summary: "제습기와 에어컨 제습의 전기료 우열은 고정값이 아니라 조건에 따라 뒤집힙니다. 좁은 방·습도만 잡을 땐 제습기가, 넓은 공간에 냉방까지 필요할 땐 에어컨 제습이 유리합니다."
 date: 2026-11-06T15:58:16+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-06
 draft: false
 categories: ["계절 살림법"]
 tags: ["살림도구", "기초살림", "생활비용"]
@@ -132,6 +132,17 @@ disclaimer_type: "none"
 **가을·겨울 결로철에도 압축식 제습기가 효과적인가요?**
 
 저온에서는 압축식 효율이 떨어집니다. 15℃ 이하 환경이라면 히터로 습기를 재생하는 데시칸트(건조식) 제습기가 안정적입니다. 다만 데시칸트는 히터를 써서 소비전력이 상대적으로 높으니, 계절과 온도를 먼저 보고 방식을 고르는 편이 낫습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [실내 습도 관리 입문, 40~60% 유지가 살림의 절반인 이유](https://plainpedia.com/homecraft/posts/indoor-humidity-control-basics/)
+- [장마철 실내 습기, 제습기 없이도 잡는 환기·동선 5단계](https://plainpedia.com/homecraft/posts/rainy-season-humidity-ventilation/)
+- [가전 vs 수동 도구, 가구 구성과 생활 패턴에서 판단이 갈리는 기준](https://plainpedia.com/homecraft/posts/appliance-vs-manual-tool-choice/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

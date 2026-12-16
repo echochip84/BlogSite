@@ -4,7 +4,7 @@ slug: "find-roommate-6-steps"
 description: "룸메이트 구하기를 친밀도로 시작하면 실패합니다. 비용 구조·동거 유형·사람 검증·규칙 합의·계약 방식·입주 세팅까지, 후회를 막는 6단계 순서와 실제 비용 계산을 정리했습니다."
 summary: "룸메이트는 친한 사람보다 생활패턴과 비용 규칙을 먼저 맞춘 사람과 성공합니다. 사람을 찾기 전에 유형과 비용 구조부터 정하는 6단계 순서를 안내합니다."
 date: 2026-12-09T04:49:29+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-09
 draft: false
 categories: ["룸메이트 생활법"]
 tags: ["자취기초", "방구하기·이사"]
@@ -191,6 +191,18 @@ disclaimer_type: "legal_info"
 
 **Q. 친한 친구랑 살면 더 안전하지 않나요?**
 친밀도는 생활 마찰을 줄여 주지 못합니다. 오히려 기대가 큰 만큼 실망도 커져 관계까지 잃기 쉽습니다. 친함보다 수면 리듬·청결 기준·비용 규칙이 맞는지를 먼저 확인하고, 그 합의를 문서로 남기는 편이 훨씬 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [룸메이트 갈등, 손절 부르는 5가지와 해결 순서](https://plainpedia.com/soloroom/posts/roommate-conflict-rule-reset/)
+- [룸메이트 계약, 공동명의와 전대차 차이 3가지](https://plainpedia.com/soloroom/posts/roommate-cosign-vs-sublease/)
+- [룸메이트 보증금, 1/n로 나누면 생기는 문제 2가지](https://plainpedia.com/soloroom/posts/roommate-deposit-split-name/)
+- [셰어하우스 vs 원룸 독립, 비용만 보면 안 되는 이유](https://plainpedia.com/soloroom/posts/share-house-vs-oneroom-cost/)
+- [룸메이트 계약서, 서명 전 볼 조항 7가지](https://plainpedia.com/soloroom/posts/roommate-contract-clause-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

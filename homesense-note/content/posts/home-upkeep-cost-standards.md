@@ -4,7 +4,7 @@ slug: "home-upkeep-cost-standards"
 description: "같은 평수인데 관리비가 매년 벌어지는 이유는 운이 아니라 기준입니다. K-apt 관리비 통계와 2026년 전기요금표를 직접 분석해 집 유지비가 갈리는 10가지 기준을 비용 데이터로 정리했습니다."
 summary: "집 유지비는 고정비가 아니라 관리 대상입니다. K-apt 관리비 데이터와 전기요금 누진 시뮬레이션으로 오래 살수록 돈이 갈리는 기준을 짚습니다."
 date: 2026-08-17T13:32:14+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-17
 draft: false
 categories: ["기타"]
 tags: ["비용·견적", "인테리어기초"]
@@ -194,6 +194,18 @@ disclaimer_type: "none"
 
 **Q. 보일러는 몇 년 쓰면 바꿔야 하나요?**
 가정용 보일러의 일반적 수명은 8~10년입니다. 난방이 예전만큼 안 되거나 소음·에러코드가 잦아지면 교체 신호로 보고, 노후로 인한 난방비 상승분과 누적 수리비를 신형 교체비와 비교해 손익분기점을 따져 판단하는 것이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [아파트 관리비, 고지서에서 꼭 볼 항목 9가지](https://plainpedia.com/homesense/posts/apartment-management-fee-items/)
+- [전기요금 누진제, 여름에 폭탄 되는 3단계 원리](https://plainpedia.com/homesense/posts/electricity-progressive-rate-tiers/)
+- [주택 화재보험, 없어도 될까? 꼭 볼 보장 5가지](https://plainpedia.com/homesense/posts/home-fire-insurance-coverage/)
+- [대기전력, 플러그 뽑으면 전기료 얼마 줄까?](https://plainpedia.com/homesense/posts/standby-power-real-saving/)
+- [난방비, 설정 온도 1도로 갈리는 절감법 5가지](https://plainpedia.com/homesense/posts/heating-cost-cut-one-degree/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

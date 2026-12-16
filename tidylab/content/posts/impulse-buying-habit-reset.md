@@ -153,3 +153,14 @@ disclaimer_type: "none"
 - [전자상거래 반품 및 환불(청약철회)](https://www.easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=835&ccfNo=4&cciNo=1&cnpClsNo=2) — 법제처 찾기쉬운 생활법령정보
 - [역기능적 소비행동에 대한 마음챙김 소비의 영향 연구](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11097447) — 한국심리학회지: 소비자·광고
 - [충동구매가 후회에 미치는 제품 및 쇼핑몰 유형별 영향](https://koreascience.kr/article/JAKO201336447760493.pdf) — KoreaScience
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- [정리 습관 무너졌을 때, 7일 리셋 플랜](https://plainpedia.com/tidylab/posts/habit-reset-7day-plan/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

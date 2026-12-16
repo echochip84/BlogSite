@@ -4,7 +4,7 @@ slug: "interior-budget-priority-spending"
 description: "인테리어 예산 부족 우선순위를 방수·배관·전기 같은 은폐 공정 중심으로 정리했습니다. 하자담보책임기간과 30평 예산 배분 시나리오, 저가 절감이 재시공을 부르는 반례까지 실제 수치로 확인하고 어디에 먼저 투자할지 판단하세요."
 summary: "인테리어 예산이 부족하면 눈에 보이는 마감이 아니라 벽·바닥 속에 숨는 방수·배관·전기·단열에 먼저 돈을 두어야 합니다. 나중에 바꾸기 어렵고 실패하면 재시공 비용이 몇 배로 불어나는 은폐 공정일수록 예산을 앞세우는 것이 핵심입니다."
 date: 2026-08-23T16:03:53+09:00
-lastmod: 2026-08-11
+lastmod: 2026-08-23
 draft: false
 categories: ["입문 교실"]
 tags: ["비용·견적", "인테리어기초"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 
 **Q. 구축 아파트도 창호에 큰돈을 써야 하나요?**
 결로·웃풍·소음이 심하다면 우선순위가 높습니다. 전체 교체는 30평 기준 1,300만~1,500만 원 안팎으로 큰 항목이지만, 벽체와 함께 시공해야 해 나중에 따로 바꾸면 마감을 다시 뜯어야 합니다. 예산이 부족하면 체감이 큰 창부터 단계적으로 나눠도 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 예산, 견적서 금액만 믿으면 놓치는 항목 5가지](https://plainpedia.com/homesense/posts/interior-budget-items-checklist-basics/)
+- [인테리어 조명 계획, 밝기보다 먼저 볼 기준 3가지](https://plainpedia.com/homesense/posts/lighting-plan-key-criteria/)
+- [셀프 인테리어 전, 다치지 않으려면 확인할 5가지](https://plainpedia.com/homesense/posts/diy-interior-safety-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

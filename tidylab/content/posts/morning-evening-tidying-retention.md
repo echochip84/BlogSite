@@ -4,7 +4,7 @@ slug: "morning-evening-tidying-retention"
 description: "아침 정리와 저녁 정리 중 무엇을 고정할지 시간대만 보고 정하면 대부분 실패합니다. 네 가지 축으로 점수를 내는 진단표와 정리 유형별 매칭 프레임으로 내 유지율이 높은 쪽을 직접 찾는 방법을 정리했습니다."
 summary: "정리 유지율은 아침이냐 저녁이냐가 아니라 어떤 기존 루틴에 붙였는지, 그리고 정리 유형과 시간대가 맞는지가 가릅니다. 네 가지 축으로 점수를 내면 내게 맞는 쪽이 보입니다."
 date: 2026-11-02T14:55:11+09:00
-lastmod: 2026-08-11
+lastmod: 2026-11-02
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 **아침과 저녁에 정리를 나눠서 하면 안 되나요?**
 
 가능하지만 처음부터 둘 다 잡으면 실패 확률이 올라갑니다. 한쪽을 먼저 자동화한 뒤 여유가 생기면 다른 시간대에 다른 유형의 정리를 추가하는 순서를 권합니다. 판단형은 아침, 리셋형은 저녁으로 나누면 성격이 겹치지 않아 유지가 쉽습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [매일 조금 vs 몰아서 정리, 유지되는 습관은](https://plainpedia.com/tidylab/posts/daily-vs-batch-tidying/)
+- [정해진 자리 vs 유동 수납, 유지 쉬운 방식은](https://plainpedia.com/tidylab/posts/fixed-vs-flexible-storage/)
+- [작은 습관 vs 큰 결심, 정리 오래가는 방식은](https://plainpedia.com/tidylab/posts/small-habit-vs-big-cleanup/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

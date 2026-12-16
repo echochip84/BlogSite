@@ -4,7 +4,7 @@ slug: "check-housing-defect-law"
 description: "블로그·카페에 떠도는 하자 담보기간 정보는 이미 낡았을 수 있습니다. 주택 하자 법령을 국가법령정보센터·생활법령정보·하자분쟁조정위 3곳에서 직접 확인하는 순서와 함정을 정리했습니다."
 summary: "하자 관련 법과 고시가 최근 잇달아 바뀌면서 인터넷에 도는 담보기간 정보가 현행과 어긋나는 경우가 늘었습니다. 원문·해설·판정사례 3개 창구를 교차 확인하면 내 상황의 현행 기준을 스스로 확인할 수 있습니다."
 date: 2026-08-04T17:59:38+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-04
 draft: false
 categories: ["최신 정보"]
 tags: ["인테리어기초", "정부지원"]
@@ -156,6 +156,17 @@ disclaimer_type: "legal_info"
 **담보책임기간은 언제부터 시작되나요?**
 
 전유부분은 입주자에게 인도한 날부터, 공용부분은 사용검사일부터 기산하는 것이 원칙입니다. 시작 시점이 다르므로, 우리 집 하자가 어느 부분에 속하는지부터 구분해야 정확한 만료일을 계산할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
+- [하자보수보증 법령, 최근 바뀐 핵심 3가지](https://plainpedia.com/homesense/posts/defect-warranty-law-changes/)
+- [에너지 효율 등급, 리모델링 지원 받는 조건 3가지](https://plainpedia.com/homesense/posts/energy-grade-remodeling-support/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

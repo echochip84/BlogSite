@@ -4,7 +4,7 @@ slug: "pigment-stain-material-guide"
 description: "커피 와인 카레 색소 얼룩 소재별 제거는 색소 화학종·단백질 섬유 여부·빛 반응성 세 조건으로 갈립니다. 뜨거운 물이 오히려 얼룩을 고착시키는 이유와 소재별 분기 대응표를 정리했습니다."
 summary: "커피·와인·카레 얼룩은 색소 종류와 옷 소재에 따라 정반대 처방이 필요합니다. 뜨거운 물은 색소를 빼기는커녕 섬유에 고정시킵니다."
 date: 2026-11-02T12:45:00+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-02
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -152,6 +152,17 @@ disclaimer_type: "none"
 **얼룩이 묻은 직후 가장 먼저 해야 할 행동은요?**
 
 문지르지 말고 마른 천이나 휴지로 바깥에서 안쪽으로 두드려 액체를 흡수하는 것입니다. 문지르면 색소가 섬유 조직 깊숙이 밀려들어 얼룩 면적이 번지고 섬유도 마모됩니다. 흡수로 표면 액체를 걷어낸 다음에 색소 계통과 소재를 따져 약제를 고르시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- [얼룩 전처리 골든타임, 묻은 직후 10분 안에 해야 할 3가지 원칙](https://plainpedia.com/homecraft/posts/stain-first-response-golden-time/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

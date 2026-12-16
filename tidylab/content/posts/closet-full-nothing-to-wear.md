@@ -155,6 +155,17 @@ disclaimer_type: "none"
 **캡슐 옷장은 옷을 극단적으로 줄이는 방법인가요?**
 무조건 버리는 방법이 아니라 한 시즌 동안 실제로 입을 옷만 앞으로 꺼내 두는 방법입니다. 나머지는 처분이 아니라 잠시 안 보이게 보관하는 것이라, 선택지가 좁아져 매일 아침 옷 고르는 부담이 크게 줄어듭니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [옷장 습기·곰팡이, 장마철 옷 지키는 법](https://plainpedia.com/tidylab/posts/monsoon-closet-mold-prevention/)
+- [안 입는 옷 판별법, 1년 규칙의 함정](https://plainpedia.com/tidylab/posts/one-year-rule-clothes-trap/)
+- [옷걸이 종류 비교, 옷 안 망가지는 선택](https://plainpedia.com/tidylab/posts/hanger-types-comparison/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [2024 패션 광고 소비자 경험 설문조사](https://www.greenpeace.org/korea/update/32544/fastfashion-survey/) — 그린피스 코리아

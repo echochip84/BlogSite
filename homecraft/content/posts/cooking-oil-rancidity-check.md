@@ -4,7 +4,7 @@ slug: "cooking-oil-rancidity-check"
 description: "식용유 산패는 병에 적힌 날짜가 아니라 상태로 판단합니다. 냄새·거품·색 세 지표를 순서대로 확인해 교체 시점을 정확히 가려내는 방법과 공식 산가 기준, 보관 요령을 정리했습니다."
 summary: "식용유 교체는 유통기한이 아니라 산패 상태로 판단합니다. 냄새가 가장 빠른 신호이고 가열 시 거품, 색·점도 순으로 확인하면 측정기 없이도 버릴 때를 알 수 있습니다."
 date: 2026-11-01T09:59:42+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-01
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -156,6 +156,17 @@ disclaimer_type: "none"
 **산패한 기름을 먹으면 어떻게 되나요?**
 
 산패 과정에서 산화알데히드 같은 부산물이 생기며, 일부 물질은 유전독성·발암성이 보고돼 있어 건강에 이롭지 않습니다. 소량을 한두 번 섭취했다고 곧바로 문제가 생긴다기보다, 산패한 기름을 습관적으로 쓰지 않는 것이 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 살림 입문, 조리·보관·정리 3축으로 잡는 기본기 7가지](https://plainpedia.com/homecraft/posts/kitchen-basics-cook-store-tidy/)
+- [조리도구 교체 시기 판단표, 소재별 수명과 교체 신호 6항목](https://plainpedia.com/homecraft/posts/cookware-replacement-signs/)
+- [잎채소가 이틀 만에 시드는 집, 키친타월·밀폐·온도 3가지 점검](https://plainpedia.com/homecraft/posts/leafy-greens-keep-fresh/)
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -159,3 +159,14 @@ Z씨는 붙박이장과 선반 시공 시 나사와 못을 업체가 가장 저�
 - 인테리어 업체 선정 실패 5가지 사례 — INDPICK
 - 셀프 인테리어 실패 사례와 교훈 — 인테리어셀프
 - 인테리어 실패 사례: 이것만은 피하세요! — 룸301
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [친환경 자재, 가격 차이만큼 효과 있을까? 확인법 3가지](https://plainpedia.com/homesense/posts/eco-material-effect-check/)
+- [싼 수전 골랐다가 물 새는 이유 3가지](https://plainpedia.com/homesense/posts/cheap-faucet-leak-causes/)
+- [싼 장판 깔았다가 냄새·눌림 생기는 이유 3가지](https://plainpedia.com/homesense/posts/cheap-flooring-odor-dent-causes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

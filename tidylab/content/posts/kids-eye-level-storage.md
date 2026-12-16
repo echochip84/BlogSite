@@ -4,7 +4,7 @@ slug: "kids-eye-level-storage"
 description: "아이가 물건을 못 꺼내 매번 대신 꺼내주고 계신가요. 질병관리청 성장도표로 계산한 연령별 아이 눈높이와 일반 책장에서 아이가 실제로 닿는 칸 수를 데이터로 확인하고, 스스로 치우는 수납 높이 기준을 잡는 방법을 정리했습니다."
 summary: "아이 눈높이 수납은 무릎에서 눈높이 사이(골든존)에 뚜껑 없는 오픈수납을 두어 아이가 스스로 꺼내고 되돌리게 하는 방식입니다. 만 4세 아이의 눈높이는 약 92cm로 일반 5단 책장에서는 아래 2칸만 닿기 때문에, 선반 높이부터 아이에 맞춰야 자립이 시작됩니다."
 date: 2026-08-05T11:38:03+09:00
-lastmod: 2026-07-24
+lastmod: 2026-08-05
 draft: false
 categories: ["아이방 정리법"]
 tags: ["아이방정리", "정리기초", "수납용품"]
@@ -170,6 +170,17 @@ disclaimer_type: "none"
 
 **몇 세부터 스스로 정리를 시킬 수 있나요?**
 K-DST 발달선별검사에서 자조 영역이 별도로 평가되며, 만 3세 무렵이면 스스로 옷을 입고 벗는 등 자조 능력이 자랍니다. 이 시기부터 손 닿는 오픈수납을 마련해 두면 정리를 훈육이 아니라 일상 동작으로 익히게 할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- [오픈 수납 원리, 뚜껑 없애야 아이가 치운다](https://plainpedia.com/tidylab/posts/kids-open-storage-no-lid/)
+- [아이가 안 치우는 습관, 잔소리 없이 바꾸는 법](https://plainpedia.com/tidylab/posts/kids-tidy-habit-no-nagging/)
+- [블록·레고 쏟아지는 방, 조각 안 잃는 수납](https://plainpedia.com/tidylab/posts/lego-block-piece-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

@@ -4,7 +4,7 @@ slug: "cant-find-things-at-home"
 description: "물건 못 찾는 집의 원인은 기억력이 아니라 규칙 부재입니다. 고정 위치·과잉 분산·라벨 부재 3가지로 진단하고, 탐색 시간 손실을 연간 비용으로 환산하는 프레임까지 정리했습니다."
 summary: "물건을 못 찾는 진짜 원인은 기억력이 아니라 정리 규칙 3가지의 부재입니다. 고정 위치·분산·라벨 부재를 진단하고 탐색 시간 손실을 비용으로 환산합니다."
 date: 2026-11-12T14:45:27+09:00
-lastmod: 2026-08-11
+lastmod: 2026-11-12
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["정리기초", "공간활용"]
@@ -135,6 +135,17 @@ A씨의 주방은 다른 문제였습니다. 건전지가 주방 서랍, 거실 
 
 **Q. 라벨은 꼭 붙여야 하나요?**
 속이 보이지 않는 불투명 수납함을 쓴다면 라벨이 사실상 필수입니다. 라벨은 내용물을 열어보지 않고도 판단하게 해 탐색 단계를 하나 줄여줍니다. 투명 용기라면 라벨 대신 종류별로 자리를 고정하는 것으로 대체할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [물건이 자꾸 쌓이는 식탁·소파, 정리 사각지대 3곳](https://plainpedia.com/tidylab/posts/clutter-hotspot-drop-zone/)
+- [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
+- [가족이 안 치우는 집, 혼자 애쓰지 않는 규칙 4가지](https://plainpedia.com/tidylab/posts/family-wont-tidy-rules/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

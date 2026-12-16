@@ -4,7 +4,7 @@ slug: "pre-move-in-inspection-checklist"
 description: "입주 전 하자 점검 체크리스트를 시간 순서가 아니라 담보기간과 발생 빈도 순으로 짜야 하는 이유를 제도 근거와 함께 정리했습니다. 사전방문일 10분을 어디에 쓸지, 직접 볼지 대행을 부를지 판단 기준까지 담았습니다."
 summary: "사전방문일은 시공사에 입주 전 무상 보수를 강제할 법적 힘이 가장 큰 하루입니다. 도배부터 훑지 말고 창호·방수·구조 하자를 먼저 잡아야 손해를 막습니다."
 date: 2026-07-25T10:36:45+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-25
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "인테리어기초"]
@@ -155,6 +155,17 @@ disclaimer_type: "legal_info"
 
 **여름에 사전점검을 하면 결로는 못 보는 것 아닌가요?**
 맞습니다. 결로는 겨울철 실내외 온도차에서 드러나므로 여름 점검에서는 직접 확인이 어렵습니다. 대신 창틀 모서리 단열재 시공 상태, 과거 물자국, 곰팡이 흔적으로 취약 지점을 추정해 사진으로 남겨 두는 것이 현실적인 대안입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [장마철 오기 전, 누수 취약 부위 점검 체크 6가지](https://plainpedia.com/homesense/posts/pre-monsoon-leak-inspection-points/)
+- [입주 후 하자 발견, 신고 기한 놓치면 안 되는 기준](https://plainpedia.com/homesense/posts/move-in-defect-deadline/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "old-apartment-hidden-defect-check"
 description: "구축 아파트 매수 전 하자 점검은 잔금 뒤에 후회하지 않으려는 마지막 방어선입니다. 누수·결로·노후 배관 등 숨은 하자를 계약 전에 걸러내는 8가지 확인 항목과 되돌릴 수 있는 하자 구분법을 정리했습니다."
 summary: "구축 아파트는 계약 도장을 찍는 순간 하자 책임 상당 부분이 매수인에게 넘어옵니다. 그래서 점검의 핵심은 계약 전에 누수·결로·노후 배관을 걸러내고, 되돌릴 수 없는 하자와 값을 깎을 하자를 구분하는 것입니다."
 date: 2026-08-12T13:50:27+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-12
 draft: false
 categories: ["하자 대응"]
 tags: ["비용·견적", "하자보수", "계약·분쟁"]
@@ -178,3 +178,14 @@ Q. 점검에서 하자가 나오면 어떻게 계약에 반영하나요?
 - [실내 결로가 발생하는 이유와 방지 대책](https://heri.lh.or.kr/housing/viewMenu?menuid=001009001&housingmenuid=008) — LH 토지주택연구원
 - [노후 옥내급수관 교체공사](http://www.aptn.co.kr/news/articleView.html?idxno=18163) — 아파트관리신문
 - [하자담보책임의 면제 특약 판례 정리](https://hearimlaw.com/lawinfo/7716) — 법률사무소 헤아림
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [입주 사전점검, 대행 맡길까 셀프로 할까 기준 3가지](https://plainpedia.com/homesense/posts/move-in-inspection-agency-vs-self/)
+- [신축 아파트 하자 접수, 절차 4단계](https://plainpedia.com/homesense/posts/new-apt-defect-report-steps/)
+- [입주 전 10분 점검으로 하자 8할은 미리 잡는 법](https://plainpedia.com/homesense/posts/pre-move-in-inspection-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

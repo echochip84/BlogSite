@@ -4,7 +4,7 @@ slug: "appliance-size-check-before-buying"
 description: "가전제품 사이즈 체크리스트를 제품 치수 하나로 끝내면 배송 당일 반품이 납니다. 설치 자리·반입 통로·급배수·문 열림까지 4가지를 실측하는 기준과 계산법을 정리했습니다."
 summary: "가전 사이즈 실수는 제품 치수만 재서 생깁니다. 설치 자리, 반입 통로, 급배수 위치, 문 열림 반경 4가지를 함께 확인해야 배송 당일 반품을 막습니다."
 date: 2026-08-01T22:23:23+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-01
 draft: false
 categories: ["제품 추천"]
 tags: ["가전제품", "시공업체", "인테리어기초"]
@@ -160,6 +160,17 @@ LG전자 직렬 설치 기준으로 너비 83cm, 깊이 83cm, 높이 199cm 이�
 **설치기사가 못 넣겠다고 하면 방법이 없나요?**
 
 몇 가지 대안이 있습니다. 냉장고 문짝을 분리하거나 현관문을 떼는 방법, 통로가 아예 좁으면 사다리차로 창문을 통해 반입하는 방법입니다. 다만 사다리차는 창 크기가 제품보다 커야 하고 추가 비용이 들므로, 구매 전 실측이 가장 저렴하고 확실한 해법입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [시스템창호 vs 일반창호, 단열 성능 차이 얼마나 날까?](https://plainpedia.com/homesense/posts/system-window-vs-standard-comparison/)
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

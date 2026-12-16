@@ -4,7 +4,7 @@ slug: "home-decluttering-room-order"
 description: "집 전체를 비울 때 어느 방부터 돌아야 끝까지 완주할 수 있는지, 결정 피로 원리와 방별 처분 비용을 근거로 집 비우기 순서를 정하는 기준과 체크리스트를 정리했습니다."
 summary: "판단이 쉬운 방에서 시작해 감정이 얽힌 방으로 끝내는 순서가 완주 확률을 가장 높입니다. 방별 비우기 기준과 대형폐기물 처분 비용까지 한 번에 정리했습니다."
 date: 2026-11-28T04:41:44+09:00
-lastmod: 2026-11-01
+lastmod: 2026-11-28
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -165,6 +165,17 @@ disclaimer_type: "none"
 **비싸게 산 물건이라 못 버리겠는데 어떻게 판단하나요?**
 
 구입가는 이미 지출한 돈이라 지금의 쓸모와 무관합니다. "지금 이 물건이 없다면 이 가격에 다시 살 것인가"를 기준으로 삼으면, 보관만 하던 물건을 붙잡는 심리에서 벗어나기 쉽습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [더는 못 비우는 정체기, 다음 단계로 넘는 법](https://plainpedia.com/tidylab/posts/minimalism-plateau-next-step/)
+- [한 달 비우기 챌린지, 주차별 체크리스트](https://plainpedia.com/tidylab/posts/monthly-declutter-challenge/)
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

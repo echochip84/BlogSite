@@ -4,7 +4,7 @@ slug: "maintenance-fee-spike-cause"
 description: "이번 달 관리비 폭탄의 원인 항목을 5분 안에 특정하는 5단계 추적법입니다. 3층 구조와 증감률·통제 가능성 축으로 어느 항목이 튀었는지 좁히고, 열람 청구까지 순서대로 정리했습니다."
 summary: "관리비 급증의 범인은 대부분 공용관리비·개별사용료·장기수선충당금 세 층 중 한 곳에 숨어 있습니다. 전월 대비 증감률과 통제 가능성 두 축으로 훑으면 원인 항목이 좁혀집니다."
 date: 2026-11-10T11:22:45+09:00
-lastmod: 2026-08-12
+lastmod: 2026-11-10
 draft: false
 categories: ["기타"]
 tags: ["계약·분쟁", "비용·견적"]
@@ -158,6 +158,17 @@ disclaimer_type: "legal_info"
 **Q. 장기수선충당금이 갑자기 올랐는데 세대가 줄일 수 있나요?**
 
 개별 세대가 줄일 수 있는 항목이 아닙니다. 요율은 관리규약으로, 적립액은 장기수선계획으로 정해지므로 재계획이나 요율 인상이 있으면 단지 전체가 함께 오릅니다. 다만 산정 근거는 열람으로 확인할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [아파트 관리비, 고지서에서 꼭 볼 항목 9가지](https://plainpedia.com/homesense/posts/apartment-management-fee-items/)
+- [전기요금 누진제, 여름에 폭탄 되는 3단계 원리](https://plainpedia.com/homesense/posts/electricity-progressive-rate-tiers/)
+- [트렌드 따라야 세련될까? 유행과 본질 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/interior-trend-vs-timeless/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

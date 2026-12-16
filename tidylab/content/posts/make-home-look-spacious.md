@@ -156,6 +156,17 @@ disclaimer_type: "none"
 
 수평 표면 위 노출 물건 3개 이하, 한 공간의 주요 색 3색 이내, 가구 높이 단계 3단계 이내로 맞추는 자가 점검 규칙입니다. 세 축을 동시에 지키면 물건을 크게 버리지 않아도 시선이 정돈돼 체감 공간이 넓어집니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [물건을 자꾸 못 찾는 집, 정리 규칙 없는 탓 3가지](https://plainpedia.com/tidylab/posts/cant-find-things-at-home/)
+- [정리하고 또 사게 되는 집, 빈 공간이 부른 소비 3가지](https://plainpedia.com/tidylab/posts/declutter-rebuy-empty-space/)
+- [정리가 끝없이 반복되는 집, 총량을 못 줄인 3가지](https://plainpedia.com/tidylab/posts/endless-tidying-reduce-volume/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [Surface lightness influences perceived room height](https://pubmed.ncbi.nlm.nih.gov/20401809/) — Quarterly Journal of Experimental Psychology (Oberfeld, Hecht & Gamer, 2010)

@@ -4,7 +4,7 @@ slug: "energy-grade-power-bill"
 description: "가전 에너지효율등급 1등급과 5등급의 전기료 차이를 냉장고·세탁기·에어컨 공식 라벨 수치로 계산하고, 자취방에서 등급 프리미엄을 몇 년 만에 회수하는지 사용빈도 기준으로 정리했습니다."
 summary: "1등급은 5등급보다 전력을 30~60% 덜 쓰지만, 프리미엄 회수 속도는 가전마다 다릅니다. 24시간 켜두는 냉장고는 몇 년 안에 회수되고, 가끔 돌리는 세탁기는 등급보다 가격을 봐야 합니다."
 date: 2026-11-30T04:53:54+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-30
 draft: false
 categories: ["자취 가전 선택"]
 tags: ["자취가전", "생활비·예산"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 **5등급 가전을 사면 안 되나요?**
 요즘 냉장고·에어컨은 최저효율기준이 강화돼 시장에 5등급 자체가 거의 없습니다. 실제 비교는 1등급과 3~4등급 사이에서 이뤄지며, 상시 가동 가전이라면 그래도 1등급이 회수됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [1인 가구 가전, 전기료 아끼는 용량·등급 기준 4가지](https://plainpedia.com/soloroom/posts/solo-appliance-capacity-guide/)
+- [에어프라이어 vs 전자레인지, 원룸에 뭐가 먼저일까](https://plainpedia.com/soloroom/posts/airfryer-vs-microwave-studio/)
+- [으뜸효율 가전 환급, 1등급 사고 10% 돌려받기](https://plainpedia.com/soloroom/posts/high-efficiency-appliance-rebate/)
+- [원룸 가전 배치, 자리·전기·소음 3대 제약 푸는 법](https://plainpedia.com/soloroom/posts/studio-appliance-placement-guide/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

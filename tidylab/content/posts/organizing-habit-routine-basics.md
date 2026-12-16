@@ -226,3 +226,15 @@ BJ Fogg의 B = MAP 공식을 정리 상황에 대입하면 이해가 쉽습니�
 - [넛지(Nudge)의 정책 설계 시 활용 사례 및 시사점](https://www.kipf.re.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000007635&fileSn=0) — 한국조세재정연구원(KIPF)
 
 이 글의 최종 확인일은 2026년 7월 9일입니다. 인용된 연구와 수치에 변경 사항이 확인되면 내용을 갱신합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [하루 5분 정리 루틴, 부담 없이 시작하는 법](https://plainpedia.com/tidylab/posts/five-minute-tidy-routine/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- [표면 비우기 습관, 식탁·현관부터 지키기](https://plainpedia.com/tidylab/posts/clear-flat-surfaces-habit/)
+- [저녁 리셋 타임, 자기 전 10분 정리 루틴](https://plainpedia.com/tidylab/posts/evening-reset-tidy-routine/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

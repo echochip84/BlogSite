@@ -4,7 +4,7 @@ slug: "food-disposer-maintenance-cost"
 description: "열풍건조·건조분쇄·미생물 음식물처리기 3종의 6개월 전기료와 필터·미생물제 비용을 소비자원 시험값으로 환산해 계산했습니다. 본체값보다 소모품에서 갈리는 이유를 짚습니다."
 summary: "음식물처리기의 진짜 비용은 본체가 아니라 6개월마다 반복되는 전기·소모품에서 갈립니다. 3종을 같은 사용량으로 계산해 어느 집에 어떤 방식이 덜 후회되는지 판단 기준을 제시합니다."
 date: 2026-08-11T14:00:22+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["살림 도구 비교"]
 tags: ["생활비용", "주방위생"]
@@ -136,6 +136,17 @@ disclaimer_type: "none"
 
 **Q. 지자체 보조금은 어떤 방식이든 받을 수 있나요?**
 감량률 요건을 충족한 건조식·건조분쇄식·미생물식은 대체로 대상이지만, 하수관으로 흘려보내는 싱크대 오물분쇄기는 제외되는 경우가 많습니다. 구매 전 거주지 시·군·구 공고 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전 vs 수동 도구, 가구 구성과 생활 패턴에서 판단이 갈리는 기준](https://plainpedia.com/homecraft/posts/appliance-vs-manual-tool-choice/)
+- [가전 소비전력 W로 월 전기료 계산, 누진 3구간 반영](https://plainpedia.com/homecraft/posts/appliance-watt-electricity-cost/)
+- [렌탈 vs 구매, 정수기·공기청정기·비데 3종 비용 분기점 비교](https://plainpedia.com/homecraft/posts/rental-vs-buy-appliance-breakeven/)
+- [살림 도구 선택의 기본 원리, 소재·용도·교체주기 3축으로 판단하기](https://plainpedia.com/homecraft/posts/household-tool-selection-criteria/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

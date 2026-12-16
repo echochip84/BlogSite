@@ -4,7 +4,7 @@ slug: "closet-shoe-odor-humidity"
 description: "옷장 신발장 냄새 습기 제거 방법을 원인 진단부터 정리합니다. 방향제로는 왜 재발하는지, 냄새 유형을 습기형과 세균형으로 나눠 활성탄·베이킹소다·실리카겔 중 무엇을 언제 써야 하는지 4단계 순서로 알려드립니다."
 summary: "퀴퀴한 옷장·신발장 냄새는 방향제가 아니라 습기라는 발생원을 먼저 잡아야 사라집니다. 냄새 유형을 습기형과 세균형으로 진단한 뒤 비우기·건조·흡습·흡취 4단계 순서로 처리하는 것이 핵심입니다."
 date: 2026-11-17T05:37:20+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-17
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림", "곰팡이습기"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 
 **천연 탈취재는 얼마 만에 교체해야 하나요?**
 제품이 아니라 상태로 판단하는 것이 정확합니다. 실리카겔은 색이 변하면 전자레인지나 햇볕에 말려 재사용하고, 활성탄은 한두 달에 한 번 햇볕에 말려 흡착한 냄새를 털어내며, 베이킹소다와 커피찌꺼기는 흡습으로 굳으면 교체합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- [카펫·러그 냄새, 소재별로 세탁 가능 여부가 갈리는 판단 기준 3가지](https://plainpedia.com/homecraft/posts/carpet-rug-odor-by-material/)
+- [오래돼 굳은 얼룩, 되살려 빼는 3단계와 포기 기준](https://plainpedia.com/homecraft/posts/revive-old-set-stains/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "interior-payment-schedule"
 description: "인테리어 대금 지급 순서에서 계약금과 착수금을 합친 선지급이 50%를 넘고 잔금이 20% 미만이면, 하자나 공사 중단 때 돈으로 협상할 수단이 사라집니다. 위험노출률로 안전한 지급 구조를 직접 따져 봅니다."
 summary: "선지급(계약금+착수금)은 총공사비의 50% 이하로 묶고, 잔금은 20% 이상 남겨 두세요. 잔금은 공사 마무리와 하자 보수를 압박할 수 있는 사실상 유일한 실효 수단입니다."
 date: 2026-08-10T19:42:57+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-10
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "비용·견적", "시공업체"]
@@ -154,6 +154,17 @@ disclaimer_type: "legal_info"
 
 **Q. 공정률 연동 지급은 어떻게 요구하나요?**
 각 지급 시점을 날짜가 아니라 완성된 공정(철거 완료, 목공 완료 등)에 연동해 계약서에 적으면 됩니다. 국가 공사계약에서도 기성검사로 완성된 부분만큼 대가를 지급하는 방식을 쓰며, 민간 인테리어도 같은 원리를 계약서에 넣을 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 구두 계약, 계약서 없으면 커지는 분쟁 3가지](https://plainpedia.com/homesense/posts/interior-no-contract-disputes/)
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- [전화 견적만 받아도 될까? 실측 생략하면 커지는 분쟁 이유](https://plainpedia.com/homesense/posts/site-measurement-importance-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

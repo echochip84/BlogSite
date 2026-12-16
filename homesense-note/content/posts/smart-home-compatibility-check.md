@@ -4,7 +4,7 @@ slug: "smart-home-compatibility-check"
 description: "스마트 플러그·조명·도어락을 샀는데 앱 연동이 안 되는 진짜 원인은 통신규격·허브·와이파이·생태계 4가지입니다. 사기 전에 확인할 호환성 기준을 실제 사례로 정리했습니다."
 summary: "스마트홈 기기가 연동되지 않는 이유는 제품 불량이 아니라 통신규격·허브·와이파이 대역·앱 생태계 4가지 어긋남입니다. 구매 전 이 4가지를 순서대로 확인하면 대부분 예방됩니다."
 date: 2026-08-25T16:52:38+09:00
-lastmod: 2026-08-10
+lastmod: 2026-08-25
 draft: false
 categories: ["제품 추천"]
 tags: ["가전제품", "인테리어기초"]
@@ -131,6 +131,17 @@ Q. 지그비 기기는 왜 공유기에 바로 안 붙나요?
 Q. 구글홈에 등록한 기기를 아이폰 홈 앱에서도 쓰고 싶은데 가능한가요?
 
 그 기기가 매터를 지원하면 공유 코드로 두 앱 모두에 등록해 함께 제어할 수 있습니다. 매터를 지원하지 않는 구형 기기는 원칙적으로 한 생태계에만 묶이며, 홈브릿지 같은 별도 서버를 직접 구축해야 우회 연동이 가능합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [도어락 종류, 번호키·지문 어떤 걸 고를까?](https://plainpedia.com/homesense/posts/door-lock-type-guide/)
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
+- [붙박이 가구, 맞추기 전 놓치기 쉬운 점 4가지](https://plainpedia.com/homesense/posts/built-in-furniture-order-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

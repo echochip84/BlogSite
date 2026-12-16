@@ -32,7 +32,7 @@
     {{ with .Params.cover }}
       {{ with .image }}
         <div class="post-cover mb-3">
-          <img src="{{ . }}" alt="{{ $.Params.cover.alt | default $.Title }}" class="img-fluid rounded" loading="lazy">
+          <img src="{{ . }}" alt="{{ $.Params.cover.alt | default $.Title }}" class="img-fluid rounded" loading="eager" fetchpriority="high" decoding="async">
           {{ with $.Params.cover.caption }}
             <p class="post-cover-caption text-muted small mt-1">{{ . | markdownify }}</p>
           {{ end }}

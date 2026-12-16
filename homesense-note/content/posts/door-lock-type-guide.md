@@ -4,7 +4,7 @@ slug: "door-lock-type-guide"
 description: "번호키·지문·카드·스마트 도어락을 방식별 보안과 편의로 비교하고, 교체 전 반드시 확인할 문 두께·백셋 호환과 KC 인증 기준까지 정리했습니다. 가구 유형별 선택 기준과 비용 시나리오로 바로 판단하세요."
 summary: "도어락은 방식보다 문 규격 호환을 먼저 확인해야 실패 없이 교체합니다. 이 글은 번호키·지문·푸시풀·스마트 방식을 보안과 비용으로 비교하고 가구 유형별 선택 기준을 제시합니다."
 date: 2026-11-01T13:27:36+09:00
-lastmod: 2026-08-12
+lastmod: 2026-11-01
 draft: false
 categories: ["제품 추천"]
 tags: ["가전제품", "인테리어기초"]
@@ -146,6 +146,17 @@ disclaimer_type: "none"
 
 **Q. 번호키와 푸시풀 중 무엇이 더 편한가요?**
 손이 자유롭지 않은 상황이 잦다면 푸시풀이 편합니다. 손잡이를 밀거나 당기는 동작만으로 열리기 때문입니다. 다만 푸시풀은 모티스 구조가 커서 문 규격 제약이 크고 가격도 높아, 편의와 호환·비용을 함께 따져야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [스마트홈 기기, 사놓고 연동 안 되는 이유 4가지](https://plainpedia.com/homesense/posts/smart-home-compatibility-check/)
+- [정수기 직수·저수조, 가족 수로 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/water-purifier-direct-vs-tank/)
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

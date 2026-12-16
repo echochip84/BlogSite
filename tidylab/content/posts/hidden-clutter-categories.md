@@ -4,7 +4,7 @@ slug: "hidden-clutter-categories"
 description: "옷장만 비워선 집이 가벼워지지 않습니다. 약·화장품·케이블·서류처럼 서랍과 수납장 속에 숨은 물건 카테고리 8곳을 전수 점검하는 판단 기준과 유통기한·보관 의무·올바른 폐기 채널까지, 눈에 안 띄는 짐을 줄이는 실전 방법을 정리했습니다."
 summary: "집이 안 가벼워지는 이유는 부피 큰 옷이 아니라 개수 많고 눈에 안 띄는 숨은 카테고리가 그대로이기 때문입니다. 약·화장품·케이블·서류·판촉물 등 8개 축적처를 유통기한과 재발급 가능 여부로 전수 점검하면 총량이 실제로 줄어듭니다."
 date: 2026-08-02T09:38:44+09:00
-lastmod: 2026-07-24
+lastmod: 2026-08-02
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초", "공간활용"]
@@ -156,6 +156,17 @@ disclaimer_type: "none"
 **Q. 안 쓰는 케이블과 충전기는 어디에 버려야 하나요?**
 
 종량제봉투에 넣지 말고 주민센터나 행정복지센터에 비치된 폐(소형)가전 수거함에 배출하는 것이 원칙입니다. 케이블에는 재활용 가능한 구리 등 금속이 들어 있어 일반 쓰레기로 버리면 자원이 소각되고, 소형 전자제품 화재 위험도 있기 때문입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- [비싸게 산 물건 못 버릴 때, 매몰비용 함정](https://plainpedia.com/tidylab/posts/sunk-cost-trap-declutter/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

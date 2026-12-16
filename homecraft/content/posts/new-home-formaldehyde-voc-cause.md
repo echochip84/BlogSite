@@ -4,7 +4,7 @@ slug: "new-home-formaldehyde-voc-cause"
 description: "새집 냄새의 정체는 포름알데히드와 VOC입니다. 발생원인 자재 등급, 온도가 방출을 늘리는 원리, 베이크아웃과 맞통풍 환기까지 줄이는 세 가지 원칙을 확인일 기준 공식 자료로 정리했습니다."
 summary: "새집 냄새는 포름알데히드와 VOC이며 시간이 지난다고 저절로 빠지지 않습니다. 발생원 차단, 강제 방출·배출, 지속 환기의 세 원칙으로 접근해야 합니다."
 date: 2026-08-22T11:30:41+09:00
-lastmod: 2026-07-17
+lastmod: 2026-08-22
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -161,6 +161,17 @@ E1은 국내에서 실내 가구용으로 허용되는 최소 기준일 뿐 가�
 **임신부나 영유아가 있으면 어떻게 해야 하나요?**
 
 영유아·고령자·알레르기 질환자는 같은 농도에서도 증상이 더 크게 나타나는 민감군입니다. 입주 시기를 늦춰 방출량이 높은 초기를 피하거나, 입주 전 실내공기질 측정과 베이크아웃을 충분히 반복하는 방법을 함께 고려하시고, 증상이 있으면 의료기관 상담을 받으시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [하수구 냄새가 올라오는 집, 트랩 건조·배관 틈 원인별 차단법 3가지](https://plainpedia.com/homecraft/posts/drain-odor-block-by-cause/)
+- [얼룩 전처리 골든타임, 묻은 직후 10분 안에 해야 할 3가지 원칙](https://plainpedia.com/homecraft/posts/stain-first-response-golden-time/)
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

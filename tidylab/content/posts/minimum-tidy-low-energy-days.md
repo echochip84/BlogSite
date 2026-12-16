@@ -4,7 +4,7 @@ slug: "minimum-tidy-low-energy-days"
 description: "정리 의욕 없는 날, 집 전체를 방치하면 며칠 뒤 몇 시간짜리 복구가 기다립니다. 무너짐만 막는 최소 유지선 세 곳과 그 과학적 근거, 방치 복구 비용까지 정리했습니다."
 summary: "의욕이 바닥인 날의 정답은 전부 치우기도 전부 포기하기도 아닙니다. 평면 한 곳·싱크대·바닥 동선 세 곳만 지키면 완전 붕괴를 막을 수 있습니다."
 date: 2026-07-21T08:49:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -136,6 +136,17 @@ disclaimer_type: "medical_info"
 **무기력이 며칠씩 이어지면 최소 유지선도 소용없지 않나요?**
 
 며칠 이상 일상 기능이 떨어지고 즐겁던 일에도 흥미가 사라진다면 단순한 피로가 아닐 수 있습니다. 이때는 정리 방법의 문제가 아니므로 정신건강복지센터(1577-0199)나 의료기관 상담을 함께 고려하는 것이 좋습니다. 작은 성취를 반복해 통제감을 회복하는 것과 전문 상담은 병행할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 안 하는 배우자와 사는 법, 갈등 줄이는 기준](https://plainpedia.com/tidylab/posts/spouse-organizing-conflict/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -143,3 +143,14 @@ L씨가 세 견적서를 항목별로 하나하나 나란히 대조해보니, �
 - 인테리어 업체 선정 실패 5가지 사례 — INDPICK
 - 인테리어 업체 고르는 법부터 견적 상세 꿀팁까지 — 월급쟁이부자들
 - 인테리어 25년 경력자가 경고한다 — AJD
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [같은 집 견적이 2배 차이 나는 진짜 이유 4가지](https://plainpedia.com/homesense/posts/interior-quote-gap-reasons/)
+- [평당 단가 낮으면 저렴할까? 포함 범위 따져야 하는 이유](https://plainpedia.com/homesense/posts/per-pyeong-price-comparison-pitfall/)
+- [세금계산서 안 해주는 업체, 현금거래 위험 4가지](https://plainpedia.com/homesense/posts/cash-deal-no-tax-invoice/)
+- [인테리어 분쟁 환급 기준, 소비자분쟁해결기준 4가지](https://plainpedia.com/homesense/posts/interior-dispute-refund-standards/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "everyday-tidy-home-habits"
 description: "손님 전 급한 정리가 반복된다면 의지가 아니라 습관 설계 문제입니다. 벼락치기의 숨은 시간 비용을 계산하고, 평소에 자동으로 깔끔함이 유지되는 5가지 습관을 원리와 함께 정리했습니다."
 summary: "손님 올 때만 몰아 치우는 패턴은 의지가 약해서가 아니라 계기와 자리가 없어서 생깁니다. 표면 비우기·원위치·1분 규칙·5분 리셋·총량 관리 다섯 습관이 벼락치기를 없앱니다."
 date: 2026-11-19T01:16:27+09:00
-lastmod: 2026-08-21
+lastmod: 2026-11-19
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -152,6 +152,17 @@ disclaimer_type: "none"
 
 **Q. 정리수납 대행을 부르면 이 습관 문제가 해결되나요**?
 대행은 쌓인 물건을 한 번에 정리해 출발선을 만들어 주지만, 유입을 줄이고 자리를 지키는 습관이 없으면 다시 원래대로 돌아옵니다. 대행은 리셋 수단으로 쓰고, 그 뒤 다섯 습관으로 상태를 유지하는 조합이 비용 대비 효과가 가장 큽니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [정리 잘하는 사람의 공통 습관 5가지, 의지가 아니다](https://plainpedia.com/tidylab/posts/organized-people-habits/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

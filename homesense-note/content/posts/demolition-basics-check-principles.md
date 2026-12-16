@@ -141,3 +141,14 @@ disclaimer_type: "none"
 - 산업안전보건기준에 관한 규칙 — 국가법령정보센터
 - 건설폐기물의 처리 등에 관한 업무처리지침 — 국가법령정보센터
 - 건축법 시행령 (대수선의 범위) — 국가법령정보센터
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [인테리어 업체 vs 개인 시공팀, 30평 넘으면 답이 갈린다](https://plainpedia.com/homesense/posts/interior-company-vs-private-team-30pyeong/)
+- [공사 완료 후, 잔금 치르기 전 확인할 하자 점검 7가지](https://plainpedia.com/homesense/posts/final-payment-defect-checklist/)
+- [인테리어 공사 소음, 층간소음처럼 항의받을까? 4가지](https://plainpedia.com/homesense/posts/interior-construction-noise-complaint/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

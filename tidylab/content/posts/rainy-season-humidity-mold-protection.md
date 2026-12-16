@@ -183,3 +183,14 @@ disclaimer_type: "none"
 - [장마철 가전제품 관리 방법](https://www.korea.kr/news/policyNewsView.do?newsId=148890117) — 대한민국 정책브리핑
 
 최종 확인일: 이 글 최종 확인일 기준
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [방충·방습제 종류 비교, 보관함에 뭐가 맞나](https://plainpedia.com/tidylab/posts/moth-repellent-desiccant-guide/)
+- [제습기·가습기 비수기 보관, 곰팡이 냄새 막는 관리](https://plainpedia.com/tidylab/posts/dehumidifier-humidifier-storage-care/)
+- [에어컨 겨울철 방치, 곰팡이·냄새 없이 넘기는 관리법](https://plainpedia.com/tidylab/posts/aircon-offseason-mold-care/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

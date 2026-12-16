@@ -4,7 +4,7 @@ slug: "minimalist-maximalist-fit"
 description: "미니멀 맥시멀 비교로 고민 중이라면 정답을 찾기 전에 성향부터 봐야 합니다. 극대화형·만족화형 진단과 3가지 축으로 미니멀·맥시멀·혼합형 중 나에게 맞는 삶을 정하는 실전 기준을 정리했습니다."
 summary: "미니멀은 모두의 정답이 아니라 성향과 가족 구성에 따라 달라집니다. 극대화형·만족화형 진단과 3가지 축으로 미니멀·맥시멀·혼합형 중 자신에게 맞는 쪽을 고르는 방법을 담았습니다."
 date: 2026-07-27T13:11:24+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-27
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 **Q. 혼합형은 그냥 어중간한 것 아닌가요?**
 
 어중간함이 아니라 영역별 차등 설계입니다. 매일 쓰는 핵심 살림은 미니멀하게 줄여 관리 부담을 낮추고, 취미나 자기표현 영역은 맥시멀하게 채우는 방식입니다. 극단 하나를 집 전체에 강요하는 것보다 성향과 생활에 맞물리는 경우가 많습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
+- [종이책 vs 전자책, 미니멀 집에 맞는 선택은](https://plainpedia.com/tidylab/posts/paper-ebook-minimal-choice/)
+- [SNS 속 미니멀 집과 내 집이 다른 진짜 이유](https://plainpedia.com/tidylab/posts/minimal-home-vs-sns/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

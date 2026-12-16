@@ -4,7 +4,7 @@ slug: "built-in-furniture-order-mistakes"
 description: "붙박이 가구 선택 시 결로·잔존가치·실측·품질보증 네 가지를 맞추기 전에 확인하는 법. 시공비 100만~200만 원과 연간 실부담 계산 프레임까지 공식 기준으로 정리했습니다."
 summary: "붙박이 가구는 벽면 위치와 거주 기간부터 확인해야 합니다. 결로, 잔존가치 0, 실측 오차, 품질보증 기간 네 가지가 만족의 절반을 좌우합니다."
 date: 2026-07-25T11:25:28+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-25
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택", "인테리어기초"]
@@ -163,6 +163,17 @@ disclaimer_type: "legal_info"
 
 **시스템옷장은 결로 걱정이 없나요?**
 붙박이장보다 유리하지만 완전히 자유롭지는 않습니다. 벽에서 살짝 떨어져 통풍이 되는 구조라 정체 공기층이 덜 생기는 편이나, 외벽에 바짝 붙이고 옷을 가득 채우면 뒷면 온도가 낮아져 곰팡이가 생길 수 있습니다. 어떤 수납이든 외벽 접면에서는 통풍이 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

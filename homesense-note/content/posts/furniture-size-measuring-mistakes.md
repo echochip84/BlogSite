@@ -4,7 +4,7 @@ slug: "furniture-size-measuring-mistakes"
 description: "수납가구 사이즈를 잘못 재면 배송 진입 실패, 문·서랍 개폐 불가, 벽 설치 오차 세 가지 문제가 생깁니다. 설치공간·배송동선·사용여유 3중 치수를 재는 법과 반품 비용까지 공식 기준으로 정리했습니다."
 summary: "수납가구는 놓을 자리 가로·세로만 재면 안 되고 배송 동선, 문 개폐, 통풍 여유까지 세 겹으로 재야 합니다. 이 글은 가장 흔한 세 가지 사이즈 실수와 실측 3단계, 반품 비용을 공식 기준으로 정리합니다."
 date: 2026-07-21T08:54:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["제품 추천"]
 tags: ["시공업체", "자재선택"]
@@ -170,6 +170,17 @@ disclaimer_type: "none"
 **Q. 서랍장은 폭 말고 무엇을 더 확인해야 하나요?**
 
 서랍이 빠져나올 앞 인출 공간을 확인해야 합니다. 서랍은 몸통 깊이만큼 앞으로 빠지므로, 서랍장 앞에 그만큼의 여유가 없으면 서랍을 끝까지 열지 못합니다. 문이 마주 보는 벽이나 다른 가구와 겹치지 않는지도 함께 확인합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- [싼 장판 깔았다가 냄새·눌림 생기는 이유 3가지](https://plainpedia.com/homesense/posts/cheap-flooring-odor-dent-causes/)
+- [커튼·블라인드 치수, 흔한 실수 막는 법 3가지](https://plainpedia.com/homesense/posts/curtain-blind-measuring-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

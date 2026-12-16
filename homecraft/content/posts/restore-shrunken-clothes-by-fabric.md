@@ -4,7 +4,7 @@ slug: "restore-shrunken-clothes-by-fabric"
 description: "건조기에 옷이 줄었다고 바로 버리지 마세요. 면·울·스판덱스의 수축 원리가 다르고 복원 가능성도 다릅니다. 소재별 수축률과 헤어컨디셔너 담금 등 복원 방법을 정리했습니다."
 summary: "면과 울은 컨디셔너를 푼 미온수에 담가 사방으로 늘리면 부분 복원됩니다. 스판덱스 혼방은 열 변성이라 복원할 수 없습니다."
 date: 2026-07-29T12:21:07+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-29
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 
 **Q. 왜 두 번째 건조부터는 덜 줄어드나요?**
 제조 과정에서 실에 걸려 있던 장력이 첫 세탁·건조에서 대부분 풀리기 때문입니다. 시험 데이터상 전체 수축량의 70~90퍼센트가 첫 1~3회에 집중되고 5회차쯤 안정됩니다. 그래서 한 번 줄어든 옷을 복원한 뒤에는 그다음부터 크게 변형되지 않습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- [건조기에 넣으면 안 되는 옷 12가지, 라벨 기호와 소재별 판단 기준](https://plainpedia.com/homecraft/posts/dryer-unsafe-clothes-check/)
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- [세탁물 곰팡이 얼룩, 소재별 제거 가능 여부와 3단계 처리 순서](https://plainpedia.com/homecraft/posts/mold-stain-fabric-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

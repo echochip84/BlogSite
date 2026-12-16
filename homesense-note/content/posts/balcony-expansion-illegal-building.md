@@ -4,7 +4,7 @@ slug: "balcony-expansion-illegal-building"
 description: "허가 없이 발코니를 난간선 밖으로 내밀어 확장하면 무허가 증축으로 위반건축물이 됩니다. 시정명령이 날아온 뒤 이행강제금 계산법과 원상복구·양성화 갈림길, 대출·매매까지 번지는 실제 비용을 한 집주인의 사례로 시간순으로 짚어 드립니다."
 summary: "발코니를 원래 난간선 밖으로 내밀어 확장하면 무허가 증축에 해당해 시정명령과 이행강제금이 반복 부과됩니다. 이행강제금은 5회 상한이 폐지돼 시정할 때까지 매년 나오므로, 통지서를 받으면 원상복구와 양성화 가능성부터 따져야 합니다."
 date: 2026-11-12T10:20:26+09:00
-lastmod: 2026-08-13
+lastmod: 2026-11-12
 draft: false
 categories: ["최신 정보"]
 tags: ["계약·분쟁", "인테리어기초"]
@@ -154,6 +154,17 @@ disclaimer_type: "legal_info"
 
 **Q. 원상복구하면 그동안 낸 이행강제금은 돌려받나요?**
 이미 부과·납부된 이행강제금은 환급되지 않습니다. 다만 시정을 완료하면 그 이후로는 더 부과되지 않고, 건축물대장의 위반건축물 표시도 말소됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 전 건축 규제, 꼭 확인할 허가 기준 5가지](https://plainpedia.com/homesense/posts/home-repair-permit-rules/)
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [집수리 세금, 돌려받는 절세·증빙 원리 5가지](https://plainpedia.com/homesense/posts/home-repair-tax-saving/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

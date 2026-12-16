@@ -4,7 +4,7 @@ slug: "ikea-muji-storage-modular"
 description: "이케아와 무인양품 수납을 모듈 규격, 가격, 조합 자유도 세 축으로 비교합니다. 무지의 통일 서랍 모듈과 이케아의 저가 다품목이 각각 어떤 공간에서 유리한지, 브랜드를 하나로 통일하기 전에 확인해야 할 실측 기준과 공간별 총비용 계산까지 정리했습니다."
 summary: "수납 브랜드를 하나로 통일할 때는 종류가 많은 이케아보다 폭 규격이 통일된 무인양품이 서랍 조합에 유리하고, 계절 대량 보관은 저가인 이케아 삼라가 총비용에서 앞섭니다. 이 글에서 두 브랜드의 규격·가격 비교표와 공간별 통일 비용 계산을 확인하실 수 있습니다."
 date: 2026-07-18T09:55:54+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-18
 draft: false
 categories: ["수납용품 비교"]
 tags: ["정리기초", "수납용품"]
@@ -168,3 +168,14 @@ disclaimer_type: "none"
 - [SAMLA 삼라 시리즈](https://www.ikea.com/kr/ko/cat/samla-series-12553/) — 이케아
 - [KUGGIS 쿠기스 시리즈](https://www.ikea.com/kr/ko/cat/kuggis-series-31607/) — 이케아
 - [수납/정리 생활용품 카탈로그](https://www.ikea.com/kr/ko/cat/small-storage-organisers-st007/) — 이케아
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [트롤리 vs 붙박이 선반, 좁은 집 이동 수납](https://plainpedia.com/tidylab/posts/trolley-vs-shelf-storage/)
+- [리빙박스 투명 vs 불투명, 뭘 골라야 하나](https://plainpedia.com/tidylab/posts/living-box-clear-vs-opaque/)
+- [플라스틱 vs 부직포 수납함, 습기·내구 비교](https://plainpedia.com/tidylab/posts/plastic-vs-nonwoven-storage-box/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

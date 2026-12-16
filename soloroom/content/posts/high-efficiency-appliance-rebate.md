@@ -4,7 +4,7 @@ slug: "high-efficiency-appliance-rebate"
 description: "으뜸효율 가전 환급은 취약계층만 받는 제도가 아닙니다. 소득 제한 없이 1등급 가전 구매액의 10퍼센트를 개인 최대 30만 원까지 돌려받는 방법과, 취약계층·소상공인 지원과의 차이, 에너지캐시백 병행까지 자취생 기준으로 정리했습니다."
 summary: "으뜸효율 가전 환급은 소득 제한 없이 누구나 1등급 구매액의 10퍼센트를 개인 최대 30만 원까지 받는 제도입니다. 취약계층 전용이라는 오해, 30만 원 한도가 개인 기준이라는 점, 에너지캐시백과의 병행을 자취생 관점에서 짚었습니다."
 date: 2026-11-02T16:30:05+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-02
 draft: false
 categories: ["자취 가전 선택"]
 tags: ["자취가전", "생활비·예산"]
@@ -171,6 +171,17 @@ disclaimer_type: "none"
 **환급 신청은 언제까지 해야 하나요?**
 
 제품 구매일로부터 60일 이내에 신청해야 합니다. 2026년 사업은 1월 1일 이후 구매분까지 소급 신청을 받지만, 60일이 지나면 소급 대상이라도 접수되지 않습니다. 예산이 소진되면 기간 내라도 조기 마감되므로 구매 직후 바로 신청하는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [1인 가구 가전, 전기료 아끼는 용량·등급 기준 4가지](https://plainpedia.com/soloroom/posts/solo-appliance-capacity-guide/)
+- [에너지효율등급 1등급, 5등급과 전기료 얼마나 차이날까](https://plainpedia.com/soloroom/posts/energy-grade-power-bill/)
+- [원룸 가전 배치, 자리·전기·소음 3대 제약 푸는 법](https://plainpedia.com/soloroom/posts/studio-appliance-placement-guide/)
+- [10년 넘은 자취 가전, 수리와 교체 갈림 기준](https://plainpedia.com/soloroom/posts/appliance-repair-vs-replace/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

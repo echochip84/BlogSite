@@ -4,7 +4,7 @@ slug: "clutter-hotspot-drop-zone"
 description: "치워도 수요일이면 다시 쌓이는 식탁·소파·현관 콘솔. 24평 아파트 민서 씨의 평일 저녁을 따라가며 물건 쌓이는 자리가 동선 위에 생기는 원리를 짚고, 표면 비우기 습관과는 다른 임시 지정 자리 처방과 비용까지 구체적으로 정리했습니다."
 summary: "물건이 쌓이는 건 게을러서가 아니라 동선상 손을 놓는 지점에 내려놓을 자리가 없어서입니다. 표면을 비우는 습관 대신 그 지점에 임시 지정 자리를 만드는 것이 처방입니다."
 date: 2026-11-04T12:36:15+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-04
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["공간활용", "정리기초"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 
 **Q. 지정 바구니에 물건이 넘치면 어떻게 하나요?**
 바구니가 넘치는 건 실패가 아니라 비울 시점을 알려주는 신호로 설계하는 것이 핵심입니다. 용량을 일부러 작게 잡고, 넘치기 직전을 주 1회 비우기 트리거로 삼으면 됩니다. 무한정 큰 수납함은 오히려 방치를 부릅니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [정리하다 만 물건이 쌓이는 3곳, 임시 자리 없애기](https://plainpedia.com/tidylab/posts/clutter-drop-zones/)
+- [물건을 자꾸 못 찾는 집, 정리 규칙 없는 탓 3가지](https://plainpedia.com/tidylab/posts/cant-find-things-at-home/)
+- [물건이 계속 늘어나는 이유와 유입 막는 4규칙](https://plainpedia.com/tidylab/posts/stop-stuff-piling-up/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

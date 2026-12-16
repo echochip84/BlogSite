@@ -4,7 +4,7 @@ slug: "sash-leak-cause-liability"
 description: "새시 틈으로 물이 새면 결로인지 누수인지부터 갈립니다. 실리콘 경화·배수구멍 막힘·외벽 균열을 구분하는 신호와, 전유부분·공용부분 책임이 나뉘는 판정 기준을 판례와 비용까지 정리했습니다."
 summary: "새시 누수는 발생 위치·계절성·물의 성질로 결로·외벽 균열과 구분할 수 있습니다. 창틀 코킹 탈락은 대체로 전유부분 소유주 책임이며, 외벽·옥상 원인은 관리주체 책임으로 갈립니다."
 date: 2026-07-18T09:47:37+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-18
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수", "자재선택", "계약·분쟁"]
@@ -153,6 +153,17 @@ disclaimer_type: "legal_info"
 **Q. 아랫집에서 우리 집 때문에 샌다고 하는데 바로 배상해야 하나요?**
 
 원인이 우리 집 창틀 코킹으로 특정되면 배상 책임이 발생할 수 있지만, 그 전에 원인 부위부터 객관적으로 확인하셔야 합니다. 외벽 등 공용부분이 원인일 수 있고 원인이 불분명하면 공용부분으로 추정되므로, 성급히 인정하기보다 누수탐지 결과와 사진으로 부위를 먼저 특정하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [누수는 무조건 윗집 책임일까? 책임 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/waterproofing-failure-downstairs-leak-responsibility/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

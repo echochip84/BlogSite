@@ -4,7 +4,7 @@ slug: "move-in-inspection-agency-vs-self"
 description: "신축 아파트 입주 사전점검, 대행 비용과 셀프 준비물을 실비로 비교하고 하자 유형·시간·분쟁 가능성 3가지 기준으로 판단하는 방법을 정리했습니다."
 summary: "사전점검 대행이냐 셀프냐는 예산이 아니라 하자 유형·내 시간·분쟁 가능성 세 조건으로 갈립니다. 대행은 30평 기준 21만~45만 원, 셀프는 준비물 2만~3만 원으로 실비 차이가 큽니다."
 date: 2026-08-11T06:53:16+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-11
 draft: false
 categories: ["하자 대응"]
 tags: ["비용·견적", "시공업체", "하자보수"]
@@ -134,6 +134,17 @@ disclaimer_type: "none"
 
 **대행을 부르면 세대주가 같이 안 가도 되나요?**
 현장에 따라 다릅니다. 일부 건설사는 대행업체 단독 출입을 제한하고 계약자 동행이나 전문 자격 확인을 요구합니다. 대행을 맡기더라도 계약자 본인이 동행해야 하는 경우가 많으므로, 예약 전 단지 안내문에서 출입 규정을 확인하시는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [구축 아파트 매수 전, 숨은 하자 점검 항목 8가지](https://plainpedia.com/homesense/posts/old-apartment-hidden-defect-check/)
+- [건물 하자 vs 시공 하자, 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/defect-type-check-criteria/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

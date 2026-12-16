@@ -4,7 +4,7 @@ slug: "small-studio-look-bigger"
 description: "좁은 원룸을 넓어 보이게 만드는 것은 가구 크기가 아니라 드러난 바닥 면적과 시선 거리입니다. 6평 실측 기준으로 미니 가구의 함정, 큰 가구 통일 배치, 명도 설계까지 계산과 사례로 정리했습니다."
 summary: "방을 넓어 보이게 하는 핵심은 바닥 노출과 시선 통로 두 가지입니다. 미니 가구를 흩뿌리는 대신 큰 가구를 벽으로 통일하고 명도를 높이면 6평도 체감상 훨씬 넓어집니다."
 date: 2026-12-11T04:11:25+09:00
-lastmod: 2026-07-16
+lastmod: 2026-12-11
 draft: false
 categories: ["원룸 인테리어"]
 tags: ["공간활용", "자취기초"]
@@ -181,6 +181,17 @@ disclaimer_type: "none"
 **다리 달린 가구가 왜 넓어 보이나요?**
 
 가구 아래로 바닥이 이어져 보이면 시선이 끊기지 않고 바닥 면적이 실제보다 넓게 인식됩니다. 서랍이 바닥까지 꽉 막힌 가구는 그 자리만큼 바닥을 삭제하는 셈입니다. 침대나 소파처럼 부피가 큰 가구일수록 다리가 있는 제품의 개방감 효과가 큽니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
+- [원룸 이사 비용, 30만원 아끼는 절약 포인트 6가지](https://plainpedia.com/soloroom/posts/studio-moving-cost-save/)
+- [혼자 사는 집 안전, 입주 첫날 점검할 9가지](https://plainpedia.com/soloroom/posts/solo-home-safety-move-in-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

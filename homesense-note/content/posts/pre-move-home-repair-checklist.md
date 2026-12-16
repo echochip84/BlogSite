@@ -218,3 +218,14 @@ disclaimer_type: "none"
 - [보일러 교체 시기와 비용 — 2026년 가이드](https://strongsulbi.com/info-boiler-replace-guide/) — 강한설비
 
 이 글의 최종 확인일은 2026년 7월 9일입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [업체가 하자보수 거부, 대응 순서 4단계](https://plainpedia.com/homesense/posts/defect-repair-refusal-response/)
+- [공사 완료 후, 잔금 치르기 전 확인할 하자 점검 7가지](https://plainpedia.com/homesense/posts/final-payment-defect-checklist/)
+- [인테리어 전 집 상태 점검, 공사 범위 갈리는 6가지](https://plainpedia.com/homesense/posts/pre-remodel-home-inspection/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "heating-cost-cut-one-degree"
 description: "난방비 절감법은 수십 가지지만 전부 설정 온도 1도당 약 7%라는 하나의 저울로 환산됩니다. 습도·보일러 모드·콘덴싱 교체·가스 캐시백을 1도 기준으로 점수화해 우선순위를 정리했습니다."
 summary: "난방비 절감법은 모두 설정 온도 1도당 약 7%라는 공통 단위로 환산할 수 있습니다. 이 글은 다섯 가지 방법을 1도 저울에 올려 어디부터 손대야 효과가 큰지 순서를 매깁니다."
 date: 2026-11-02T09:12:53+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-02
 draft: false
 categories: ["기타"]
 tags: ["비용·견적"]
@@ -146,6 +146,17 @@ disclaimer_type: "none"
 
 **Q. 도시가스 캐시백은 어떻게 신청하나요?**
 한국가스공사 도시가스 절약 캐시백(K-가스 캐시백) 공식 홈페이지에서 비대면으로 신청합니다. 전년 같은 기간 대비 3% 이상 절감이 조건이며, 자동 적용이 아니라 신청 기간 내에 직접 접수해야 지급됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준](https://plainpedia.com/homesense/posts/air-purifier-vs-ventilation-criteria/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [로봇청소기 vs 일반청소기, 유지비로 갈리는 선택](https://plainpedia.com/homesense/posts/robot-vacuum-vs-regular-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

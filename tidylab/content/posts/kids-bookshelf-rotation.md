@@ -4,7 +4,7 @@ slug: "kids-bookshelf-rotation"
 description: "그림책·전집이 책장을 넘쳐도 아이는 몇 권만 반복해 봅니다. 지금 읽는 책만 전면 노출하고 나머지는 순환시키는 아이 책장 정리 기준을 연구 근거와 계산으로 정리했습니다."
 summary: "책은 다 꽂는 것이 아니라 지금 읽는 8~10권만 표지가 보이게 세우고 나머지는 순환시킵니다. 전집이 넘치는 방일수록 노출과 보관을 나누는 기준이 독서량을 좌우합니다."
 date: 2026-07-21T08:57:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["아이방 정리법"]
 tags: ["아이방정리", "정리기초"]
@@ -157,6 +157,17 @@ disclaimer_type: "none"
 **안 읽는 전집, 처분해도 될까요?**
 
 처분 전에 순환 배치를 한 사이클 먼저 시도해 보길 권합니다. 책등만 보이던 전집을 표지가 보이게 돌려 노출했는데도 여러 주기 동안 손이 가지 않으면 그때 중고 판매·기부·도서관 대여 전환을 검토하는 편이 낫습니다. 노출을 안 바꾼 채 안 읽는 책으로 판정하면 멀쩡한 책을 잘못 처분하기 쉽습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [아이 책장, 전면 책장 vs 일반 책장 비교](https://plainpedia.com/tidylab/posts/kids-bookshelf-front-vs-standard/)
+- [아이가 안 치우는 습관, 잔소리 없이 바꾸는 법](https://plainpedia.com/tidylab/posts/kids-tidy-habit-no-nagging/)
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

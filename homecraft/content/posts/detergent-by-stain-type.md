@@ -4,7 +4,7 @@ slug: "detergent-by-stain-type"
 description: "세제가 헷갈리는 건 종류가 많아서가 아니라 오염의 산·알칼리 성질을 몰라서입니다. 기름때엔 알칼리, 물때엔 산성으로 반대로 맞추는 오염 5유형별 세제 선택 기준과 1kg당 실제 원가, 만능세제와의 비용 비교까지 근거와 함께 정리했습니다."
 summary: "오염은 산성 계열과 알칼리성 계열로 갈리고, 세정력은 반대 성질의 세제를 맞출 때 나옵니다. 만능 세제로 뭉개는 대신 기름때·물때·단백질·색소·복합때 5유형에 세제를 맞추면 힘도 비용도 절반으로 줄어듭니다."
 date: 2026-07-29T09:02:34+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-29
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림", "세탁관리"]
@@ -144,6 +144,17 @@ disclaimer_type: "none"
 **세제가 산성인지 알칼리성인지 어디서 확인하나요?** 제품 뒷면 표시사항의 액성 또는 성상 항목을 보면 됩니다. 식품용 기구·용기 세척제는 위생용품의 기준 및 규격에 따라 pH 6.0~10.5 범위로 관리되며 산성·중성·알칼리성 등으로 표기됩니다. 이 한 줄만 확인해도 그 세제가 어떤 오염에 맞는지 대략 판단할 수 있습니다.
 
 **구연산·과탄산소다·베이킹소다 3종이면 집안 청소가 다 되나요?** 대부분의 생활 오염은 이 3종으로 커버됩니다. 산성인 구연산은 물때·비누때에, 알칼리성인 베이킹소다·세스퀴소다는 기름때에, 과탄산소다는 색소·착색과 살균에 각각 맞습니다. 단 한꺼번에 섞어 쓰는 게 아니라 오염 유형별로 나눠 써야 하고, 단백질 오염만은 효소 세제가 따로 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- [베이킹소다·구연산·과탄산소다, 섞으면 안 되는 조합과 이유](https://plainpedia.com/homecraft/posts/natural-cleaner-mixing/)
+- [면·합성·울·린넨, 소재별 세탁 온도와 세제가 다른 이유](https://plainpedia.com/homecraft/posts/fabric-care-wash-temperature/)
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

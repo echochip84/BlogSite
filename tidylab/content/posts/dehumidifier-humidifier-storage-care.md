@@ -4,7 +4,7 @@ slug: "dehumidifier-humidifier-storage-care"
 description: "제습기·가습기를 철 지나 넣어뒀다가 이듬해 곰팡이 냄새로 고생하는 이유와, 물통·필터·진동자 세척과 완전 건조로 냄새를 원천 차단하는 보관법을 비용까지 계산해 정리했습니다."
 summary: "곰팡이 냄새의 원인은 보관 장소가 아니라 넣기 전 남은 수분입니다. 세척·완전 건조·습기 낮은 저장처 3단계만 지키면 이듬해 재구매·분해청소 비용을 아낄 수 있습니다."
 date: 2026-11-16T14:57:02+09:00
-lastmod: 2026-08-23
+lastmod: 2026-11-16
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -161,6 +161,17 @@ disclaimer_type: "medical_info"
 
 **Q. 보관 장소는 어디가 가장 나쁜가요?**
 습기가 차기 쉬운 베란다 바닥, 창고 구석, 싱크대 하부장처럼 통풍이 안 되고 결로가 생기는 곳이 가장 나쁩니다. 통풍이 되고 습도가 낮은 실내 수납장 상단을 우선 고려하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [에어컨 겨울철 방치, 곰팡이·냄새 없이 넘기는 관리법](https://plainpedia.com/tidylab/posts/aircon-offseason-mold-care/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [전기장판·온수매트 보관, 열선 고장과 화재 막는 법](https://plainpedia.com/tidylab/posts/electric-mat-storage-safe/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "post-cooking-cleanup-order"
 description: "요리 후 주방 정리 순서를 굳는 속도 기준으로 다시 짭니다. 기름 튐·국물 자국이 식으며 굳고 산화하는 원리부터 즉시 닦을 것과 미뤄도 될 것, 5분 순서까지 정리했습니다."
 summary: "기름과 국물은 식는 순간부터 굳고 산화해 시간이 지날수록 제거가 어려워집니다. 요리 직후 따뜻할 때 온도·상태 순서대로 5분만 훑으면 세제도 힘도 크게 줄어듭니다."
 date: 2026-11-15T13:58:56+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-15
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["청소루틴", "주방위생"]
@@ -158,6 +158,17 @@ disclaimer_type: "none"
 **요리 직후 5분 정리를 하면 주말 대청소는 안 해도 되나요?**
 
 일상 오염의 대부분은 줄일 수 있지만 후드 내부, 타일 줄눈, 오래 눌어붙은 찌든 때 같은 누적 오염은 별도 관리가 필요합니다. 다만 매일 5분 정리를 유지하면 대청소의 빈도와 강도가 크게 낮아져, 전용 세제와 장시간 문지르는 노동을 상당 부분 없앨 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 살림 입문, 조리·보관·정리 3축으로 잡는 기본기 7가지](https://plainpedia.com/homecraft/posts/kitchen-basics-cook-store-tidy/)
+- [코팅 프라이팬 수명, 벗겨지기 전에 잡는 관리 습관 5가지](https://plainpedia.com/homecraft/posts/nonstick-pan-lifespan-care/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- [스테인리스 냄비 눌어붙음, 예열·기름·온도 순서만 바꾸면 달라진다](https://plainpedia.com/homecraft/posts/stainless-pan-preheat-oil-order/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

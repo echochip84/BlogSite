@@ -4,7 +4,7 @@ slug: "new-semester-kids-room-checklist"
 description: "새 학기 아이방 체크리스트를 예쁜 인테리어가 아니라 아이 몸에 맞춘 책상·의자, 학습 동선, 스스로 정리하는 수납 기준으로 정리했습니다. KS 규격과 비용까지 담아 개학 전 8가지를 한 번에 점검합니다."
 summary: "새 학기 아이방 준비의 핵심은 신체 적합, 학습 동선, 자율 정리 세 가지입니다. 이 글은 개학 전 확인할 8가지를 우선순위 순으로 공식 기준과 함께 정리했습니다."
 date: 2026-08-07T11:40:33+09:00
-lastmod: 2026-07-30
+lastmod: 2026-08-07
 draft: false
 categories: ["아이방 정리법"]
 tags: ["아이방정리", "정리기초", "수납용품"]
@@ -165,6 +165,17 @@ disclaimer_type: "none"
 **Q. 형제가 방을 함께 쓰는데 어떻게 나누면 좋을까요?**
 
 각자의 책상과 수납을 분명히 구분하는 것이 먼저입니다. 낮은 책장이나 커튼, 파티션으로 시야를 부드럽게 나누되 방 전체를 막지는 않게 하고, 수납 바구니에는 각자의 이름 라벨을 붙여 물건 경계를 명확히 합니다. 공용 물건은 가운데 공용 자리를 따로 만들어 두면 다툼이 줄어듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [연령별 아이방 정리, 3살과 7살이 다른 이유](https://plainpedia.com/tidylab/posts/kids-room-organizing-by-age/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "binge-cleaning-distribute"
 description: "몰아서 정리하다 매번 지쳐 다시 미루게 되나요? 몰아서 정리 습관을 되돌림 속도별 3구역으로 쪼개 하루 몇 분 분산으로 옮기는 실행법과, 몰아치기와 분산의 1년 소요 시간을 직접 계산해 비교합니다."
 summary: "정리는 쌓는 일이 아니라 되돌리는 게임이라 몰아치기는 리바운드로 되돌아옵니다. 집을 되돌아오는 속도에 따라 일일·주간·계절 3구역으로 나눠 배정하면 몰아치기의 부하를 분산할 수 있습니다."
 date: 2026-11-09T12:06:41+09:00
-lastmod: 2026-08-13
+lastmod: 2026-11-09
 draft: false
 categories: ["정리 습관법"]
 tags: ["정리기초"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 **분산하려고 마음먹어도 자꾸 잊어버립니다. 어떻게 해야 하나요?**
 정리를 별도 계획이 아니라 이미 매일 하는 행동 뒤에 붙이는 신호로 묶으면 됩니다. 예를 들어 저녁 설거지가 끝나면 곧바로 식탁을 비운다는 식의 조건-행동 연결은, 연구상 목표만 세운 경우보다 실행 확률을 두세 배 높였습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [디지털도 어수선한 사람, 파일·사진 정리 습관](https://plainpedia.com/tidylab/posts/digital-declutter-photo-reset/)
+- [정리 잘하는 사람의 공통 습관 5가지, 의지가 아니다](https://plainpedia.com/tidylab/posts/organized-people-habits/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

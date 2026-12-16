@@ -4,7 +4,7 @@ slug: "small-room-closet-space-fix"
 description: "작은 방 옷장 부족을 새 옷장 없이 푸는 법을 정리했습니다. 옷장 속 데드스페이스, 방 안 숨은 공간, 옷 부피 세 축으로 나눠 실제 비용과 확보 수납량까지 비교해 안내합니다."
 summary: "작은 방 옷장 부족은 옷장을 키우는 문제가 아니라 옷장 속 빈틈·방 안 숨은 공간·옷 부피 세 가지를 다시 설계하는 문제입니다. 이 글은 세 축을 비용과 함께 비교해 판단 기준을 제시합니다."
 date: 2026-07-21T08:57:28+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-21
 draft: false
 categories: ["공간 인테리어"]
 tags: ["공간인테리어"]
@@ -175,6 +175,17 @@ disclaimer_type: "none"
 **정리수납 전문가를 부르는 게 나을까요?**
 
 물건 양을 스스로 못 줄이겠거나 수납 동선 설계가 막막할 때 유효합니다. 숨고 기준 정리수납 컨설팅 평균은 건당 약 51.7만 원, 기본 정리는 시간당 3~5만 원 선입니다. 다만 전문가가 다녀가도 물건 총량을 줄이지 않으면 다시 리바운드하므로, 비우기 판단은 결국 본인 몫이라는 점을 감안하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [다용도실 인테리어, 공간 활용법 3가지](https://plainpedia.com/homesense/posts/utility-room-space-ideas/)
+- [좁은 거실, 넓어 보이게 만드는 배치 3가지](https://plainpedia.com/homesense/posts/narrow-living-room-layout-tips/)
+- [주방 수납 부족, 해결하는 아이디어 4가지](https://plainpedia.com/homesense/posts/kitchen-storage-shortage-ideas/)
+- [채광 부족한 방, 밝게 만드는 방법 4가지](https://plainpedia.com/homesense/posts/brighten-dark-room-lighting/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -9,6 +9,24 @@
   {{ with site.GetPage "/disclaimer" }}{{ $disclaimerURL = .RelPermalink }}{{ end }}
   {{ $contactURL := "contact/" | relURL }}
   {{ with site.GetPage "/contact" }}{{ $contactURL = .RelPermalink }}{{ end }}
+  <nav class="footer-network-links d-flex justify-content-center flex-wrap gap-2 mb-2 small" aria-label="Plainpedia 네트워크">
+    <a href="https://plainpedia.com/">Plainpedia 허브</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://plainpedia.com/homesense/">홈센스 노트</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://plainpedia.com/tidylab/">정리수납 연구소</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://plainpedia.com/homecraft/">살림의 정석</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://plainpedia.com/soloroom/">자취 생활 백서</a>
+  </nav>
+  <nav class="footer-tool-links d-flex justify-content-center flex-wrap gap-2 mb-2 small" aria-label="무료 계산기">
+    <a href="https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/">월세 세액공제 계산기</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://plainpedia.com/homesense/tools/interior-cost-calculator/">인테리어 견적 계산기</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://plainpedia.com/homecraft/tools/appliance-tco-calculator/">가전 전기료·TCO 계산기</a>
+  </nav>
   <nav class="footer-policy-links d-flex justify-content-center flex-wrap gap-2 mb-2" aria-label="Policy links">
     <a href="{{ $aboutURL }}">소개</a>
     <span aria-hidden="true">·</span>

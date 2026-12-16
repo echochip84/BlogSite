@@ -4,7 +4,7 @@ slug: "floor-cleaning-by-material"
 description: "바닥 재질별 청소법과 세제 선택 기준을 소재의 pH 관점에서 정리했습니다. 대리석에 쓰면 안 되는 산성 세제, 원목의 물기 관리, 타일 줄눈까지 손상 원리와 복구 비용으로 설명합니다."
 summary: "바닥 청소의 기준은 세제가 아니라 소재의 pH와 물기입니다. 대리석엔 산성 세제 금지, 원목엔 물기 최소, 타일은 줄눈 관리가 핵심입니다."
 date: 2026-11-12T16:29:30+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-12
 draft: false
 categories: ["청소 노하우"]
 tags: ["기초살림", "청소루틴"]
@@ -158,3 +158,14 @@ disclaimer_type: "none"
 - [마루 종류 및 하자별 보수 방법](https://www.lxzin.com/styling/style-guide/detail/4630) — LX Z:IN
 
 최종 확인일: 2026-07-17
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- [욕실 물때, 흰색·분홍·검정 색깔별로 세제와 대응법이 다르다](https://plainpedia.com/homecraft/posts/bathroom-stain-by-color/)
+- [타일 줄눈 곰팡이, 락스로 안 빠질 때 시도할 3가지 단계별 방법](https://plainpedia.com/homecraft/posts/tile-grout-mold-removal-steps/)
+- [무향 세제 vs 일반 세제, 아이 있는 집 기준 4가지](https://plainpedia.com/homecraft/posts/fragrance-free-detergent-kids/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->

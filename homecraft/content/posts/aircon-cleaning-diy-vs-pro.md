@@ -4,7 +4,7 @@ slug: "aircon-cleaning-diy-vs-pro"
 description: "에어컨 청소 셀프와 업체 분해청소는 손대는 부위가 다릅니다. 벽걸이 7만원 견적의 실제 내역과 셀프 원가를 비교하고, 7만원을 쓰는 편이 합리적인 조건 세 가지를 기준으로 정리했습니다."
 summary: "셀프 청소는 필터·냉각핀 표면, 업체는 송풍팬·열교환기 내부를 다룹니다. 내부 곰팡이 신호·분해청소 경과 연수·거주자 호흡기 취약성 중 두 가지 이상이면 벽걸이 7만원 분해청소가 합리적입니다."
 date: 2026-07-29T11:40:57+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-29
 draft: false
 categories: ["청소 노하우"]
 tags: ["살림도구", "기초살림"]
@@ -156,6 +156,17 @@ disclaimer_type: "none"
 **Q. 벽걸이 7만원, 스탠드 13만원인데 왜 이렇게 차이가 나나요?**
 
 분해해야 하는 부품 수와 작업 시간, 세척할 표면적이 다르기 때문입니다. 스탠드형과 천장형은 송풍팬과 열교환기가 크고 분해 단계가 많아 인건비가 더 붙습니다. 대수와 오염도, 실외기 포함 여부에 따라 견적이 더 올라갈 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [가전제품 셀프 청소 입문, 에어컨부터 세탁기까지 부위별 관리 기준](https://plainpedia.com/homecraft/posts/appliance-self-cleaning-guide/)
+- [에어컨 필터 셀프 청소, 모델별 분리법과 건조 실수 3가지](https://plainpedia.com/homecraft/posts/aircon-filter-diy-drying-mistakes/)
+- [입주 청소 셀프 vs 전문업체, 30평 비용 차이는?](https://plainpedia.com/homecraft/posts/move-in-cleaning-cost-compare/)
+- [셀프 탈취 vs 전문 업체, 비용·효과 기준으로 판단이 갈리는 조건](https://plainpedia.com/homecraft/posts/odor-removal-diy-vs-pro/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

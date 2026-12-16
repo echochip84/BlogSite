@@ -135,3 +135,14 @@ disclaimer_type: "none"
 - 실내건축·창호 공사 표준계약서 — 공정거래위원회
 - 인테리어 견적서 — 항목별 확인 포인트 정리 — LifeBase
 - 집수리사업 지원 가이드라인(2023.2) — 국토교통부
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [강마루 vs 강화마루, 반려동물 있는 집이면 답이 바뀐다](https://plainpedia.com/homesense/posts/gangmaru-vs-ganghwamaru-pet-home/)
+- [인테리어 구두 계약, 계약서 없으면 커지는 분쟁 3가지](https://plainpedia.com/homesense/posts/interior-no-contract-disputes/)
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

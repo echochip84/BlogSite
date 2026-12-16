@@ -4,7 +4,7 @@ slug: "stop-chair-clothes-pile"
 description: "의자 옷 쌓기는 게으름이 아니라 미룬 판단입니다. 한 번 입은 옷 전용 자리를 만드는 4단계로 방 전체로 번지는 옷 무덤의 흐름을 끊는 실전 기준을 정리했습니다."
 summary: "의자 위 옷 무덤은 게으름이 아니라 세탁도 옷장도 아닌 애매한 옷의 판단을 미룬 결과입니다. 한 번 입은 옷 전용 자리를 만드는 4단계로 이 흐름을 끊습니다."
 date: 2026-09-09T13:11:30+09:00
-lastmod: 2026-08-08
+lastmod: 2026-09-09
 draft: false
 categories: ["정리 습관법"]
 tags: ["옷장정리", "정리기초"]
@@ -138,6 +138,17 @@ disclaimer_type: "none"
 
 **Q. 가족이 함께 쓰는 방인데도 이 방법이 통하나요?**
 사람마다 중간 자리를 따로 두는 것이 좋습니다. 자리 하나를 공유하면 누구 옷인지 판단이 다시 끼어들어 미룸이 생깁니다. 색이 다른 옷걸이나 칸으로 각자의 자리를 시각적으로 구분해 두면 판단할 거리가 줄어듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리해도 원상복귀되는 집, 유지 시스템 5단계](https://plainpedia.com/tidylab/posts/organizing-maintenance-system-5-steps/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

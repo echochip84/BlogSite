@@ -167,3 +167,14 @@ disclaimer_type: "none"
 - [소비자분쟁해결기준](https://www.law.go.kr/법령/소비자분쟁해결기준) — 공정거래위원회
 
 이 글의 최종 확인일 기준으로 작성됐습니다. 법령·기준이 변경될 수 있으므로 계약 전 해당 기관 사이트에서 최신 내용을 재확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [반셀프 vs 풀시공, 30평 기준 비용 차이](https://plainpedia.com/homesense/posts/semi-diy-vs-full-contractor-cost/)
+- [셀프 인테리어 전, 다치지 않으려면 확인할 5가지](https://plainpedia.com/homesense/posts/diy-interior-safety-checklist/)
+- [업체 첫 미팅, 안 물어보면 손해 보는 질문 5가지](https://plainpedia.com/homesense/posts/interior-first-meeting-questions/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

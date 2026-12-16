@@ -4,7 +4,7 @@ slug: "indoor-humidity-control-basics"
 description: "곰팡이·결로·건조·정전기가 반복되는 집의 공통 원인은 습도입니다. 적정 40~60%를 만드는 원리부터 이슬점 계산, 환기 타이밍, 습도계 위치까지 공식 자료로 정리해 제습기·가습기를 켜기 전에 무엇부터 손봐야 하는지 알려드립니다."
 summary: "실내 습도는 사계절 40~60%가 기준이며, 이 범위만 지켜도 곰팡이·결로·건조 문제의 절반이 사라집니다. 다만 그 첫 단추는 제습기·가습기가 아니라 환기 타이밍, 수증기 발생원 관리, 가전 위치 조정입니다."
 date: 2026-07-24T11:35:50+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-24
 draft: false
 categories: ["계절 살림법"]
 tags: ["기초살림", "곰팡이습기"]
@@ -206,3 +206,14 @@ disclaimer_type: "none"
 - [적절한 실내 온도와 습도 유지](https://www.nhis.or.kr/magazin/165/html/sub2.html) — 국민건강보험공단
 - [실내생활 늘어나는 겨울철, 공기질 관리 어떻게?](https://www.korea.kr/news/policyNewsView.do?newsId=148909591) — 대한민국 정책브리핑(문화체육관광부)
 - [실내 부유 곰팡이 농도와 온·습도 상관성 분석 연구](http://joie.or.kr/journal/article.php?code=84567) — 한국실내환경학회지
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [장마철 실내 습기, 제습기 없이도 잡는 환기·동선 5단계](https://plainpedia.com/homecraft/posts/rainy-season-humidity-ventilation/)
+- [겨울 결로가 반복되는 집, 창문·벽·가구 위치별 원인과 차단 순서](https://plainpedia.com/homecraft/posts/winter-condensation-by-location/)
+- [제습기 vs 에어컨 제습, 전기료·제습량·소음 조건별 선택 기준](https://plainpedia.com/homecraft/posts/dehumidifier-vs-aircon-cost/)
+- [계절별 살림 전환 루틴, 봄·여름·가을·겨울 핵심 관리축 7가지](https://plainpedia.com/homecraft/posts/seasonal-home-care-routine/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->

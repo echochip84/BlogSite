@@ -4,7 +4,7 @@ slug: "split-order-vs-turnkey"
 description: "30평대 리모델링에서 공정을 직접 나눠 맡길지 한 업체에 통째로 맡길지 못 정하셨나요. 분리발주와 일괄도급의 비용 구조와 하자 책임 차이, 어떤 조건에서 무엇이 유리한지 실제 계산으로 짚어 드립니다."
 summary: "분리발주는 중간 마진이 없어 싸 보이지만 공정 조율과 하자 책임이 발주자에게 넘어옵니다. 30평대에서는 시간·공정 지식·하자 리스크 세 조건으로 방식을 가르는 것이 실제 손익을 결정합니다."
 date: 2026-12-01T05:06:59+09:00
-lastmod: 2026-11-09
+lastmod: 2026-12-01
 draft: false
 categories: ["업체 견적"]
 tags: ["비용·견적", "시공업체", "인테리어기초"]
@@ -141,6 +141,17 @@ disclaimer_type: "legal_info"
 
 **일괄도급에서 관리비 마진은 보통 얼마나 붙나요?**
 업계 견적서에서는 통상 공사비의 10~20% 안팎이 현장 관리·간접비로 관찰됩니다. 공식 고시가 아니라 견적 비교에서 읽히는 범위입니다. 이 마진은 빼앗기는 돈이 아니라 공정 조율과 단일 하자 책임을 사는 대가라는 점을 함께 보셔야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [종합 인테리어 vs 부분 시공, 총비용 갈리는 기준](https://plainpedia.com/homesense/posts/full-vs-partial-renovation-cost/)
+- [인테리어 플랫폼 vs 직접 계약, 수수료로 갈리는 차이](https://plainpedia.com/homesense/posts/platform-vs-direct-interior-contract/)
+- [인테리어 업체 vs 개인 시공팀, 30평 넘으면 답이 갈린다](https://plainpedia.com/homesense/posts/interior-company-vs-private-team-30pyeong/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인
 

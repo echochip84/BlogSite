@@ -4,7 +4,7 @@ slug: "shirt-sweat-stain-by-part"
 description: "흰 셔츠 깃과 겨드랑이 누런때는 같은 땀 얼룩이 아닙니다. 깃은 피지·각질, 겨드랑이는 데오드란트 알루미늄염이 원인이라 전처리가 다릅니다. 표백 전에 밟아야 하는 부위별 3단계 순서와 세제 선택 기준을 공식 자료로 정리했습니다."
 summary: "셔츠 깃 누런때는 피지·단백질, 겨드랑이 노란 얼룩은 데오드란트 알루미늄염이 주범이라 원인 물질이 다릅니다. 그래서 표백제부터 쓰지 말고 부위별로 효소·계면활성제·산 중화 전처리를 먼저 한 뒤 마지막에 표백해야 재발하지 않습니다."
 date: 2026-07-27T11:56:22+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-27
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 **부위별 전처리에 드는 비용은 얼마나 되나요?**
 집에서 쓰는 재료 기준으로는 회당 몇백 원 수준입니다. 과탄산소다는 1kg에 5천 원 안팎이라 한 번 담그는 데 약 100원, 백식초와 효소 세제를 더해도 셔츠 한 벌 전처리가 수백 원을 넘지 않습니다. 반면 누런때를 방치해 셔츠를 새로 사면 벌당 수만 원이 들기 때문에, 30초 판별과 몇백 원의 전처리가 결과적으로 훨씬 경제적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- [니트·울 세탁, 늘어남 없이 돌리는 온도·코스·건조 조건 4가지](https://plainpedia.com/homecraft/posts/knit-wool-wash-no-stretch/)
+- [세탁물 곰팡이 얼룩, 소재별 제거 가능 여부와 3단계 처리 순서](https://plainpedia.com/homecraft/posts/mold-stain-fabric-by-material/)
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

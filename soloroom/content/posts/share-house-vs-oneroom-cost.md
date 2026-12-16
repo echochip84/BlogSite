@@ -4,7 +4,7 @@ slug: "share-house-vs-oneroom-cost"
 description: "셰어하우스가 원룸보다 무조건 싸다는 말은 절반만 맞습니다. 보증금·공과금·통신·식비까지 합친 24개월 총비용으로 계산하면 차이가 줄거나 역전되는 경우를 실제 숫자로 비교하고, 성향별 선택 기준까지 정리했습니다."
 summary: "표면 월세가 아니라 24개월 총소유비용으로 보면 셰어와 원룸의 격차는 생각보다 작습니다. 비용·사생활·갈등비용을 함께 저울질하는 판단 기준을 제시합니다."
 date: 2026-11-22T05:38:30+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-22
 draft: false
 categories: ["룸메이트 생활법"]
 tags: ["방구하기·이사", "자취기초", "생활비·예산"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 
 **혼자 계약하는 원룸과 셰어, 보증금 떼일 위험은 어느 쪽이 큰가요?**
 원룸은 전입신고와 확정일자로 대항력·우선변제권을 직접 확보할 수 있어 보증금 보호 장치가 명확합니다. 셰어하우스는 계약 형태에 따라 권리 구조가 달라지므로, 계약서상 임차인 명의와 보증금 반환 주체가 누구인지 확인하는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [룸메이트 구하기, 후회 없이 시작하는 6단계 순서](https://plainpedia.com/soloroom/posts/find-roommate-6-steps/)
+- [룸메이트 갈등, 손절 부르는 5가지와 해결 순서](https://plainpedia.com/soloroom/posts/roommate-conflict-rule-reset/)
+- [룸메이트 계약, 공동명의와 전대차 차이 3가지](https://plainpedia.com/soloroom/posts/roommate-cosign-vs-sublease/)
+- [룸메이트 보증금, 1/n로 나누면 생기는 문제 2가지](https://plainpedia.com/soloroom/posts/roommate-deposit-split-name/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

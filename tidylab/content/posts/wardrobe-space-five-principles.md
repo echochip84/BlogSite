@@ -203,3 +203,15 @@ disclaimer_type: "none"
 - [겨울 옷 압축 보관 주의사항](https://www.allurekorea.com/2019/02/18/%EA%B2%A8%EC%9A%B8%EC%98%B7-%EC%95%95%EC%B6%95-%EB%B3%B4%EA%B4%80%ED%95%B4%EB%8F%84-%EB%90%A0%EA%B9%8C/) — 얼루어 코리아
 
 이 글의 최종 확인일 기준 자료입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [안 입는 옷 판별법, 1년 규칙의 함정](https://plainpedia.com/tidylab/posts/one-year-rule-clothes-trap/)
+- [옷걸이 종류 비교, 옷 안 망가지는 선택](https://plainpedia.com/tidylab/posts/hanger-types-comparison/)
+- [압축팩 vs 수납상자, 계절옷 보관 비교](https://plainpedia.com/tidylab/posts/seasonal-clothes-storage-compare/)
+- [옷이 많아도 입을 게 없는 이유와 해결법](https://plainpedia.com/tidylab/posts/closet-full-nothing-to-wear/)
+- [옷장 습기·곰팡이, 장마철 옷 지키는 법](https://plainpedia.com/tidylab/posts/monsoon-closet-mold-prevention/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

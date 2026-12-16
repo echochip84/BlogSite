@@ -4,7 +4,7 @@ slug: "one-in-one-out-rule"
 description: "비우기를 반복해도 물건이 다시 차오르는 이유와, 하나 사면 하나 버리기 원칙으로 유입을 1대 1로 묶는 방법을 정리했습니다. 통계청 소비지출 수치와 실행의도 연구를 근거로 종류·강도를 조절해 자기 상황에 맞게 습관화하는 기준까지 담았습니다."
 summary: "물건이 다시 늘어나는 건 비우기를 덜 해서가 아니라 들어오는 양을 통제하지 않아서입니다. 하나 사면 하나 버리기는 유입과 배출을 1대 1로 묶어 총량을 일정하게 지키는 규칙이며, 종류와 강도를 조절해 자기 상황에 맞게 적용하는 것이 핵심입니다."
 date: 2026-11-13T09:47:11+09:00
-lastmod: 2026-08-21
+lastmod: 2026-11-13
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프", "정리기초"]
@@ -149,6 +149,17 @@ disclaimer_type: "none"
 **하나 버렸으니 하나 사도 된다는 생각이 드는데 괜찮은가요?**
 
 그 생각이 드는 순간 규칙이 절제 장치가 아니라 구매를 정당화하는 면죄부로 뒤집힌 것입니다. 원인원아웃의 목적은 새 물건을 사기 위해 버리는 것이 아니라 총량을 지키는 것입니다. 버릴 물건이 있으니 사도 된다가 아니라, 정말 필요한가를 먼저 통과한 물건만 사고 그다음 하나를 내보내는 순서여야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [공짜로 받은 사은품, 집을 채우는 함정 3가지](https://plainpedia.com/tidylab/posts/freebie-clutter-trap/)
+- [사서 소유 vs 구독·렌탈, 미니멀엔 뭐가 유리할까](https://plainpedia.com/tidylab/posts/own-vs-subscribe-minimalism/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

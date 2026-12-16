@@ -4,7 +4,7 @@ slug: "youth-rent-support-conditions"
 description: "청년 월세 지원이 2026년 상시 사업으로 바뀌며 청약통장 요건이 사라졌습니다. 만19~34세·소득·재산·주거 4가지 신청 조건과 실제 지원액 계산까지 공식 기준으로 정리했습니다."
 summary: "청년 월세 지원은 2026년 상시 사업으로 전환되며 청약통장 요건이 폐지됐습니다. 소득·재산·주거 조건만 맞으면 월 최대 20만 원을 24개월간 받을 수 있습니다."
 date: 2026-11-11T11:59:55+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-11
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["생활비·예산", "자취기초"]
@@ -133,6 +133,17 @@ disclaimer_type: "financial_info"
 
 **지자체 청년 월세 지원과 같이 받을 수 있나요?**
 같은 월세에 대한 중복 수급은 원칙적으로 불가합니다. 지자체 사업이나 주거급여 등 다른 주거비 지원을 받고 있다면 조정 대상이 되므로 신청 전 복지로에서 중복 여부를 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전세보증금 반환보증, 원룸 세입자 가입 조건 3가지](https://plainpedia.com/soloroom/posts/studio-deposit-return-guarantee/)
+- [원룸 월세 vs 전세, 사회초년생 유리한 기준 5가지](https://plainpedia.com/soloroom/posts/wolse-jeonse-compare-guide/)
+- [월세 세액공제, 자취 첫해 최대 17% 돌려받는 법](https://plainpedia.com/soloroom/posts/rent-tax-credit-first-year/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

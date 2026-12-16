@@ -4,7 +4,7 @@ slug: "bathroom-humidity-mold-timing"
 description: "환풍기를 24시간 돌려도 욕실 곰팡이가 반복된다면 습도 수치가 아니라 습기가 표면에 머문 시간이 문제입니다. 곰팡이 발아를 좌우하는 수분활성도와 샤워 직후 20분 집중 환기의 원리, 24시간 상시 가동과의 효과·전기요금 비교를 공식 기준으로 정리했습니다."
 summary: "곰팡이는 습도 스파이크가 아니라 표면이 젖은 채로 머문 시간이 길어질 때 발아합니다. 샤워 직후 20분간 물기를 제거하고 집중 환기해 표면을 낮추면, 24시간 환풍기 상시 가동보다 적은 전기로 발아 시계를 매일 리셋할 수 있습니다."
 date: 2026-12-13T04:20:07+09:00
-lastmod: 2026-07-19
+lastmod: 2026-12-13
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["곰팡이습기", "청소루틴"]
@@ -164,6 +164,17 @@ disclaimer_type: "none"
 
 **물기만 닦으면 환기는 안 해도 되나요?**
 물기 제거와 환기는 역할이 달라 둘 다 필요합니다. 스퀴지로 벽·바닥·거울의 물막을 걷어내면 표면 수분이 즉시 줄지만, 공기 중에 남은 수증기는 환기로 내보내야 벽 위쪽과 천장, 실리콘 이음새의 습기가 빠집니다. 물기 제거로 환기 시간을 크게 줄일 수 있을 뿐 환기를 완전히 대체하지는 못합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 환풍기 소음, 먼지 축적이 원인일 때 셀프 청소 순서](https://plainpedia.com/homecraft/posts/bathroom-fan-noise-dust-cleaning/)
+- [샤워 후 2분 루틴 체크리스트 6항목, 물때·곰팡이 동시에 막는 습관](https://plainpedia.com/homecraft/posts/shower-drying-routine-check/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

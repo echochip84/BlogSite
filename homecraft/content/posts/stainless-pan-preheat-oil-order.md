@@ -4,7 +4,7 @@ slug: "stainless-pan-preheat-oil-order"
 description: "스테인리스 냄비 눌어붙음은 소재가 아니라 온도와 투입 순서 문제입니다. 예열·기름·재료의 3단계 온도 기준과 라이덴프로스트 원리, 눌은 자국 제거법, 코팅으로 돌아갈지 판단하는 비용까지 공식 시험 자료로 정리했습니다."
 summary: "스테인리스 눌어붙음은 예열 부족과 기름·재료 투입 순서 때문에 생깁니다. 물방울이 수은 구슬처럼 구르는 약 190도에서 기름을 두르고 실온 재료를 넣으면 코팅 없이도 눌어붙지 않습니다."
 date: 2026-08-02T00:37:15+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-02
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -161,6 +161,17 @@ disclaimer_type: "none"
 **이미 눌어붙어 생긴 검은 자국은 어떻게 지우나요?**
 
 냄비를 완전히 식힌 뒤 물을 붓고 과탄산소다 2~3스푼을 넣어 중불에서 10~15분 끓이고 한 시간 이상 두면 자국이 스스로 들뜹니다. 이후 부드러운 수세미로 문지르면 벗겨집니다. 뜨거운 상태에서 찬물을 붓는 열충격은 변형을 부르니 반드시 식힌 뒤에 세척해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- [잎채소가 이틀 만에 시드는 집, 키친타월·밀폐·온도 3가지 점검](https://plainpedia.com/homecraft/posts/leafy-greens-keep-fresh/)
+- [요리 직후 5분 정리, 기름 튐·국물 자국이 굳기 전에 잡는 순서](https://plainpedia.com/homecraft/posts/post-cooking-cleanup-order/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

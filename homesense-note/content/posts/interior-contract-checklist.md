@@ -4,7 +4,7 @@ slug: "interior-contract-checklist"
 description: "인테리어 계약서 점검표를 서명 직전에 어떻게 확인해야 하는지, 도급금액·추가공사비·지체상금률·하자담보책임기간·자재 명세·대금 지급까지 여섯 항목을 공식 기준과 실제 계산으로 짚었습니다."
 summary: "인테리어 계약서는 서명 전 도급금액과 부가세, 추가공사비 조건, 지체상금률, 하자담보책임기간, 자재 명세, 대금 지급 일정 여섯 가지를 반드시 확인해야 합니다. 이 항목이 비면 분쟁이 생겨도 책임을 묻기 어렵습니다."
 date: 2026-07-27T11:18:27+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-27
 draft: false
 categories: ["업체 견적"]
 tags: ["계약·분쟁", "인테리어기초"]
@@ -174,3 +174,14 @@ disclaimer_type: "legal_info"
 최종 확인일: 2026년 7월 21일
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [인테리어 표준계약서, 서명 전 확인할 조항 5가지](https://plainpedia.com/homesense/posts/standard-contract-clauses-check/)
+- [시공 중간 점검, 방문 타이밍과 확인할 3가지](https://plainpedia.com/homesense/posts/renovation-midway-inspection-timing/)
+- [준공 후 정산 전, 잔금 치르기 전 확인할 6가지](https://plainpedia.com/homesense/posts/interior-final-payment-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

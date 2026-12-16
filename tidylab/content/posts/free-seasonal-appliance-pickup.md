@@ -4,7 +4,7 @@ slug: "free-seasonal-appliance-pickup"
 description: "선풍기·에어컨 같은 계절가전을 수수료 없이 집 앞에서 처분하는 폐가전 무상방문수거 신청 조건과 절차를 정리했습니다. 소형가전 5개 규칙, 에어컨 사전 철거, 유료 대형폐기물과의 비용 차이까지 버리기 전 확인 기준으로 안내합니다."
 summary: "폐가전 무상방문수거는 냉장고·에어컨 등 대형가전은 1대도, 선풍기 같은 소형가전은 5개 이상이면 수수료 없이 집에서 수거해 갑니다. 콜센터 1599-0903이나 온라인으로 예약하고, 에어컨 등 고정형은 사전 철거만 마치면 됩니다."
 date: 2026-08-25T16:59:34+09:00
-lastmod: 2026-08-12
+lastmod: 2026-08-25
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "미니멀라이프"]
@@ -135,6 +135,17 @@ disclaimer_type: "none"
 
 **Q. 예약하면 언제 수거하러 오나요?**
 온라인이나 콜센터로 예약할 때 방문 희망일을 지정하며, 지역과 신청량에 따라 수거일이 배정됩니다. 성수기인 봄·가을 이사철에는 예약이 몰려 대기가 길어질 수 있으니, 계절가전은 사용이 끝나는 시점에 미리 신청해 두는 편이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [계절가전 보관 기초, 다음 해 바로 쓰는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-basics/)
+- [선풍기·히터 보관, 고장 없이 넣어두는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-care/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

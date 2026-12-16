@@ -168,6 +168,17 @@ A씨의 보관 대상은 거위털 롱패딩 2벌(각 15만 원), 캐시미어 �
 **Q. 압축팩과 수납상자 중 3년 기준으로 뭐가 더 저렴한가요?**
 옷 구성에 따라 다릅니다. 초기 구입비만 보면 압축팩이 싸지만, 패딩·니트 같은 손상 위험 품목을 압축팩에 넣으면 복원 실패로 인한 재구매·재세탁 비용이 초기 절감액을 크게 넘어섭니다. 소재를 나눠 담는 방식이 3년 총비용에서 유리한 경우가 많습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [옷 압축팩 vs 부직포 커버, 패딩엔 답이 갈린다](https://plainpedia.com/tidylab/posts/compression-bag-vs-cover/)
+- [행거 vs 서랍장, 원룸 옷 수납엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/clothes-rack-vs-drawer/)
+- [스탠드 행거 vs 붙박이 옷장, 전셋집이면 선택은](https://plainpedia.com/tidylab/posts/hanger-vs-built-in-closet/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [두꺼운 겨울 옷 똑똑하게 보관하는 방법](https://www.korea.kr/news/healthView.do?newsId=148811605) — 대한민국 정책브리핑

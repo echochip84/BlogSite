@@ -4,7 +4,7 @@ slug: "drum-vs-toploader-washer"
 description: "드럼과 통돌이 세탁기를 세탁력, 물 사용량, 옷감 손상, 연간 비용까지 공식 시험 수치로 비교했습니다. 드럼이 무조건 낫다는 통념이 어디서 어긋나는지 판단 기준으로 정리했습니다."
 summary: "세탁력과 세탁 시간만 보면 통돌이가 앞서고, 드럼의 강점은 절수·옷감 보호·건조 겸용입니다. 우리 집 세탁 습관을 세 가지 기준에 대입하면 답이 갈립니다."
 date: 2026-07-24T12:43:39+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-24
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -163,6 +163,17 @@ disclaimer_type: "none"
 **전기요금은 드럼이 더 많이 나옵니까?**
 
 온수 가열을 많이 쓰면 드럼이 더 나올 수 있지만, 냉수 표준코스를 쓰면 오히려 적습니다. 소비자원 시험에서 냉수 세탁은 40℃ 세탁 대비 세탁성능 차이가 크지 않으면서 에너지는 최대 4.4배 적게 썼습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세탁 전 분류부터 건조까지, 빨래 전 과정의 판단 기준 7단계](https://plainpedia.com/homecraft/posts/laundry-full-process-guide/)
+- [세탁소 vs 집세탁, 비용·품질 기준으로 판단이 갈리는 옷 5종](https://plainpedia.com/homecraft/posts/laundry-shop-vs-home-wash/)
+- [분리세탁 기준 4가지, 색상·소재·오염도·용도로 나누는 원칙](https://plainpedia.com/homecraft/posts/laundry-sorting-four-rules/)
+- [건조기에 넣으면 안 되는 옷 12가지, 라벨 기호와 소재별 판단 기준](https://plainpedia.com/homecraft/posts/dryer-unsafe-clothes-check/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

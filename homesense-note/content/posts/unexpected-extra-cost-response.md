@@ -4,7 +4,7 @@ slug: "unexpected-extra-cost-response"
 description: "시공 도중 견적서에 없던 추가 비용을 요구받으면 당황하기 쉽지만, 무조건 지불해야 하는 것은 아닙니다. 대처 순서 3단계와 계약서·견적서를 근거로 협의·거절하는 방법을 정리했습니다."
 summary: "견적에 없던 추가 비용은 계약서에 서면 동의 절차가 명시되어 있다면 그 절차를 근거로 협의하거나 거절할 수 있습니다. 무조건 지불하기보다 원인 확인 → 계약서 대조 → 서면 협의의 3단계를 거쳐야 합니다."
 date: 2026-07-22T12:55:06+09:00
-lastmod: 2026-07-07
+lastmod: 2026-07-22
 draft: false
 categories: ["업체 견적"]
 tags: ["비용·견적", "하자보수"]
@@ -144,3 +144,14 @@ K씨는 이후 이 경험을 다른 이웃에게도 공유했는데, 흥미로�
 - 인테리어 공사비견적서 없이 시공후 과다청구시 금액조정 — 로톡
 - 홈 인테리어 소비자문제 조사 — 한국소비자원
 - 인테리어 계약서 작성 시 주의사항 10가지 — 큐플레이스
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 업체 연락 두절, 대응 순서 4단계](https://plainpedia.com/homesense/posts/contractor-disappearance-response-steps/)
+- [인테리어 업체 분쟁, 신고 절차 3단계](https://plainpedia.com/homesense/posts/contractor-dispute-report-steps/)
+- [반셀프 vs 풀시공, 30평 기준 비용 차이](https://plainpedia.com/homesense/posts/semi-diy-vs-full-contractor-cost/)
+- [디자인 사무소 vs 시공 전문 업체, 비용 구조부터 다르다](https://plainpedia.com/homesense/posts/design-office-vs-builder-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

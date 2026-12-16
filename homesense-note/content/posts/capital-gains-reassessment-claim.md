@@ -4,7 +4,7 @@ slug: "capital-gains-reassessment-claim"
 description: "집을 판 뒤 인테리어 비용을 필요경비로 못 넣었다면 끝일까요? 양도세 경정청구로 5년 안에 필요경비를 추가해 더 낸 세금을 돌려받는 조건과 절차를 3축 판단 프레임으로 정리했습니다."
 summary: "양도세를 신고한 뒤라도 5년 안이면 경정청구로 인테리어 필요경비를 추가할 수 있습니다. 실익은 시효·지출 성격·증빙 세 축으로 갈립니다."
 date: 2026-08-13T08:26:13+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-13
 draft: false
 categories: ["최신 정보"]
 tags: ["비용·견적", "정부지원"]
@@ -133,6 +133,17 @@ disclaimer_type: "financial_info"
 관할 세무서장은 경정청구를 받은 날부터 2개월 이내에 결정·경정하거나 이유 없음을 통지해야 합니다. 인용되면 그 뒤 환급 절차가 진행되며, 자료 보완 요청이 있으면 기간이 더 걸릴 수 있습니다.
 
 > 본 글은 일반적인 정보 제공을 목적으로 하며, 특정 금융상품의 권유나 투자·대출 자문이 아닙니다. 개별 사안은 반드시 해당 기관 또는 전문가에게 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 세금, 돌려받는 절세·증빙 원리 5가지](https://plainpedia.com/homesense/posts/home-repair-tax-saving/)
+- [새시는 되고 도배는 안 되는 양도세 필요경비 기준](https://plainpedia.com/homesense/posts/interior-transfer-tax-expense/)
+- [인테리어 세액공제, 신청 절차 4단계](https://plainpedia.com/homesense/posts/interior-tax-credit-steps/)
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

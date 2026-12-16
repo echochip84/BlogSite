@@ -4,7 +4,7 @@ slug: "pet-bottle-label-removal"
 description: "투명페트병은 라벨을 떼고 압착해 전용함에 따로 버려야 하는 의무 배출 품목입니다. 언제부터 의무가 됐는지, 라벨과 뚜껑을 어떻게 처리하는지, 유색·오염 페트병과 구분하는 기준을 공식 자료로 정리해 과태료 없이 제대로 배출하는 법을 알려드립니다."
 summary: "투명페트병은 내용물을 비우고 라벨을 완전히 뗀 뒤 압착해 뚜껑을 닫아 전용함에만 배출하는 것이 기준입니다. 무색투명·라벨 제거·이물질 없음, 이 세 조건을 모두 만족해야 고품질 재생원료로 다시 태어납니다."
 date: 2026-07-18T00:17:14+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-18
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "정리기초"]
@@ -162,6 +162,17 @@ disclaimer_type: "none"
 
 **Q. 무라벨 생수병도 라벨을 떼야 하나요?**
 무라벨 생수는 몸체에 라벨이 없으므로 뗄 라벨이 없습니다. 내용물을 비우고 압착해 뚜껑을 닫아 그대로 전용함에 넣으면 되고, 제품 정보가 인쇄된 뚜껑 밀봉 라벨지가 있다면 그것만 떼어 비닐류로 버리면 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [재활용 분리배출 기준, 헷갈리는 품목 7가지](https://plainpedia.com/tidylab/posts/recycling-sort-confusing-items/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- [여름 인견 vs 겨울 극세사, 계절 침구 소재 고르는 기준](https://plainpedia.com/tidylab/posts/seasonal-bedding-fabric-choice/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

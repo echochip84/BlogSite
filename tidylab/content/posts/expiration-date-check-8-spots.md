@@ -4,7 +4,7 @@ slug: "expiration-date-check-8-spots"
 description: "유통기한 점검 체크리스트를 8곳 저장처별로 정리했습니다. FIFO 점검법과 미개봉·보관온도 기준 소비기한 참고값으로 버릴지 먹을지 판단하는 기준을 담았습니다."
 summary: "유통기한 지난 식품을 반복해서 발견한다면 점검할 위치를 정해두지 않은 것이 원인입니다. 팬트리부터 냉장 문칸까지 8곳을 고정 동선으로 돌고 FIFO로 회전시키면 됩니다."
 date: 2026-08-01T22:23:22+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-01
 draft: false
 categories: ["주방 수납법"]
 tags: ["주방정리", "정리기초"]
@@ -153,3 +153,14 @@ FIFO가 효과적인 이유는 사람의 동선을 거스르지 않기 때문입
 - [1인당 생활폐기물발생량 국가지표](https://www.index.go.kr/unify/idx-info.do?idxCd=5097) — 국가지표체계(통계청)
 - [곰팡이만 도려내면 괜찮다? 독성학자가 밝힌 절대 먹으면 안 되는 음식](https://kormedi.com/2761717/) — 코메디닷컴
 - [韓 1인당 음식물쓰레기 배출량 95㎏ (UNEP 식품폐기물지수)](https://greenium.kr/news/32032/) — 그리니엄/UNEP
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [냉장고 정리 체크리스트, 버릴 식품 7가지](https://plainpedia.com/tidylab/posts/fridge-cleanout-checklist/)
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [주방 골든존 배치, 매일 쓰는 것부터 손닿는 높이로](https://plainpedia.com/tidylab/posts/kitchen-golden-zone-layout/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

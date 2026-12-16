@@ -4,7 +4,7 @@ slug: "new-vs-old-apartment-interior"
 description: "신축과 구축은 인테리어 출발선부터 다릅니다. 기본 마감·설비 노후·하자보수 기간·취득세 4가지 축으로 신축 구축 인테리어 차이를 비교하고, 23평·24평 실제 비용 시나리오로 내 집 판단 기준을 잡는 법을 정리했습니다."
 summary: "신축은 기본 마감이 되어 있어 수납·조명·부분 보완 위주로, 구축은 노후 배관·단열·구조 개선 위주로 접근이 갈립니다. 이 글은 네 가지 판단 축과 실제 비용 계산으로 어느 쪽에 돈을 써야 하는지 가려 줍니다."
 date: 2026-11-22T02:50:32+09:00
-lastmod: 2026-10-31
+lastmod: 2026-11-22
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 **발코니 확장은 분양 옵션으로 하는 게 나은가요?**
 
 구조 안전과 단열 때문에 분양 옵션으로 함께 시공하는 경우가 많지만, 분양사와 계약한 유상옵션 비용은 취득세 과세표준에 합산됩니다. 세 부담과 시공 품질을 함께 따져 결정하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 마감재, 초보가 헷갈리는 종류 5가지 기준](https://plainpedia.com/homesense/posts/interior-finish-material-types/)
+- [리모델링 vs 인테리어, 공사 범위로 갈리는 차이](https://plainpedia.com/homesense/posts/remodeling-vs-interior-difference/)
+- [아파트 vs 주택, 인테리어 진행 방식이 갈리는 이유](https://plainpedia.com/homesense/posts/apartment-vs-house-interior-difference/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

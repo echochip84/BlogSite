@@ -4,7 +4,7 @@ slug: "old-apartment-remodeling-deregulation"
 description: "노후 아파트 리모델링 규제 완화가 어디까지 왔는지 세대수 증가·안전진단·2026년 주택법 개정까지 세 갈래로 정리하고, 우리 단지가 특별법 수혜 대상인지 가려내는 판단 기준까지 공식 자료로 짚어 드립니다."
 summary: "노후 아파트 리모델링 규제 완화의 핵심은 세대수 증가 한도, 안전진단 문턱, 조합·절차 규정 세 갈래입니다. 우리 단지가 노후계획도시 특별법 대상인지에 따라 받을 수 있는 완화 폭이 크게 달라집니다."
 date: 2026-07-19T16:01:18+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-19
 draft: false
 categories: ["최신 정보"]
 tags: ["정부지원", "공간인테리어"]
@@ -158,6 +158,17 @@ disclaimer_type: "legal_info"
 
 **리모델링이 재건축보다 항상 저렴한가요?**
 사업비 총액은 리모델링이 낮은 편이지만, 일반분양으로 회수하는 수익이 재건축보다 작아 조합원 분담금이 반드시 낮다고 단정할 수는 없습니다. 단지별 조건에 따라 역전되기도 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [에너지 효율 등급, 리모델링 지원 받는 조건 3가지](https://plainpedia.com/homesense/posts/energy-grade-remodeling-support/)
+- [리모델링 세액공제, 받을 수 있는 조건 3가지](https://plainpedia.com/homesense/posts/remodeling-tax-credit-conditions/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "clothes-storage-without-dressing-room"
 description: "드레스룸이 없어도 침대 밑·문틀 위·방문 뒤 자투리 공간만 제대로 배분하면 옷 100벌을 소화할 수 있습니다. 공간별 수용량과 비용, 습기 함정까지 계산으로 정리했습니다."
 summary: "옷방 없는 집의 해법은 새 가구가 아니라 데드 스페이스 배분입니다. 공간별 수용량·비용을 계산하고, 밀폐 수납이 부르는 곰팡이 함정을 피하는 기준을 제시합니다."
 date: 2026-07-21T09:06:46+09:00
-lastmod: 2026-07-20
+lastmod: 2026-07-21
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["공간활용", "옷장정리"]
@@ -164,6 +164,17 @@ disclaimer_type: "none"
 **무타공 시스템 행거와 붙박이장 중 무엇이 유리한가요?**
 
 전월세라면 벽을 뚫지 않는 무타공 시스템 행거나 조립형 오픈 옷장이 유리합니다. 이사 때 그대로 가져갈 수 있고 초기 비용도 낮습니다. 자가이면서 장기 거주라면 공간을 꽉 채우는 붙박이장이 수납 효율은 높지만, 숨고 기준 평균 100만 원대 비용과 이전 불가라는 단점을 함께 따져야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [붙박이장 vs 시스템장, 전월세엔 뭐가 맞을까](https://plainpedia.com/tidylab/posts/builtin-vs-system-wardrobe-rental/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- [벽면 수납 늘리기, 못 안 박고 공간 만들기](https://plainpedia.com/tidylab/posts/no-drill-wall-storage-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

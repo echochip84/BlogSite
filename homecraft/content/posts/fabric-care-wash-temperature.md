@@ -4,7 +4,7 @@ slug: "fabric-care-wash-temperature"
 description: "면·합성·울·린넨은 왜 세탁 온도와 세제를 다르게 써야 할까요. 섬유 구조로 원리를 풀고, 소재별 온도·세제 기준표와 옷 수명 비용 계산까지 정리했습니다."
 summary: "소재를 나누는 기준은 섬유의 화학 구조입니다. 셀룰로오스·단백질·합성 세 계열의 온도와 세제 반응이 옷 수명을 2~3배 가릅니다."
 date: 2026-12-01T02:12:56+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-01
 draft: false
 categories: ["살림의 기초"]
 tags: ["세탁관리", "기초살림"]
@@ -143,6 +143,17 @@ disclaimer_type: "none"
 **합성섬유는 튼튼하다는데 왜 온도를 낮추라고 하나요?**
 
 합성섬유는 마찰과 세제에는 강하지만 열에는 약합니다. 폴리에스터·나일론은 열가소성이어서 높은 온도에서 한 번 잡힌 구김이 그대로 고정되고, 형태가 변형될 수 있습니다. 튼튼함과 내열성은 다른 문제이며, 이 때문에 30℃ 이하 저온 세탁이 권장됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- [베이킹소다·구연산·과탄산소다, 섞으면 안 되는 조합과 이유](https://plainpedia.com/homecraft/posts/natural-cleaner-mixing/)
+- [기름때는 알칼리, 물때는 산성 — 오염 종류별 세제 선택 기준 5가지](https://plainpedia.com/homecraft/posts/detergent-by-stain-type/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

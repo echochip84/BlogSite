@@ -167,3 +167,14 @@ disclaimer_type: "none"
 - [당근 중고거래 운영정책·거래 금지 물품](https://cs.kr.karrotmarket.com/wv/faqs/41) — 당근
 - [당근페이 안심결제 보상제도 도입 보도자료](https://about.daangn.com/company/pr/archive/%EB%8B%B9%EA%B7%BC%ED%8E%98%EC%9D%B4-%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98-%EC%95%88%EC%8B%AC%EA%B2%B0%EC%A0%9C-%EB%B3%B4%EC%83%81%EC%A0%9C%EB%8F%84-%EB%8F%84%EC%9E%85/) — 당근
 - [전자상거래법 시행령·시행규칙 개정안](https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=34401) — 김·장 법률사무소
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [안 쓰는 물건 기부하고 세액공제 받는 법](https://plainpedia.com/tidylab/posts/donation-tax-deduction-guide/)
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

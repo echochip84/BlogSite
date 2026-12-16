@@ -165,6 +165,17 @@ disclaimer_type: "none"
 
 번거롭더라도 소분이 손실을 크게 줄입니다. 큰 덩어리를 통째로 얼리면 필요할 때마다 전체를 해동했다 다시 얼리게 되고, 이 반복이 조직을 망가뜨려 맛과 식감을 떨어뜨립니다. 세척해 재사용하는 실리콘 백이나 소형 밀폐용기를 병행하면 번거로움과 낭비를 함께 줄일 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- [유통기한 점검 리스트, 팬트리 8곳 확인](https://plainpedia.com/tidylab/posts/expiration-date-check-8-spots/)
+- [냄비·프라이팬 세워 꽂기, 겹쳐 쌓으면 안 되는 이유](https://plainpedia.com/tidylab/posts/pot-pan-vertical-storage/)
+- [밀폐용기 뚜껑 실종, 본체와 짝 안 잃는 수납법](https://plainpedia.com/tidylab/posts/container-lid-pairing-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [Freezing and Food Safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/freezing-and-food-safety) — 미국 농무부 식품안전검사국(USDA FSIS)

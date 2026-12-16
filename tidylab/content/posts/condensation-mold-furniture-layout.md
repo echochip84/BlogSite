@@ -4,7 +4,7 @@ slug: "condensation-mold-furniture-layout"
 description: "겨울 결로 곰팡이는 방 전체 습도가 아니라 가구 뒤 국부 습도가 좌우합니다. 위험도를 세 축으로 점수화해 어떤 가구를 먼저 띄우고 옮겨야 하는지 판단 기준과 비용 비교까지 정리했습니다."
 summary: "겨울 결로 곰팡이는 환기보다 가구 배치가 먼저입니다. 냉각·정체·흡습 세 축으로 위험 가구를 가려내 벽에서 띄우고 위치를 바꾸는 순서를 알려드립니다."
 date: 2026-08-24T15:39:19+09:00
-lastmod: 2026-08-11
+lastmod: 2026-08-24
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -146,6 +146,17 @@ disclaimer_type: "none"
 
 **Q. 수납장 뒷판 재질도 곰팡이와 관련이 있나요?**
 네. 무도장 MDF나 종이 소재 뒷판은 습기를 빨아들여 곰팡이 영양분이 됩니다. 같은 위치라도 금속·코팅 재질보다 곰팡이가 잘 핍니다. 위험한 자리에는 흡습성이 낮은 재질을 두는 편이 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [겨울 이불·패딩 보관, 부피 줄여 넣는 법](https://plainpedia.com/tidylab/posts/down-bedding-storage-compression/)
+- [안 쓰는 가구·가전 버리기, 대형폐기물 신고 순서](https://plainpedia.com/tidylab/posts/bulk-waste-disposal-report-steps/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

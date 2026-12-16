@@ -4,7 +4,7 @@ slug: "hidden-door-cost-compare"
 description: "히든도어와 일반도어의 시공비 차이는 최대 10배까지 벌어집니다. 벽체 조건, 하자 유지비, 10년 총비용까지 계산해 어떤 상황에서 어느 쪽이 유리한지 기준으로 정리했습니다."
 summary: "히든도어는 문틀·문선을 없애 벽과 일체화한 도어로 시공비가 일반도어의 수 배에 달합니다. 벽체 두께와 재도장 유지비를 함께 따져야 실제 선택 기준이 보입니다."
 date: 2026-07-20T17:09:35+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-20
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택"]
@@ -127,6 +127,17 @@ disclaimer_type: "none"
 
 **일반도어를 히든도어처럼 깔끔하게 쓸 방법은 없나요?**
 문틀을 얇게 노출하는 무문선 몰딩이나 벽과 같은 색으로 도장한 필름 도어가 절충안입니다. 완전한 벽 일체감은 아니지만 비용은 히든도어의 절반 이하로, 시각적 정돈 효과의 상당 부분을 얻을 수 있습니다. 예산이 빠듯하면 우선 검토할 가치가 큽니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [LED 조명 vs 일반 조명, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/led-vs-regular-lighting-cost/)
+- [일체형 비데 vs 분리형, 욕실 크기로 갈리는 선택](https://plainpedia.com/homesense/posts/bidet-integrated-vs-separate/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [대리석 vs 인조대리석, 주방 상판 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/marble-vs-engineered-stone-kitchen-countertop/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인 정보
 

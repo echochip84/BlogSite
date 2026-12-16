@@ -4,7 +4,7 @@ slug: "pet-odor-three-sources"
 description: "반려동물 집 냄새는 방향제로 덮는 문제가 아니라 털·비듬·침이 쌓이는 3곳에서 미생물이 만드는 가스를 끊는 문제입니다. 발생 위치별 청소 주기와 공기청정기 필터·30분 환기 조합, 월 관리 비용까지 실제 수치로 정리했습니다."
 summary: "반려동물 집 냄새의 근원은 향이 아니라 털·비듬·침을 미생물이 분해하며 내놓는 가스입니다. 피부·털, 침구·패브릭, 배변 구역 3곳을 각각의 주기로 관리하고 탈취 필터와 30분 환기를 더하면 냄새가 실제로 줄어듭니다."
 date: 2026-08-10T19:19:19+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-10
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["곰팡이습기", "청소루틴"]
@@ -155,6 +155,17 @@ disclaimer_type: "none"
 **Q. 락스로 닦으면 냄새가 확실히 잡히지 않나요**?
 
 락스는 살균과 표백은 하지만 소변 속 요산 결정을 분해하지 못해 냄새가 남습니다. 특히 소변의 암모니아 성분과 만나면 클로라민이라는 자극성 가스가 생겨 반려동물 생활공간에서는 위험합니다. 배설물 냄새는 효소 세정제로 분해하는 방향이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [옷장·신발장 퀴퀴한 냄새, 습기 원인부터 잡는 탈취 순서 4단계](https://plainpedia.com/homecraft/posts/closet-shoe-odor-humidity/)
+- [냄새 원인 4분류와 얼룩 5유형, 대응 원리가 달라지는 구조 입문](https://plainpedia.com/homecraft/posts/odor-stain-type-response/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

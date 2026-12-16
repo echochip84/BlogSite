@@ -4,7 +4,7 @@ slug: "pot-pan-vertical-storage"
 description: "냄비 프라이팬 수납을 겹쳐 쌓으면 코팅이 깎이고 꺼낼 때마다 무너집니다. 세워 꽂는 파일링 수납의 원리와 코팅 보호 근거, 정리대 비용까지 계산해 정리했습니다."
 summary: "냄비와 프라이팬은 겹쳐 쌓는 순간 꺼내기 불편해지고 코팅도 함께 깎입니다. 책을 꽂듯 세워 보관하는 파일링 수납이 공간과 코팅을 동시에 지키는 방법입니다."
 date: 2026-07-26T08:38:41+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-26
 draft: false
 categories: ["주방 수납법"]
 tags: ["주방정리"]
@@ -141,6 +141,17 @@ disclaimer_type: "none"
 
 **Q. 세워 꽂으면 공간이 더 드는 것 아닌가요?**
 반대입니다. 세로 수납으로 전환하면 같은 칸에 들어가는 수납량이 대략 1.5~2배로 늘어납니다. 겹쳐 쌓으면 맨 아래 팬을 꺼내려 위를 다 들어내야 하지만, 세워 꽂으면 원하는 팬만 바로 뽑을 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- [밀폐용기 뚜껑 실종, 본체와 짝 안 잃는 수납법](https://plainpedia.com/tidylab/posts/container-lid-pairing-storage/)
+- [냄비 걸이 vs 서랍 수납, 좁은 주방 선택 기준](https://plainpedia.com/tidylab/posts/pot-rack-vs-drawer-storage/)
+- [좁은 주방, 조리공간 2배 넓히는 수납 5원리](https://plainpedia.com/tidylab/posts/small-kitchen-storage-5-principles/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

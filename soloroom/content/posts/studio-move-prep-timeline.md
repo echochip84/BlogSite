@@ -4,7 +4,7 @@ slug: "studio-move-prep-timeline"
 description: "원룸 이사 준비는 짐 옮기기가 아니라 예약 순서 관리입니다. D-30부터 업체·날짜·정산·전입신고까지 언제 무엇을 예약해야 이사 당일 비용과 연체가 몰리지 않는지 순서대로 정리했습니다."
 summary: "원룸 이사에서 돈이 몰리는 이유는 짐이 무거워서가 아니라 예약을 한꺼번에 미뤄서입니다. D-30부터 역산해 업체·날짜·요금정산·주소이전을 순서대로 걸어두는 방법을 담았습니다."
 date: 2026-11-19T05:27:31+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-19
 draft: false
 categories: ["이사 준비 체크"]
 tags: ["생활비·예산", "방구하기·이사"]
@@ -201,6 +201,17 @@ disclaimer_type: "none"
 
 **인터넷은 이전 설치와 해지 중 어느 쪽이 이득인가요?**
 약정이 많이 남았다면 이전 설치가, 약정이 거의 끝났다면 해지 후 신규 가입이 유리한 경우가 많습니다. 다만 해지에는 할인반환금·장비 미반납금·사은품 반환이 겹쳐 부담이 커질 수 있으니, 남은 약정 기간과 반환금을 통신사에 먼저 확인한 뒤 판단하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [퇴거 보증금 안 주는 집주인, 돌려받는 절차 5단계](https://plainpedia.com/soloroom/posts/deposit-return-legal-steps/)
+- [포장이사 vs 반포장 vs 용달, 원룸은 뭐가 이득일까](https://plainpedia.com/soloroom/posts/studio-moving-type-compare/)
+- [원룸 이사 비용, 30만원 아끼는 절약 포인트 6가지](https://plainpedia.com/soloroom/posts/studio-moving-cost-save/)
+- [이사 인터넷, 해지하면 위약금 이전하면 0원인 기준](https://plainpedia.com/soloroom/posts/moving-internet-transfer-fee/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

@@ -4,7 +4,7 @@ slug: "roommate-contract-clause-check"
 description: "룸메이트 계약서 확인 순서를 명의·연대책임·보증금 지분·전대 동의·퇴거 통보·원상복구·특약 일곱 조항으로 정리했습니다. 표준계약서만 믿었다가 룸메이트 이탈 시 월세와 보증금을 혼자 떠안는 구조를 서명 전에 차단하는 실전 기준입니다."
 summary: "룸메이트 계약서에서 서명 전 확인할 조항은 명의·연대책임·보증금 지분·전대 동의·퇴거 통보·원상복구·특약 일곱 가지입니다. 표준계약서는 이 중 공동임차의 책임 분담을 자동으로 지켜주지 않으므로 특약으로 직접 못박아야 합니다."
 date: 2026-11-15T10:44:28+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-15
 draft: false
 categories: ["룸메이트 생활법"]
 tags: ["자취기초"]
@@ -138,6 +138,17 @@ disclaimer_type: "legal_info"
 **나갈 때 벽지나 못자국은 무조건 제가 원상복구해야 하나요?**
 
 통상적인 사용으로 생긴 자연스러운 마모, 이른바 통상의 손모는 특약이 없는 한 임차인의 책임이 아니라는 것이 법원의 판단입니다. 다만 계약서에 임차인이 그 범위까지 부담한다고 구체적으로 명시돼 있으면 달라질 수 있으므로, 원상복구 조항의 범위를 서명 전에 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [룸메이트 구하기, 후회 없이 시작하는 6단계 순서](https://plainpedia.com/soloroom/posts/find-roommate-6-steps/)
+- [룸메이트 중도 퇴거, 보증금 떼일 때 대처 3가지](https://plainpedia.com/soloroom/posts/roommate-leave-deposit-liability/)
+- [룸메이트 갈등, 손절 부르는 5가지와 해결 순서](https://plainpedia.com/soloroom/posts/roommate-conflict-rule-reset/)
+- [룸메이트 계약, 공동명의와 전대차 차이 3가지](https://plainpedia.com/soloroom/posts/roommate-cosign-vs-sublease/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

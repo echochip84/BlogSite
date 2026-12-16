@@ -157,6 +157,17 @@ disclaimer_type: "none"
 **전등 교체 비용은 업체에 맡기면 얼마인가요?**
 출장비 3~5만원에 작업비 1~3만원, 자재비가 별도로 붙어 등기구 하나 교체에 보통 8만원 이상이 나옵니다. 셀프로 하면 자재와 공구 값만 들어 절반 수준으로 줄일 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [콘센트 교체, 전기기사 안 불러도 될까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/outlet-switch-self-replacement/)
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- [셀프 조명 교체 전, 안전 체크 4가지](https://plainpedia.com/homesense/posts/light-replacement-safety-check/)
+- [수전 물이 안 잠긴다면, 카트리지 셀프 교체 5단계](https://plainpedia.com/homesense/posts/faucet-cartridge-replacement/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [전기공사업법 시행령 제5조(경미한 전기공사)](https://www.law.go.kr/법령/전기공사업법시행령) — 국가법령정보센터

@@ -4,7 +4,7 @@ slug: "floor-noise-defect-criteria"
 description: "새 아파트 윗집 소음이 시공 하자인지 헷갈리시나요? 층간소음 하자 기준을 구조·성능·입증 세 축으로 나눠 판정하는 프레임을 제시하고 신축 49dB 기준과 담보책임기간을 함께 짚습니다. 국토교통부 손해배상 가이드라인 단가를 전용 84㎡에 대입해 배상 규모까지 직접 계산해 드립니다."
 summary: "층간소음은 상황에 따라 사업주체의 시공 하자로 인정됩니다. 바닥 차단구조 미달, 49dB 성능 미달, 담보책임기간 내 입증이라는 세 가지 조건을 기준으로 내 집의 하자 가능성을 진단합니다."
 date: 2026-11-16T13:34:48+09:00
-lastmod: 2026-08-23
+lastmod: 2026-11-16
 draft: false
 categories: ["하자 대응"]
 tags: ["계약·분쟁", "하자보수"]
@@ -144,6 +144,17 @@ disclaimer_type: "legal_info"
 
 **Q. 위층에 매트를 깔라고 요구하는 것과 하자 청구는 어떻게 다른가요?**
 위층 생활소음에 대한 매트 요구는 이웃 간 분쟁조정 영역이고, 하자 청구는 바닥 자체의 시공 성능을 문제 삼아 사업주체에게 보수·배상을 요구하는 것입니다. 원인이 시공에 있다면 후자로 다투는 것이 근본적 해결에 가깝습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [공동주택 하자판정기준, 하자로 인정되는 4가지 조건](https://plainpedia.com/homesense/posts/defect-recognition-criteria/)
+- [하자분쟁조정 vs 소송, 시간·비용으로 고르는 기준](https://plainpedia.com/homesense/posts/defect-mediation-vs-lawsuit/)
+- [도배지 들뜸·터짐, 하자로 인정되는 기준 3가지](https://plainpedia.com/homesense/posts/wallpaper-lifting-defect-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

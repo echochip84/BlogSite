@@ -4,7 +4,7 @@ slug: "kids-room-organizing-by-age"
 description: "연령별 아이방 정리는 나이가 아니라 인지·소근육 발달 단계에 맞춰야 합니다. 3살과 7살의 정리 능력이 왜 다른지, 발달 단계별로 어떤 수납이 실제로 작동하는지 기준을 정리했습니다."
 summary: "아이방 정리는 나이 숫자가 아니라 발달 단계에 맞춰야 합니다. 세 살은 분류가 안 되니 오픈 바구니 던져넣기, 일곱 살은 분류가 되니 라벨 범주 수납이 맞습니다."
 date: 2026-07-28T22:27:40+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-28
 draft: false
 categories: ["아이방 정리법"]
 tags: ["아이방정리", "정리기초", "수납용품"]
@@ -147,6 +147,17 @@ disclaimer_type: "none"
 형제가 나이 차이가 클 때 수납을 어떻게 나누나요?
 
 한 방이라도 수납 방식을 나이별로 이원화하는 편이 낫습니다. 어린아이 구역은 낮은 오픈 바구니, 큰아이 구역은 라벨 서랍과 책상 연동으로 분리하면 서로의 방식이 섞여 무너지는 일을 줄일 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- [그림책·전집 넘치는 방, 아이 책장 정리법](https://plainpedia.com/tidylab/posts/kids-bookshelf-rotation/)
+- [아이가 안 치우는 습관, 잔소리 없이 바꾸는 법](https://plainpedia.com/tidylab/posts/kids-tidy-habit-no-nagging/)
+- [형제 공용방, 영역 나눠 다툼 줄이는 수납](https://plainpedia.com/tidylab/posts/sibling-shared-room-zones/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

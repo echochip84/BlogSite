@@ -4,7 +4,7 @@ slug: "towel-odor-3-step-check"
 description: "수건 냄새 원인이 세제라고만 생각하셨나요. 유연제 코팅·불완전 건조·뜸한 세탁 주기 세 곳을 순서대로 점검하는 법과 삶기·과탄산소다 세탁 비용까지 근거와 함께 정리했습니다."
 summary: "수건 쉰내는 세제가 아니라 유연제 코팅·덜 마른 건조·긴 세탁 주기 세 곳에서 나옵니다. 이 순서로 점검하면 원인을 특정할 수 있습니다."
 date: 2026-08-16T15:24:44+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-16
 draft: false
 categories: ["세탁 관리법"]
 tags: ["기초살림", "세탁관리"]
@@ -134,6 +134,17 @@ disclaimer_type: "none"
 
 **수건은 몇 년마다 새로 사야 하나요?**
 관리 상태에 따라 다르지만 대체로 6개월에서 1년, 잘 관리하면 최대 2년까지 봅니다. 흡수력이 눈에 띄게 떨어지거나 삶아도 냄새가 되돌아오면 섬유 자체에 오염이 고착된 신호이므로 교체 시점입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- [세탁물 곰팡이 얼룩, 소재별 제거 가능 여부와 3단계 처리 순서](https://plainpedia.com/homecraft/posts/mold-stain-fabric-by-material/)
+- [니트·울 세탁, 늘어남 없이 돌리는 온도·코스·건조 조건 4가지](https://plainpedia.com/homecraft/posts/knit-wool-wash-no-stretch/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

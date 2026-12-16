@@ -4,7 +4,7 @@ slug: "defect-liability-period-by-trade"
 description: "하자보수 책임기간은 왜 공정마다 2·3·5·10년으로 다를까요. 별표4 공정별 하자담보기간과 기산점, 우리 집 청구 마감일 계산법까지 입문자 눈높이로 정리했습니다."
 summary: "하자보수 책임기간은 하나의 숫자가 아니라 공정별로 2·3·5·10년으로 나뉩니다. 우리 집 하자가 속한 공정과 기산점을 알아야 청구 가능 여부가 갈립니다."
 date: 2026-07-24T09:27:22+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-24
 draft: false
 categories: ["하자 대응"]
 tags: ["인테리어기초", "하자보수"]
@@ -148,6 +148,17 @@ disclaimer_type: "legal_info"
 **Q. 방수 하자는 몇 년까지 청구할 수 있나요?**
 
 방수공사는 시설공사 중 담보책임기간이 5년으로 분류됩니다. 옥상·화장실 방수층 결함으로 인한 누수는 기산점부터 5년 안에 청구하는 것이 원칙이며, 구조체 결함이 얽히면 내력구조부 10년으로 다툴 여지도 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [곰팡이 닦아도 3일이면 다시 생기는 집의 공통 원인 2가지](https://plainpedia.com/homesense/posts/wall-mold-cause-response/)
+- [창호 틈새 바람, 원인별 대처법 3가지](https://plainpedia.com/homesense/posts/window-draft-causes-fixes/)
+- [누수는 무조건 윗집 책임일까? 책임 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/waterproofing-failure-downstairs-leak-responsibility/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

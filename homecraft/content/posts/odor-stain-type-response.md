@@ -4,7 +4,7 @@ slug: "odor-stain-type-response"
 description: "집안 냄새는 4가지 발생원, 얼룩은 5가지 성분으로 갈립니다. 방향제로 덮거나 뜨거운 물로 삶는 통념이 왜 실패하는지, 유형별로 대응 원리가 어떻게 달라지는지 원리와 실제 비용까지 정리했습니다."
 summary: "냄새는 발생원 4분류, 얼룩은 성분 5유형으로 나눠야 대응이 갈립니다. 방향제로 덮는 은폐와 발생원 제거는 원리부터 다르며, 얼룩은 같은 오염도 물 온도 하나로 결과가 뒤집힙니다."
 date: 2026-07-28T07:07:14+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-28
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -191,6 +191,18 @@ disclaimer_type: "none"
 **Q. 락스를 부으면 하수구 냄새를 없앨 수 있나요?**
 
 락스는 살균·표백제일 뿐이라 배수구 냄새의 근본 원인인 마른 봉수를 다시 채우거나 벌어진 틈을 막지 못합니다. 살균으로 냄새가 잠깐 옅어져도 트랩에 물이 차 있지 않으면 하수가스가 계속 올라옵니다. 봉수를 보충하거나 방취트랩을 다는 물리적 해결이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- [하수구 냄새가 올라오는 집, 트랩 건조·배관 틈 원인별 차단법 3가지](https://plainpedia.com/homecraft/posts/drain-odor-block-by-cause/)
+- [얼룩 전처리 골든타임, 묻은 직후 10분 안에 해야 할 3가지 원칙](https://plainpedia.com/homecraft/posts/stain-first-response-golden-time/)
+- [커피·와인·카레 색소 얼룩, 소재에 따라 대응이 달라지는 3가지 조건](https://plainpedia.com/homecraft/posts/pigment-stain-material-guide/)
+- [산소계 표백제 vs 염소계 표백제, 얼룩·소재 조건에서 선택이 갈린다](https://plainpedia.com/homecraft/posts/oxygen-chlorine-bleach-choice/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처와 최종 확인
 

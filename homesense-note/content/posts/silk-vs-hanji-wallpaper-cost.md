@@ -190,3 +190,14 @@ PVC 코팅 덕분에 변색과 오염에 강해 관리만 잘하면 7~10년 유�
 - [인테리어 시공 벽지 가격·시공 정보](https://soomgo.com/prices/%EB%8F%84%EB%B0%B0-%EC%8B%9C%EA%B3%B5) — 숨고
 
 이 글의 최종 확인일: 2026년 7월 11일
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [강마루 vs 강화마루, 반려동물 있는 집이면 답이 바뀐다](https://plainpedia.com/homesense/posts/gangmaru-vs-ganghwamaru-pet-home/)
+- [원목가구 vs MDF가구, 10년 쓰면 갈리는 차이](https://plainpedia.com/homesense/posts/solid-wood-vs-mdf-furniture/)
+- [발포벽지 vs 합지벽지, 벽 상태에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/foam-paper-wallpaper-by-wall/)
+- [세라믹타일 vs 포세린타일, 흡수율로 갈리는 차이](https://plainpedia.com/homesense/posts/ceramic-vs-porcelain-tile-absorption/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

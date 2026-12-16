@@ -155,6 +155,17 @@ disclaimer_type: "legal_info"
 **Q. 구두로 합의한 추가공사도 나중에 청구당할 수 있나요?**
 추가공사 단가와 수량을 서면으로 합의하지 않으면 시공 중 구두 합의만으로 추가비용이 청구되는 분쟁이 잦습니다. 표준계약서에 설계변경·추가공사는 서면 합의 후 진행한다는 조항을 넣고, 변경마다 단가와 금액을 기록해야 정산 다툼을 막을 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 견적서, 받자마자 확인할 5가지](https://plainpedia.com/homesense/posts/interior-estimate-checklist/)
+- [인테리어 업체 검증, 계약 전 확인할 5가지](https://plainpedia.com/homesense/posts/verify-interior-contractor/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [시공 중 다른 자재 발견, 확인할 점 3가지](https://plainpedia.com/homesense/posts/material-mismatch-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인
 
 - [민간건설공사 표준도급계약서(국토교통부 고시 제2025-204호)](https://www.law.go.kr/LSW/lsLawLinkInfo.do?lsJoLnkSeq=900043676) — 국토교통부

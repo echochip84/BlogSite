@@ -4,7 +4,7 @@ slug: "fragrance-free-detergent-kids"
 description: "아이 있는 집에서 무향 저자극 세제 비교가 왜 어려운지 정리했습니다. 향료 알레르겐·보존제·잔류·비용 4가지 축으로 점수를 매겨, 성분표에서 30초 만에 확인하는 법과 1년 비용 계산까지 담았습니다."
 summary: "무향 세제와 일반 세제는 향료 알레르겐 노출에서 가장 크게 갈립니다. 아이 있는 집이라면 향료·보존제·잔류·비용 4가지 축으로 성분표를 직접 확인하는 편이 광고 문구보다 정확합니다."
 date: 2026-11-24T02:11:15+09:00
-lastmod: 2026-08-10
+lastmod: 2026-11-24
 draft: false
 categories: ["청소 노하우"]
 tags: ["생활비용", "청소루틴"]
@@ -160,3 +160,14 @@ sources:
 - [화장품 향료 중 알레르기 유발물질 표시 지침](https://www.mfds.go.kr/brd/m_218/view.do?seq=33306) — 식품의약품안전처
 
 최종 확인일: 2026-08-10
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공간별 청소법 입문, 주방·욕실·거실에 각각 다른 접근이 필요한 이유](https://plainpedia.com/homecraft/posts/cleaning-by-room-basics/)
+- [에어컨 청소 셀프 vs 업체, 7만원 차이가 합리적인 조건 3가지](https://plainpedia.com/homecraft/posts/aircon-cleaning-diy-vs-pro/)
+- [로봇청소기 vs 무선청소기, 반려동물 가정에서 답이 달라지는 이유](https://plainpedia.com/homecraft/posts/robot-vs-cordless-pet-hair/)
+- [입주 청소 셀프 vs 전문업체, 30평 비용 차이는?](https://plainpedia.com/homecraft/posts/move-in-cleaning-cost-compare/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->

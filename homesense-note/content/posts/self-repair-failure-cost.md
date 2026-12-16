@@ -198,3 +198,14 @@ disclaimer_type: "none"
 이 글의 모든 비용 수치는 2026년 7월 기준이며, 지역·업체·자재 등급에 따라 달라질 수 있습니다.
 
 > 본 글은 일반적인 정보 제공을 목적으로 하며, 특정 시공업체의 권유가 아닙니다. 개별 사안은 반드시 해당 전문가에게 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- [욕실 실리콘 코킹, 셀프로 끝내는 순서 4단계](https://plainpedia.com/homesense/posts/bathroom-silicone-caulking-steps/)
+- [셀프 수리 vs 업체 부름, 비용 역전되는 3가지 경우](https://plainpedia.com/homesense/posts/self-vs-pro-repair-cost/)
+- [변기 물 새는 소리, 셀프 해결 순서 3단계](https://plainpedia.com/homesense/posts/toilet-running-sound-self-fix/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

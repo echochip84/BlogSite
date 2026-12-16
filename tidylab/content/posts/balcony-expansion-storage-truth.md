@@ -4,7 +4,7 @@ slug: "balcony-expansion-storage-truth"
 description: "베란다(발코니) 확장하면 수납이 무조건 늘 것 같지만, 대피공간 2㎡ 규정과 창고 상실 트레이드오프를 빼면 순증분은 줄어듭니다. 발코니 확장 합법 기준과 수납 손익을 직접 계산해 드립니다."
 summary: "발코니 확장은 거실 면적을 늘리지만 창고형 수납은 오히려 사라집니다. 4층 이상 세대는 대피공간 2㎡를 남겨야 해 실제 수납 순증분은 생각보다 작습니다."
 date: 2026-08-21T21:15:00+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-21
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["공간활용", "습기관리"]
@@ -137,6 +137,17 @@ disclaimer_type: "legal_info"
 발코니를 확장하지 않고 남겨 두면서 시스템 선반이나 벽면 수납장을 짜는 편이, 창고 기능을 유지하면서 정리 효율만 높이는 방법이 될 수 있습니다. 확장은 "거실을 넓히고 싶다"가 주목적일 때 유리하지, "수납만 늘리고 싶다"가 목적이라면 반드시 최선은 아닙니다.
 
 ---
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [수납형 침대 정말 이득일까? 습기·내구성 함정](https://plainpedia.com/tidylab/posts/storage-furniture-hidden-cost/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- [벽면 수납 늘리기, 못 안 박고 공간 만들기](https://plainpedia.com/tidylab/posts/no-drill-wall-storage-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "flooring-choice-mistakes"
 description: "강화마루·강마루·장판·원목마루는 구조가 달라 약점도 다릅니다. 습기·온돌·표면 손상·수명을 무시한 바닥재 선택이 부르는 4가지 문제와, 공간별로 유리한 바닥재를 고르는 기준을 실제 시공비와 공식 하자 판정기준까지 짚어 정리했습니다."
 summary: "바닥재는 종류마다 물·열·마찰에 대한 약점이 달라, 공간과 난방 방식을 무시하고 고르면 들뜸·틈 벌어짐·표면 손상·조기 교체라는 4가지 문제로 돌아옵니다. 습한 공간에는 내수성, 온돌에는 열전도와 이격, 밟고 긁히는 공간에는 표면 강도를 먼저 따지는 것이 선택의 핵심입니다."
 date: 2026-07-15T08:51:22+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-15
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택", "인테리어기초"]
@@ -140,6 +140,17 @@ disclaimer_type: "none"
 
 **온돌 난방을 쓰면 어떤 바닥재를 피해야 하나요?**
 열전도가 낮거나 열·습기에 심하게 반응하는 바닥재는 피하는 편이 안전합니다. 원목마루는 두꺼운 원목 단판 탓에 열전도가 상대적으로 낮고 수축·팽창 폭이 커 온돌에서 관리 난도가 높습니다. 온돌 위주라면 열전도가 좋은 강마루나 장판이 무난하며, 신축 콘크리트가 마른 뒤 시공하는 것이 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- [수납가구 사이즈, 잘못 재면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/furniture-size-measuring-mistakes/)
+- [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

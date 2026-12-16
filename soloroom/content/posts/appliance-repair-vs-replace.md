@@ -4,7 +4,7 @@ slug: "appliance-repair-vs-replace"
 description: "10년 넘긴 자취 가전이 고장 났을 때 수리와 교체를 가르는 기준을 정리했습니다. 수리비 대 신품가 50% 룰, 소비자분쟁해결기준 부품 의무보유기간, 노후 전기료와 으뜸효율 환급까지 반영한 손익분기 계산으로 매번 망설이던 판단을 숫자로 끝냅니다."
 summary: "수리비가 같은 급 신품가의 절반 이하이고 부품 의무보유기간이 남아 있으면 수리가 대체로 이득입니다. 부품보유기간이 지났거나 노후로 전기료가 크게 새면 으뜸효율 환급을 얹어 교체하는 편이 유리합니다."
 date: 2026-12-08T03:19:32+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-08
 draft: false
 categories: ["자취 가전 선택"]
 tags: ["자취가전", "생활비·예산"]
@@ -152,6 +152,17 @@ disclaimer_type: "none"
 **오래된 냉장고는 전기료 때문에라도 무조건 바꿔야 하나요?**
 
 무조건은 아닙니다. 다만 냉장고는 24시간 상시 가동돼 노후 효율 저하가 전기료로 누적되는 대표 품목이라, 10년 이상이면 절감액과 으뜸효율 환급을 반영한 손익분기가 교체 쪽으로 기우는 경우가 많습니다. 간헐적으로 쓰는 가전은 그 계산이 다릅니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 가전 배치, 자리·전기·소음 3대 제약 푸는 법](https://plainpedia.com/soloroom/posts/studio-appliance-placement-guide/)
+- [1인 가구 가전, 전기료 아끼는 용량·등급 기준 4가지](https://plainpedia.com/soloroom/posts/solo-appliance-capacity-guide/)
+- [에너지효율등급 1등급, 5등급과 전기료 얼마나 차이날까](https://plainpedia.com/soloroom/posts/energy-grade-power-bill/)
+- [미니세탁기 vs 코인빨래방, 자취 1년 비용 비교](https://plainpedia.com/soloroom/posts/mini-washer-vs-coin-laundry/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

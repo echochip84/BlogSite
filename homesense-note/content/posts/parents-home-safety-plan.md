@@ -4,7 +4,7 @@ slug: "parents-home-safety-plan"
 description: "부모님 집 안전 인테리어를 어디부터 손봐야 할지 막막하신가요? 낙상 통계와 정부 지원 조건, 30평 아파트 자비 개조 비용까지 근거로 짚어 필수 계획 4가지를 정리했습니다."
 summary: "부모님 집 안전 인테리어의 핵심은 바닥 미끄럼 방지, 문턱·단차 제거, 안전손잡이, 조명 개선 네 가지입니다. 정부 지원 대상은 조건이 까다로워 아파트 거주 부모님은 대부분 자비 개조가 현실적입니다."
 date: 2026-07-21T09:00:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["공간 인테리어"]
 tags: ["공간인테리어", "하자보수"]
@@ -178,6 +178,17 @@ disclaimer_type: "none"
 **Q. 네 가지 계획을 한 번에 다 해야 하나요?**
 
 우선순위를 두고 나눠도 됩니다. 사고가 가장 잦은 욕실 바닥 미끄럼 방지와 이동 동선의 문턱·단차부터 손보고, 안전손잡이와 조명은 부모님의 실제 동선을 관찰한 뒤 위치를 정하는 순서를 권합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 거실, 넓어 보이게 만드는 배치 3가지](https://plainpedia.com/homesense/posts/narrow-living-room-layout-tips/)
+- [주방 수납 부족, 해결하는 아이디어 4가지](https://plainpedia.com/homesense/posts/kitchen-storage-shortage-ideas/)
+- [채광 부족한 방, 밝게 만드는 방법 4가지](https://plainpedia.com/homesense/posts/brighten-dark-room-lighting/)
+- [현관 신발 수납 부족, 해결 아이디어 4가지](https://plainpedia.com/homesense/posts/entryway-shoe-storage-ideas/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "one-year-rule-clothes-trap"
 description: "1년간 안 입은 옷은 버리라는 규칙은 절반만 맞습니다. 시간 대신 재구매 비용·상태·향후 착용 자리 세 축으로 판별하는 기준과 착용당 비용 계산법, 버리면 안 되는 예외까지 정리했습니다."
 summary: "옷을 버릴지는 '안 입은 기간'이 아니라 재구매 비용·현재 상태·향후 3개월 착용 자리로 판단해야 합니다. 1년 규칙은 계절옷과 고가 예복 앞에서 무너지는, 판단을 미루게 하는 가장 약한 기준입니다."
 date: 2026-07-20T11:01:34+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-20
 draft: false
 categories: ["옷장 정리실"]
 tags: ["미니멀라이프", "옷장정리"]
@@ -144,6 +144,17 @@ disclaimer_type: "none"
 
 **버릴 옷을 종량제 봉투에 넣어도 되나요?**
 상태가 나쁜 옷만 종량제 대상이며, 입을 만한 옷은 의류수거함이나 기부가 원칙입니다. 다만 수거된 옷의 상당 부분이 소각·수출된다는 점을 고려하면, 애초에 덜 사는 것이 가장 확실한 처리법입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [옷이 많아도 입을 게 없는 이유와 해결법](https://plainpedia.com/tidylab/posts/closet-full-nothing-to-wear/)
+- [옷장 습기·곰팡이, 장마철 옷 지키는 법](https://plainpedia.com/tidylab/posts/monsoon-closet-mold-prevention/)
+- [옷걸이 종류 비교, 옷 안 망가지는 선택](https://plainpedia.com/tidylab/posts/hanger-types-comparison/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

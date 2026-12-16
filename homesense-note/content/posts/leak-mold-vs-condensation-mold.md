@@ -4,7 +4,7 @@ slug: "leak-mold-vs-condensation-mold"
 description: "닦아도 다시 올라오는 벽 곰팡이, 원인이 누수인지 결로인지부터 갈라야 잡힙니다. 발생 위치·계절 패턴·테이프 테스트 3가지로 원인을 판별하고 원인별 해결법과 비용까지 비교했습니다."
 summary: "곰팡이는 환기만으로 잡히지 않습니다. 누수 곰팡이와 결로 곰팡이는 발생 위치·계절 패턴·테이프 테스트 결과로 갈리고, 원인에 따라 해결법과 비용이 완전히 달라집니다."
 date: 2026-11-06T14:03:12+09:00
-lastmod: 2026-08-21
+lastmod: 2026-11-06
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수"]
@@ -149,3 +149,14 @@ disclaimer_type: "legal_info"
 최종 확인일: 2026-08-21
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [난방배관 누수, 바닥이 축축해지기 전 징후 4가지](https://plainpedia.com/homesense/posts/heating-pipe-leak-signs/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [누수는 무조건 윗집 책임일까? 책임 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/waterproofing-failure-downstairs-leak-responsibility/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

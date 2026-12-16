@@ -4,7 +4,7 @@ slug: "flooring-selection-checklist"
 description: "바닥재 선택 체크리스트를 시공 방식·친환경 등급·내구성·온돌 적합성·총비용 다섯 축으로 정리했습니다. 평당 단가만 보다 놓치는 지점을 실제 견적과 등급 기준으로 짚어 드립니다."
 summary: "바닥재는 평당 단가가 아니라 다섯 가지 축으로 골라야 후회가 없습니다. 시공 방식·친환경 등급·내구성·온돌 적합성·총비용 구조를 사기 전에 확인하는 방법을 정리했습니다."
 date: 2026-08-01T15:39:12+09:00
-lastmod: 2026-07-22
+lastmod: 2026-08-01
 draft: false
 categories: ["제품 추천"]
 tags: ["인테리어기초", "자재선택"]
@@ -164,6 +164,17 @@ disclaimer_type: "none"
 
 **바닥재 견적은 왜 업체마다 크게 다른가요?**
 평당 단가에 자재비만 담긴 견적과 시공·철거·부자재까지 담긴 견적이 섞여 있기 때문입니다. 비교하실 때는 항목이 같은 조건인지부터 맞춰 보셔야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [벽지 고를 때, 후회 안 하려면 확인할 5가지](https://plainpedia.com/homesense/posts/wallpaper-choose-checklist/)
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

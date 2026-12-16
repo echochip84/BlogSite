@@ -4,7 +4,7 @@ slug: "interior-first-meeting-questions"
 description: "인테리어 업체와의 첫 미팅에서 반드시 물어야 할 다섯 가지 질문을 소비자원 피해 통계와 하자담보 제도, 대금 지급 시나리오로 풀었습니다. 직영 시공 여부부터 면허 등록번호, 자재 명세, 추가비용 절차, 하자보수 조건까지 계약 전 검증 기준을 정리했습니다."
 summary: "첫 미팅은 견적을 받는 자리가 아니라 업체를 검증하는 자리입니다. 직영 여부·면허·자재 명세·추가비용 절차·하자보수 조건 다섯 가지를 물으면 계약 이후 분쟁의 상당수를 미리 막을 수 있습니다."
 date: 2026-07-31T08:49:27+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-31
 draft: false
 categories: ["업체 견적"]
 tags: ["시공업체", "인테리어기초"]
@@ -165,6 +165,17 @@ disclaimer_type: "legal_info"
 **Q. 견적이 가장 싼 업체를 고르면 안 되는 이유가 있나요?**
 
 같은 공사라도 견적서에 자재 브랜드·등급이 빠져 있으면 저가 자재로 시공되거나 공사 중 추가비용이 붙어 결국 총액이 역전되는 경우가 많습니다. 가격만 비교하지 말고 견적서에 자재 명세와 추가비용 협의 조항이 있는지를 함께 봐야 합니다. 세 곳 이상 견적을 받아 항목 구성을 비교하는 것이 가장 확실한 방법입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [정액제가 항상 안전할까? 실비정산제와 갈리는 조건](https://plainpedia.com/homesense/posts/flat-fee-vs-cost-plus-contract/)
+- [인테리어 업체 미팅 전, 준비 안 하면 손해 보는 5가지](https://plainpedia.com/homesense/posts/interior-meeting-prep-checklist/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "minimalism-vs-no-spend"
 description: "미니멀 무지출 차이를 목적·측정·시점·실패 방식 4가지 축으로 갈라 봅니다. 둘을 같은 것으로 알고 시작했다가 반동 소비로 무너지는 이유와, 나에게 맞는 쪽을 고르는 판단 기준까지 정리했습니다."
 summary: "미니멀 라이프는 '무엇을 남길지' 정하는 삶의 태도이고, 무지출 챌린지는 '오늘 얼마를 안 쓸지' 겨루는 기간 한정 이벤트입니다. 목적이 다르므로 성공과 실패의 모양도 다릅니다."
 date: 2026-10-30T11:39:40+09:00
-lastmod: 2026-08-12
+lastmod: 2026-10-30
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -152,6 +152,17 @@ disclaimer_type: "none"
 
 **Q. 무지출 챌린지 뒤에 소비가 폭발하는 이유는 무엇인가요?**
 억지로 참는 절제는 자기조절 자원을 소모시켜, 자원이 고갈되면 통제가 풀리며 보상 소비로 이어지기 쉽습니다. 소비심리 연구는 스트레스 해소성 소비가 죄책감을 부르고 다시 소비를 유발하는 악순환을 지적합니다. 참기보다 기준을 바꾸는 편이 반동이 적습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [곤마리 정리법 vs 미니멀리즘, 무엇이 다를까](https://plainpedia.com/tidylab/posts/konmari-vs-minimalism/)
+- [미니멀 vs 맥시멀, 나에게 맞는 삶은](https://plainpedia.com/tidylab/posts/minimalist-maximalist-fit/)
+- [한 달 비우기 챌린지, 주차별 체크리스트](https://plainpedia.com/tidylab/posts/monthly-declutter-challenge/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

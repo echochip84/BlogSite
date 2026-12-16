@@ -4,7 +4,7 @@ slug: "seasonal-home-care-routine"
 description: "계절 살림은 대청소가 아니라 습도·온도·가전·침구·의류·식재료·환기 7개 축을 갈아 끼우는 전환 관리입니다. 세대주 초보를 위한 사계절 관리 루틴과 비용 시나리오를 기준과 함께 정리했습니다."
 summary: "계절 살림의 핵심은 대청소가 아니라 7가지 관리축의 전환입니다. 축마다 기준 수치와 전환 타이밍을 알면 계절이 바뀔 때 무엇부터 해야 할지 판단이 섭니다."
 date: 2026-07-28T22:28:40+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-28
 draft: false
 categories: ["계절 살림법"]
 tags: ["기초살림", "청소루틴"]
@@ -196,6 +196,17 @@ disclaimer_type: "none"
 **여름철 남은 음식은 얼마 안에 냉장고에 넣어야 하나요?**
 
 식품의약품안전처 기준으로 조리·배달 음식은 실온에 2시간 이상 두지 않는 것이 원칙이며, 폭염 시에는 1시간이 기준입니다. 냉장 보관은 5도 이하, 냉동은 영하 18도 이하를 지키는 것이 식중독 예방의 기본입니다. 겨울이라도 상하기 쉬운 음식은 바깥이 아니라 냉장고에 두시길 권합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [장마철 실내 습기, 제습기 없이도 잡는 환기·동선 5단계](https://plainpedia.com/homecraft/posts/rainy-season-humidity-ventilation/)
+- [겨울 결로가 반복되는 집, 창문·벽·가구 위치별 원인과 차단 순서](https://plainpedia.com/homecraft/posts/winter-condensation-by-location/)
+- [장마철 빨래 냄새, 세탁·탈수·건조 3단계에서 원인이 갈린다](https://plainpedia.com/homecraft/posts/rainy-laundry-odor-by-stage/)
+- [겨울 난방비가 줄지 않는 집, 온도 설정보다 먼저 점검할 5가지](https://plainpedia.com/homecraft/posts/winter-heating-cost-checklist/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

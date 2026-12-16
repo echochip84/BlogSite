@@ -4,7 +4,7 @@ slug: "bathroom-parts-replacement-cycle"
 description: "샤워헤드·수전 카트리지·실리콘·환풍기까지 욕실 소모품 7개의 교체 주기표와 비용을 한 번에 정리했습니다. 청소로 버틸 항목과 지금 갈아야 할 항목을 나누는 판단 기준, 그리고 셀프로 관리할 때 연간 유지비까지 직접 계산해 담았습니다."
 summary: "욕실 소모품의 교체 시점은 달력이 아니라 청소로 되돌릴 수 없는 신호가 떴을 때가 기준입니다. 항목별 교체 신호와 셀프·업체 비용을 표로 정리하고 연간 유지비까지 계산해, 지금 무엇을 갈아야 할지 바로 판단하도록 도왔습니다."
 date: 2026-12-15T05:55:42+09:00
-lastmod: 2026-07-22
+lastmod: 2026-12-15
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["청소루틴", "곰팡이습기", "기초살림"]
@@ -170,6 +170,17 @@ disclaimer_type: "none"
 
 **Q. 욕실 소모품 관리에 연간 비용이 얼마나 드나요?**
 필터·거름망 같은 소모품과 부품을 직접 갈아 끼우는 셀프 중심으로 관리하면 욕실 1개 기준 연 4~5만 원 안팎으로 정리됩니다. 실리콘 재시공과 환풍기 시공을 업체에 맡기는 비중이 커지면 연 15~25만 원대까지 올라갑니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- [욕실 환풍기 교체 셀프 vs 업체, 비용 판단 기준 3가지](https://plainpedia.com/homecraft/posts/bathroom-fan-diy-vs-pro-cost/)
+- [욕실 타일 줄눈 변색, 곰팡이인지 때인지 구분하고 대응하는 판단 기준](https://plainpedia.com/homecraft/posts/grout-mold-or-stain/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

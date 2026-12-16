@@ -4,7 +4,7 @@ slug: "move-in-defect-deadline"
 description: "입주 후 하자 신고 기한은 발견일이 아니라 발생·청구 시점 기준입니다. 마감 2년·설비 3년·방수 5년·구조 10년으로 나뉘고 전유·공용 기산일도 다릅니다. 남은 기간 계산법을 정리합니다."
 summary: "입주 후 하자 신고 기한은 하자를 발견한 날이 아니라 발생하고 서면으로 청구하는 시점을 기준으로 따집니다. 시설 종류에 따라 2·3·5·10년으로 갈리고 전유부분과 공용부분의 시작일도 달라 실제 남은 기간은 생각보다 짧습니다."
 date: 2026-07-19T15:53:44+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-19
 draft: false
 categories: ["하자 대응"]
 tags: ["인테리어기초", "정부지원"]
@@ -154,6 +154,17 @@ disclaimer_type: "legal_info"
 **기한을 놓친 하자는 아예 방법이 없나요?**
 
 담보책임기간 내에 발생한 하자라면 이후에도 청구 여지가 남을 수 있으나, 발생 시점 입증 부담이 크고 판례상 명확하지 않은 부분이 있습니다. 개별 사안은 하자심사·분쟁조정위원회 상담이나 전문가 확인을 거치시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [입주 사전점검, 대행 맡길까 셀프로 할까 기준 3가지](https://plainpedia.com/homesense/posts/move-in-inspection-agency-vs-self/)
+- [건물 하자 vs 시공 하자, 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/defect-type-check-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "rainy-laundry-odor-by-stage"
 description: "장마철 빨래 냄새 원인은 건조 속도가 아닙니다. 세탁 직후 방치 시간, 탈수 강도, 널기 간격이라는 세 단계에서 쉰내가 갈리는 원리와 단계별 점검 순서를 근거와 함께 정리했습니다."
 summary: "장마철 빨래 쉰내는 '덜 말라서'가 아니라 세탁·탈수·건조 세 단계에서 결정됩니다. 어느 단계가 문제인지 먼저 진단하면 건조기 없이도 냄새를 잡을 수 있습니다."
 date: 2026-11-23T05:43:50+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-23
 draft: false
 categories: ["계절 살림법"]
 tags: ["기초살림", "세탁관리"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 **세탁이 끝난 빨래를 몇 시간까지 세탁조에 둬도 되나요?**
 
 여름 장마철에는 1~2시간만 지나도 세탁조 안에서 세균 증식이 시작됩니다. 밀폐된 세탁조는 습도가 거의 100%에 온기까지 유지돼 균에게 가장 좋은 환경입니다. 세탁 종료 알림이 울리면 곧바로 꺼내 너는 것을 기본 습관으로 두는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절별 살림 전환 루틴, 봄·여름·가을·겨울 핵심 관리축 7가지](https://plainpedia.com/homecraft/posts/seasonal-home-care-routine/)
+- [장마철 실내 습기, 제습기 없이도 잡는 환기·동선 5단계](https://plainpedia.com/homecraft/posts/rainy-season-humidity-ventilation/)
+- [겨울 결로가 반복되는 집, 창문·벽·가구 위치별 원인과 차단 순서](https://plainpedia.com/homecraft/posts/winter-condensation-by-location/)
+- [빨래 건조 후에도 냄새나는 4가지 원인과 해결 순서](https://plainpedia.com/homecraft/posts/laundry-smell-causes-fix/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

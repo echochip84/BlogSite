@@ -4,7 +4,7 @@ slug: "mvno-phone-bill-cut"
 description: "데이터 소량 쓰는 자취생이라면 자취 통신비를 월 2만원대로 낮출 수 있습니다. 3사 6만원대와 알뜰폰 2만원대의 실제 요금 차이, 사용량 구간별 선택 기준, 자급제 조합 계산까지 근거와 함께 정리했습니다."
 summary: "데이터를 많이 쓰지 않는 자취생의 통신비는 자급제 단말기에 알뜰폰 요금제를 조합하면 월 2만원대로 낮아집니다. 통화 품질은 3사 망을 그대로 임대하므로 차이가 없습니다."
 date: 2026-11-12T11:58:21+09:00
-lastmod: 2026-07-16
+lastmod: 2026-11-12
 draft: false
 categories: ["생활비 관리법"]
 tags: ["생활비·예산", "자취기초"]
@@ -150,6 +150,17 @@ disclaimer_type: "none"
 **Q. 알뜰폰이 오히려 손해가 되는 경우도 있나요?**
 
 가족 결합 할인을 크게 받고 있거나, 통신사 멤버십을 자주 쓰거나, 해외 로밍·데이터 셰어링을 상시 이용한다면 3사가 더 유리할 수 있습니다. 이 세 가지에 해당하지 않는 자취생이라면 대체로 알뜰폰 전환이 이득입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
+- [알뜰폰 vs 통신3사, 자취생에게 남는 요금제](https://plainpedia.com/soloroom/posts/mvno-vs-carrier-solo-choice/)
+- [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
+- [자취 실비보험, 20대 1인 가구 필요한 경우 3가지](https://plainpedia.com/soloroom/posts/solo-health-insurance-need-check/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

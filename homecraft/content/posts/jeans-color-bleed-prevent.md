@@ -4,7 +4,7 @@ slug: "jeans-color-bleed-prevent"
 description: "새 청바지 물빠짐과 이염을 막는 핵심은 소금물 한 가지가 아닙니다. 인디고 염료가 빠지는 원리부터 첫 세탁·찬물·뒤집어 널기까지, 색을 실제로 지키는 순서를 근거와 함께 정리했습니다."
 summary: "청바지 색 빠짐은 소금물 담그기보다 첫 세탁으로 여분 염료를 흘려보내고 찬물에서 뒤집어 단독 세탁한 뒤 그늘에 말리는 순서가 좌우합니다. 인디고 염료의 결합 원리와 이염 사고 배상 기준까지 근거 자료로 확인합니다."
 date: 2026-12-08T05:38:20+09:00
-lastmod: 2026-07-19
+lastmod: 2026-12-08
 draft: false
 categories: ["세탁 관리법"]
 tags: ["세탁관리", "기초살림"]
@@ -153,6 +153,17 @@ disclaimer_type: "legal_info"
 
 **세탁소에 맡겼다가 이염됐다면 배상을 받을 수 있나요?**
 세탁업자가 인수 시 하자를 확인할 의무를 다하지 않았다면 배상 대상이 될 수 있습니다. 소비자분쟁해결기준은 구입가와 내용연수를 반영한 배상비율로 금액을 산정하며, 구입가를 알 수 없으면 세탁요금의 20배가 기준입니다. 인수증 보관과 6개월 내 청구가 중요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [얼룩 종류별 제거법, 단백질·유분·색소·산화 4유형 대응 순서](https://plainpedia.com/homecraft/posts/stain-removal-by-type/)
+- [흰옷 이염 제거, 과탄산소다 농도와 온도 조건 3가지](https://plainpedia.com/homecraft/posts/white-clothes-dye-transfer-fix/)
+- [니트·울 세탁, 늘어남 없이 돌리는 온도·코스·건조 조건 4가지](https://plainpedia.com/homecraft/posts/knit-wool-wash-no-stretch/)
+- [패딩 집에서 세탁, 충전재 뭉침 없이 마무리하는 5단계 순서](https://plainpedia.com/homecraft/posts/down-jacket-home-wash-steps/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

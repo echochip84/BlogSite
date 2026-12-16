@@ -4,7 +4,7 @@ slug: "bathroom-fan-noise-dust-cleaning"
 description: "욕실 환풍기 소음을 소리 유형으로 나눠 청소로 잡히는 소음과 교체가 필요한 소음을 구분하고, 커버·임펠러 셀프 청소 순서와 교체 비용 기준까지 확인일 기준으로 정리했습니다."
 summary: "환풍기 소음은 먼지 쏠림·설치 유격·댐퍼 떨림·베어링 마모로 원인이 갈리며, 청소로 잡히는 건 이 중 일부입니다. 소리 유형으로 원인을 먼저 가른 뒤 셀프 청소 순서를 밟아야 헛수고를 피합니다."
 date: 2026-08-24T14:44:34+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-24
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["살림도구", "기초살림", "청소루틴"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 **Q. 청소해도 소음이 그대로면 교체 비용은 얼마나 드나요?**
 환풍기 본체는 만 원 안팎부터 있고, 시공비는 욕실 1개 기준 평균 5만~8만 원, 출장비 포함 시 10만 원 전후로 형성됩니다. 연식이 7~10년을 넘겼고 금속 마찰음이 난다면 청소보다 교체가 시간·비용 면에서 합리적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
+- [욕실 환풍기 교체 셀프 vs 업체, 비용 판단 기준 3가지](https://plainpedia.com/homecraft/posts/bathroom-fan-diy-vs-pro-cost/)
+- [변기 물탱크 세균·분홍때, 뚜껑 열어본 적 없다면 확인할 3가지](https://plainpedia.com/homecraft/posts/toilet-tank-pink-stain-serratia/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

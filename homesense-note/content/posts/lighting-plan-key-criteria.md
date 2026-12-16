@@ -4,7 +4,7 @@ slug: "lighting-plan-key-criteria"
 description: "조명 계획은 밝기(조도)부터 정하면 실패합니다. 색온도·연색성·조명 배치 세 기준을 먼저 잡아야 눈부심 없이 활동에 맞는 빛이 완성됩니다. KS 조도기준과 원룸 조명 계획 비용까지 정리했습니다."
 summary: "좋은 조명은 가장 밝은 등 하나가 아닙니다. 색온도로 분위기와 생체리듬을, 연색성으로 색 재현을, 조명 배치로 활동별 밝기를 먼저 정한 뒤에 비로소 조도를 맞추는 것이 실패하지 않는 조명 계획의 순서입니다."
 date: 2026-07-21T09:12:28+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-21
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초", "공간인테리어"]
@@ -174,6 +174,17 @@ disclaimer_type: "none"
 **조명 계획을 바꾸는 데 비용이 많이 드나요?**
 
 배선을 손대지 않고 스탠드·간접조명 바·전구 교체로 구성하면 원룸 기준 10~20만 원대에서도 개선됩니다. 천장 다운라이트나 우물천장 간접조명처럼 시공이 들어가면 거실 기준 50만~150만 원대로 올라갑니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [실크벽지 vs 합지벽지, 가격 2배 차이 나는 이유](https://plainpedia.com/homesense/posts/silk-vs-hanji-wallpaper-cost/)
+- [인테리어 감리, 소규모 공사엔 낭비일까? 필요 기준 3가지](https://plainpedia.com/homesense/posts/interior-supervision-worth-it/)
+- [인테리어 자재 직접 구매, 사급·관급 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/owner-supplied-material-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

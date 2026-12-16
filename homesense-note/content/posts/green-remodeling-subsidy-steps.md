@@ -160,6 +160,17 @@ disclaimer_type: "financial_info"
 **Q. 신청 기간이 정해져 있나요?**
 공고일부터 온라인 선착순으로 접수하고 예산이 소진되면 조기 마감될 수 있습니다. 이 글 최종 확인일 기준 2026년 사업은 3월에 재개된 상태이므로, 신청 시점의 예산 잔여 여부를 센터 공고에서 반드시 확인해야 합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [노후주택 개보수 지원사업, 신청 절차 4단계](https://plainpedia.com/homesense/posts/old-house-repair-subsidy-steps/)
+- [인테리어 세액공제, 신청 절차 4단계](https://plainpedia.com/homesense/posts/interior-tax-credit-steps/)
+- [집수리 지원금, 10년 안 된 집도 받을 수 있을까? 대상 조건 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-eligibility/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처와 확인일
 
 - [2026년 민간건축물 그린리모델링 이자지원 사업 공고](https://greenremodeling.or.kr/n1/board/boardView.asp?bid=notice&nSeq=5754) — 국토교통부·국토안전관리원 그린리모델링 창조센터

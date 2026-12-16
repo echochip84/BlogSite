@@ -4,7 +4,7 @@ slug: "secondhand-sale-tax-check"
 description: "안 쓰는 물건을 중고로 팔면 무조건 세금을 낼까요. 중고거래 소득 과세가 갈리는 계속성·규모·의도 세 기준과 2026년 플랫폼 자료 제출 제도를 개인 처분과 리셀러로 나눠 정리했습니다."
 summary: "개인이 쓰던 물건을 처분하는 중고거래는 대부분 비과세입니다. 세금은 판매 횟수·규모·수익 의도가 사업 수준일 때만 발생합니다."
 date: 2026-08-10T19:41:11+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-10
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -137,6 +137,17 @@ B씨가 실제로 내야 할 세금 구조를 보겠습니다. 부가가치세�
 
 **Q. 사업성이 인정되면 어떤 세금을 내나요?**
 부가가치세와 종합소득세가 대상입니다. 부가가치세는 연 매출 규모에 따라 일반·간이과세로 나뉘고, 종합소득세는 수입에서 필요경비를 뺀 소득에 6~45% 누진세율이 적용됩니다. 정확한 판단은 세무 전문가나 국세청 상담을 통해 확인하는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [비우기 기준 세우는 법, 설렘 말고 쓰임으로](https://plainpedia.com/tidylab/posts/declutter-by-use-not-joy/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

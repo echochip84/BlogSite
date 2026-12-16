@@ -4,7 +4,7 @@ slug: "solo-fixed-cost-cut"
 description: "통신·공과·구독 세 축을 한 번만 재설계하면 자취 고정비에서 매달 5만원이 자동으로 줄어듭니다. 알뜰폰 전환, 전기·난방 요금 구조, 구독 해지까지 항목별 절감액을 계산해 정리했습니다."
 summary: "자취 고정비는 통신·공과·구독 세 축으로 나뉩니다. 계약형(통신·구독)은 한 번의 결정으로, 사용량형(전기·가스)은 습관으로 줄여 매달 5만원을 확보하는 방법을 정리했습니다."
 date: 2026-10-29T16:07:32+09:00
-lastmod: 2026-07-16
+lastmod: 2026-10-29
 draft: false
 categories: ["생활비 관리법"]
 tags: ["생활비·예산"]
@@ -180,6 +180,17 @@ disclaimer_type: "none"
 **Q. 세 가지 중 하나만 먼저 하라면 무엇을 해야 하나요?**
 
 통신 요금제 전환을 가장 먼저 권합니다. 계약형이라 한 번의 결정으로 절감이 영구히 유지되고, 절감액 자체도 세 축 중 가장 크기 때문입니다. 주말 한 시간이면 끝나는 작업으로 전체 목표의 절반 이상이 달성됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 통신비, 알뜰폰으로 월 2만원 만드는 법](https://plainpedia.com/soloroom/posts/mvno-phone-bill-cut/)
+- [OTT 구독료, 안 보고 새는 4만원 끊는 순서](https://plainpedia.com/soloroom/posts/ott-subscription-cost-cut/)
+- [알뜰폰 vs 통신3사, 자취생에게 남는 요금제](https://plainpedia.com/soloroom/posts/mvno-vs-carrier-solo-choice/)
+- [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

@@ -4,7 +4,7 @@ slug: "wallpaper-selection-mistakes"
 description: "벽지 선택 실수는 색상·종류·패턴·친환경 등급 네 곳에서 반복됩니다. 샘플만 보고 고르는 습관부터 등급 미확인까지, 도배 전 돈과 시간을 지키는 판단 기준을 실제 비용과 함께 정리했습니다."
 summary: "벽지 실패는 취향이 아니라 판단 순서의 문제입니다. 색·종류·패턴·등급 네 가지만 순서대로 확인하면 재도배와 후회를 막을 수 있습니다."
 date: 2026-07-24T09:28:22+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-24
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택", "인테리어기초"]
@@ -181,6 +181,17 @@ disclaimer_type: "none"
 
 **Q. 도배 비용은 평당 얼마인가요?**
 2026년 시공 기준으로 합지 약 18,000원/평, 실크 기본 약 30,000원/평, 실크 고급 약 45,000원/평 선입니다. 여기에 기존 벽지 제거비 평당 3,000~5,000원과 인건비 상승분, 이사 시즌 할증이 더해질 수 있어 실제 견적은 달라집니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- [붙박이 가구, 맞추기 전 놓치기 쉬운 점 4가지](https://plainpedia.com/homesense/posts/built-in-furniture-order-mistakes/)
+- [벽지 고를 때, 후회 안 하려면 확인할 5가지](https://plainpedia.com/homesense/posts/wallpaper-choose-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

@@ -4,7 +4,7 @@ slug: "rent-tax-credit-first-year"
 description: "자취 첫해 월세 세액공제, 총급여 5,500만원 이하면 월세의 17%를 세금에서 직접 뺍니다. 전입신고·무주택 세대주 요건과 결정세액 한도까지 실제 계산으로 확인하세요."
 summary: "월세 세액공제는 총급여 5,500만원 이하 무주택 세대주가 전입신고를 마친 뒤 낸 월세의 17%를 세금에서 직접 차감받는 제도입니다. 자동 적용이 아니라 요건과 서류를 갖춰야 받을 수 있습니다."
 date: 2026-12-13T01:16:41+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-13
 draft: false
 categories: ["자취 시작 준비"]
 tags: ["생활비·예산", "자취기초"]
@@ -148,6 +148,17 @@ disclaimer_type: "financial_info"
 
 **Q. 고시원이나 오피스텔에 살아도 공제가 되나요?**
 국민주택규모(전용 85㎡) 이하이거나 기준시가 4억원 이하인 주택이면 주거용 오피스텔과 고시원도 공제 대상에 포함됩니다. 계약서상 주소지에 전입신고가 되어 있고 실제 거주하는 임차 주택이라는 점이 확인되면 됩니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 계약, 보증금 떼이지 않는 안전 절차 6단계](https://plainpedia.com/soloroom/posts/rental-deposit-safe-contract/)
+- [전입신고·확정일자 차이, 이 순서 3단계면 안전](https://plainpedia.com/soloroom/posts/move-in-report-fixed-date-order/)
+- [원룸 월세 vs 전세, 사회초년생 유리한 기준 5가지](https://plainpedia.com/soloroom/posts/wolse-jeonse-compare-guide/)
+- [청년 월세 지원, 2026년 상시 신청 조건 4가지](https://plainpedia.com/soloroom/posts/youth-rent-support-conditions/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

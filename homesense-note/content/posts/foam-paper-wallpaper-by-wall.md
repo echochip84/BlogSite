@@ -4,7 +4,7 @@ slug: "foam-paper-wallpaper-by-wall"
 description: "발포벽지 합지벽지 비교의 진짜 기준은 가격이 아니라 벽 상태입니다. 요철·결로·평탄도에 따라 답이 갈리는 이유와 30평 실비 계산, 곰팡이 통념까지 정리했습니다."
 summary: "벽지는 예산이 아니라 벽 상태로 정합니다. 평탄한 벽이면 합지, 요철·미세결함이 있는 벽이면 발포처럼 두꺼운 비닐벽지가 유리합니다."
 date: 2026-07-25T09:42:30+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-25
 draft: false
 categories: ["제품 추천"]
 tags: ["자재선택"]
@@ -168,6 +168,17 @@ disclaimer_type: "none"
 
 **Q. 친환경 벽지인지 어떻게 확인하나요?**
 포름알데히드 방출량 등급을 확인하시면 됩니다. 환경부는 건축자재의 포름알데히드 방출기준을 강화해 왔고, 친환경 등급은 최상위인 SE0부터 사용이 제한되는 E2까지 구분됩니다. 시공 전 자재 등급 표기와 시험성적서를 요청해 확인하는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [롤스크린 vs 블라인드, 공간에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/roll-screen-vs-blind-choice/)
+- [ABS도어 vs 멤브레인, 욕실문은 답이 바뀐다](https://plainpedia.com/homesense/posts/abs-vs-membrane-bathroom-door/)
+- [강마루 vs 강화마루, 반려동물 있는 집이면 답이 바뀐다](https://plainpedia.com/homesense/posts/gangmaru-vs-ganghwamaru-pet-home/)
+- [실크벽지 vs 합지벽지, 가격 2배 차이 나는 이유](https://plainpedia.com/homesense/posts/silk-vs-hanji-wallpaper-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

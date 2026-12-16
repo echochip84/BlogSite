@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 낮은 오픈 책장 하나를 경계로 두고 개인 바구니와 압축봉 커튼, 색 라벨을 더하는 구성이면 20만 원 안팎에서 시작할 수 있습니다. 있는 가구를 경계로 재배치하면 추가 지출 없이도 구역을 나눌 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [아이방 정리 기초, 스스로 하게 만드는 5원칙](https://plainpedia.com/tidylab/posts/kids-room-organizing-basics/)
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [연령별 아이방 정리, 3살과 7살이 다른 이유](https://plainpedia.com/tidylab/posts/kids-room-organizing-by-age/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [Property rights and the resolution of social conflict](https://onlinelibrary.wiley.com/doi/abs/10.1002/cd.296) — New Directions for Child and Adolescent Development (Ross 외)

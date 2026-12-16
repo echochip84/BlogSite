@@ -174,3 +174,14 @@ disclaimer_type: "none"
 
 위 자료는 이 글 최종 확인일 기준이며, 제도·수치는 변경될 수 있으므로 중요한 결정 전에는 해당 기관의 최신 자료를 직접 확인하시기 바랍니다.
 - [대학교 기숙사 수면 시간대의 환기여부에 따른 실내공기질 차이](https://kjhe.or.kr/xml/12457/12457.pdf) — 한국가정관리학회지
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [빌트인 vs 스탠드형 가전, 공간 활용 갈리는 기준](https://plainpedia.com/homesense/posts/builtin-vs-standing-appliance-comparison/)
+- [제습기 vs 에어컨 제습, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/dehumidifier-vs-aircon-dehumidify/)
+- [로봇청소기 vs 일반청소기, 유지비로 갈리는 선택](https://plainpedia.com/homesense/posts/robot-vacuum-vs-regular-cost/)
+- [커튼 vs 시트지, 저비용 인테리어 효과 비교](https://plainpedia.com/homesense/posts/curtain-vs-adhesive-film-compare/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

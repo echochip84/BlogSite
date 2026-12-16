@@ -150,6 +150,17 @@ disclaimer_type: "none"
 **Q. 제습기와 난방 중 무엇이 결로에 더 효과적인가요?**
 둘의 역할이 다릅니다. 난방은 표면온도를 이슬점 위로 끌어올리고, 제습은 이슬점 자체를 낮춥니다. 결로가 심하면 두 가지를 함께 써서 표면온도는 높이고 습도는 50% 아래로 유지하는 것이 가장 확실합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [도배지 들뜸·터짐, 하자로 인정되는 기준 3가지](https://plainpedia.com/homesense/posts/wallpaper-lifting-defect-check/)
+- [마루 바닥 삐걱거림, 원인별 대응 3가지](https://plainpedia.com/homesense/posts/floor-squeak-cause-fix/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [공동주택 결로 방지를 위한 설계기준](https://www.law.go.kr/LSW/admRulSideInfoP.do?langType=Ko&urlMode=admRulScJoRltInfoR&joChgYn=N&joNo=0002&joBrNo=00&docCls=jo&chrClsCd=010202&admRulSeq=2200000028943) — 국토교통부

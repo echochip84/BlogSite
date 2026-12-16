@@ -4,7 +4,7 @@ slug: "storage-product-comparison-guide"
 description: "리빙박스, 서랍함, 압축팩, 트롤리, 무타공 선반, 바구니, 칸막이, 행거까지 대표 수납용품 8종의 소재별 장단점과 공간별 선택 기준을 한 번에 비교합니다."
 summary: "수납용품 8종을 소재·하중·공간 적합성 3가지 축으로 비교한 결과, 만능 수납용품은 없고 공간과 물건에 맞는 품목이 따로 있습니다. 이 글에서 8종 비교 매트릭스와 상황별 판단 기준을 확인하실 수 있습니다."
 date: 2026-07-22T12:55:07+09:00
-lastmod: 2026-07-09
+lastmod: 2026-07-22
 draft: false
 categories: ["수납용품 비교"]
 tags: ["공간활용", "수납용품", "정리기초"]
@@ -222,3 +222,15 @@ PP(폴리프로필렌)는 수납용품에서 가장 널리 쓰이는 소재입�
 - [PP 부직포와 PET 부직포의 차이점](https://www.nonwovenproductsupplier.com/kr/news/What-is-the-difference-between-PP-nonwovens-and-PET-nonwovens.html) — 부직포 산업 자료
 
 최종 확인일: 2026-07-09
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- [수납함 샀는데 안 맞는 집, 실패 줄이는 법](https://plainpedia.com/tidylab/posts/storage-box-fit-mistakes/)
+- [수납용품 늘렸는데 더 복잡해진 집, 원인](https://plainpedia.com/tidylab/posts/storage-products-more-clutter/)
+- [진공압축팩 부피는 주는데, 옷 상하는 경우](https://plainpedia.com/tidylab/posts/vacuum-pack-clothes-damage/)
+- [무타공 선반이 자꾸 떨어질 때, 하중의 진실](https://plainpedia.com/tidylab/posts/no-drill-shelf-load-limit/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

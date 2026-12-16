@@ -4,7 +4,7 @@ slug: "interior-subcontracting-check"
 description: "인테리어 하도급 구조에서 계약한 업체가 직접 시공하는지 확인하는 법. 건설산업기본법 하도급 제한 기준과 KISCON 면허 조회, 계약 상대·세금계산서·현장 책임자 3자 일치 점검법까지 정리했습니다."
 summary: "계약서에 업체 이름을 적었더라도 그 업체가 직접 시공하는 것은 아닙니다. 하도급 여부 자체가 아니라 책임이 중간에 끊기는지를 계약 상대·세금계산서·현장 책임자 3자 일치로 확인하는 것이 핵심입니다."
 date: 2026-07-26T08:38:32+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-26
 draft: false
 categories: ["업체 견적"]
 tags: ["시공업체", "계약·분쟁"]
@@ -164,6 +164,17 @@ disclaimer_type: "legal_info"
 **Q. 재하도급 구조에서 하자가 생기면 누구에게 책임을 묻나요?**
 
 원칙적으로 계약 상대인 원청 업체입니다. 다만 제품만 공급했고 시공은 다른 업자가 했다며 발뺌하는 사례가 실제로 있으므로, 계약서에 시공 주체와 무관하게 하자 책임을 원청이 진다는 특약을 명시해 두는 것이 실효성 있는 대비책입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [견적 가장 낮은 업체가 이득일까? 선정 기준 이렇게 다르다](https://plainpedia.com/homesense/posts/contractor-selection-criteria/)
+- [인테리어 플랫폼 vs 직접 계약, 수수료로 갈리는 차이](https://plainpedia.com/homesense/posts/platform-vs-direct-interior-contract/)
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

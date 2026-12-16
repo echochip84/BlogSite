@@ -4,7 +4,7 @@ slug: "summer-home-prep-checklist"
 description: "여름나기 집 준비를 냉방·습기·해충 세 축으로 나눠 12가지 점검표로 정리했습니다. 전기요금 계산과 적정 습도 기준, 해충 차단 순서까지 한 번에 확인하세요."
 summary: "여름 대비는 온도보다 습도와 설비 점검이 먼저입니다. 냉방·습기·해충 12가지를 구조·설비·습관 3층으로 나눠 점검하면 전기요금과 곰팡이·벌레 피해를 함께 줄일 수 있습니다."
 date: 2026-12-15T03:28:08+09:00
-lastmod: 2026-11-17
+lastmod: 2026-12-15
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 **방충망을 새로 달면 모기와 벌레를 완전히 막을 수 있나요?**
 
 방충망은 필수지만 그것만으로 충분하지 않습니다. 해충은 창틀 틈과 배수구, 현관 문틈으로도 들어오므로 방충망 보수와 함께 고인 물 제거, 틈새 실링을 병행해야 실제 유입이 줄어듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [에어컨 겨울철 방치, 곰팡이·냄새 없이 넘기는 관리법](https://plainpedia.com/tidylab/posts/aircon-offseason-mold-care/)
+- [장마철 제습, 제습기·제습제·통풍 뭐가 더 이득일까](https://plainpedia.com/tidylab/posts/rainy-season-dehumidify-compare/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

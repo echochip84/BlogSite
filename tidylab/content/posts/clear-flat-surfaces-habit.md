@@ -160,6 +160,17 @@ disclaimer_type: "none"
 **현관에 물건을 쌓아두면 법적으로 문제가 되나요?**
 세대 안 현관은 사적 공간이지만, 아파트 공용 복도·계단 등 피난시설 주위에 물건을 쌓아 대피를 방해하면 화재의 예방 및 안전관리에 관한 법률에 따라 과태료가 부과될 수 있습니다. 일시보관이나 즉시 이동이 가능한 물품은 예외로 볼 여지가 있으나, 상시 적치는 안전을 위해 피하는 것이 좋습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 습관 만들기 기초, 유지되는 6가지 루틴](https://plainpedia.com/tidylab/posts/organizing-habit-routine-basics/)
+- [정리 습관이 안 잡히는 이유, 의지보다 시스템](https://plainpedia.com/tidylab/posts/organizing-habit-willpower-system/)
+- [기존 습관에 끼워넣기, 정리를 자동화하는 법](https://plainpedia.com/tidylab/posts/habit-stacking-tidy-routine/)
+- [충동구매가 정리를 망칠 때, 소비 습관 리셋](https://plainpedia.com/tidylab/posts/impulse-buying-habit-reset/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [No Place Like Home: Home Tours Correlate With Daily Patterns of Mood and Cortisol](https://journals.sagepub.com/doi/10.1177/0146167209352864) — Personality and Social Psychology Bulletin (Saxbe & Repetti, 2010)

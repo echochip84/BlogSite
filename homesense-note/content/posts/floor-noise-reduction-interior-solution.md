@@ -151,3 +151,14 @@ disclaimer_type: "none"
 - 층간소음매트가 정작 중량충격음 감소는 효과가 미미하네요 — 클리앙
 - 국산 층간소음 매트, 소음 저감 효과 비슷…내구성에서 차이 — 시사저널
 - 층간소음 팩트체크 - 소음매트 속지 마세요 — 탑데일리
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [다용도실 인테리어, 공간 활용법 3가지](https://plainpedia.com/homesense/posts/utility-room-space-ideas/)
+- [부모님 집 안전 인테리어, 필수 계획 4가지](https://plainpedia.com/homesense/posts/parents-home-safety-plan/)
+- [좁은 거실, 넓어 보이게 만드는 배치 3가지](https://plainpedia.com/homesense/posts/narrow-living-room-layout-tips/)
+- [주방 수납 부족, 해결하는 아이디어 4가지](https://plainpedia.com/homesense/posts/kitchen-storage-shortage-ideas/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

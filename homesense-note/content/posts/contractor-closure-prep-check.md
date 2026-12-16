@@ -4,7 +4,7 @@ slug: "contractor-closure-prep-check"
 description: "인테리어 업체 폐업에 대비하려면 계약서 서명 전에 업체 존속력·대금 지급 구조·보증장치 세 가지를 확인해야 합니다. 폐업 시 낸 돈이 어떻게 정산되는지와 손실을 줄이는 실제 방법을 정리했습니다."
 summary: "폐업 손실을 막는 열쇠는 공사 시작 전에 있습니다. 계약 전 업체 존속력·대금 분할·보증 세 가지를 확인하는 방법을 구체 수치와 함께 짚습니다."
 date: 2026-07-15T08:53:22+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-15
 draft: false
 categories: ["업체 견적"]
 tags: ["인테리어기초", "계약·분쟁"]
@@ -151,6 +151,17 @@ disclaimer_type: "legal_info"
 **Q. 브랜드 프랜차이즈 업체면 폐업 걱정을 안 해도 되나요?**
 
 규모만으로 안심하기는 어렵습니다. 브랜드 인테리어라도 실제 계약과 시공은 대리점·외주 시공팀이 맡는 경우가 많고, 대리점이 폐업하면 본사 대응은 제품 보증 범위에 그칠 수 있습니다. 브랜드 여부와 별개로 계약 상대방인 그 시공 주체의 면허·업력·보증을 직접 확인하는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [시공 중 다른 자재 발견, 확인할 점 3가지](https://plainpedia.com/homesense/posts/material-mismatch-check/)
+- [시공 중간 점검, 방문 타이밍과 확인할 3가지](https://plainpedia.com/homesense/posts/renovation-midway-inspection-timing/)
+- [인테리어 업체 검증, 계약 전 확인할 5가지](https://plainpedia.com/homesense/posts/verify-interior-contractor/)
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

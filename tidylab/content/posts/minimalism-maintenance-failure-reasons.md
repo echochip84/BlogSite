@@ -217,3 +217,15 @@ Lally 외(2010) 연구에 따르면 새로운 행동이 자동화되기까지 �
 - [비합리적 소비의 모든 것](https://eiec.kdi.re.kr/material/clickView.do?click_yymm=201405&cidx=2172) — KDI 경제교육·정보센터
 
 이 글 최종 확인일: 2026-07-09
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 라이프 입문, 비우는 기준 5단계](https://plainpedia.com/tidylab/posts/minimal-life-beginner-declutter-steps/)
+- [못 버리는 심리 4가지, 감정별 놓아주는 법](https://plainpedia.com/tidylab/posts/cant-declutter-psychology/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- [비싸게 산 물건 못 버릴 때, 매몰비용 함정](https://plainpedia.com/tidylab/posts/sunk-cost-trap-declutter/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

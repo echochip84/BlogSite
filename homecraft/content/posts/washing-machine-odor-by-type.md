@@ -4,7 +4,7 @@ slug: "washing-machine-odor-by-type"
 description: "세탁기 냄새는 세탁조 클리너 한 번으로 끝나지 않습니다. 곰팡이 냄새·쉰내·하수구 냄새 세 유형은 원인 부위와 해법이 각각 다릅니다. 유형 판별법과 연간 관리 비용까지 정리했습니다."
 summary: "세탁기 냄새는 곰팡이·쉰내·하수구 세 유형으로 갈립니다. 유형을 먼저 구분해야 세탁조 클리너가 헛수고인지 정답인지 판단할 수 있습니다."
 date: 2026-10-29T10:36:42+09:00
-lastmod: 2026-07-17
+lastmod: 2026-10-29
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림", "세탁관리"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 **액체세제만 쓰는데 냄새가 더 잘 나는 느낌이에요. 기분 탓인가요?**
 
 기분 탓만은 아닙니다. 저온 세탁과 표백 성분이 없는 액체세제 조합은 세균을 충분히 죽이지 못해 세탁기 안 바이오필름 형성을 돕는다는 연구가 있습니다. 가끔은 고온 코스나 산소계 세제를 섞어 주는 편이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- [빨래 건조 후에도 냄새나는 4가지 원인과 해결 순서](https://plainpedia.com/homecraft/posts/laundry-smell-causes-fix/)
+- [곰팡이 제거 후 재발하는 집, 원인은 환기가 아닐 수 있다](https://plainpedia.com/homecraft/posts/mold-recurrence-root-cause/)
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

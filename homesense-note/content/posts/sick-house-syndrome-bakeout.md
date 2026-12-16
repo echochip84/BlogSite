@@ -4,7 +4,7 @@ slug: "sick-house-syndrome-bakeout"
 description: "새 아파트 며칠 환기로 새집증후군이 끝난다는 통념을 서울시 연구 데이터로 검증합니다. 베이크아웃 33도 조건, 물질별 저감률, 셀프와 업체 시공비까지 정리했습니다."
 summary: "단순 환기 3일로는 표면 냄새만 옅어질 뿐 폼알데하이드는 계속 방출됩니다. 온도를 33도 이상 올려 뽑아내는 베이크아웃이 실제 저감의 핵심입니다."
 date: 2026-07-21T09:04:28+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-21
 draft: false
 categories: ["기타"]
 tags: ["인테리어기초", "하자보수"]
@@ -185,6 +185,17 @@ disclaimer_type: "medical_info"
 **Q. 새집증후군 증상이 있으면 어떻게 해야 하나요?**
 
 두통, 눈·코·목의 자극, 어지러움 등이 새 공간에서 반복된다면 우선 환기와 온도 관리를 강화하고, 증상이 지속되면 의료기관 진료를 받으시기 바랍니다. 특히 영유아나 호흡기 질환자가 있다면 입주 시점 조정도 검토 대상입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [공기청정기 vs 환기, 실내공기 개선 효과 갈리는 기준](https://plainpedia.com/homesense/posts/air-purifier-vs-ventilation-criteria/)
+- [실내 미세먼지, 줄이는 인테리어 방법 4가지](https://plainpedia.com/homesense/posts/reduce-indoor-dust-interior/)
+- [커튼 vs 시트지, 저비용 인테리어 효과 비교](https://plainpedia.com/homesense/posts/curtain-vs-adhesive-film-compare/)
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

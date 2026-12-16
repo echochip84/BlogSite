@@ -4,7 +4,7 @@ slug: "energy-grade-remodeling-support"
 description: "에너지 효율 등급 리모델링 지원은 2016년 이전 지은 기존 건축물이면 자가·임대 상관없이 노릴 수 있습니다. 대상·공사 성격·신청 경로 세 조건과 이자지원율, 실제 절감액을 확인일 기준으로 정리했습니다."
 summary: "에너지 성능을 높이는 리모델링은 그린리모델링 이자지원으로 대출이자 일부를 보전받습니다. 관건은 건축물 요건, 공사 성격, 신청 경로 세 가지 조건입니다."
 date: 2026-07-28T07:56:34+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-28
 draft: false
 categories: ["최신 정보"]
 tags: ["정부지원", "인테리어기초"]
@@ -158,6 +158,17 @@ disclaimer_type: "financial_info"
 
 **Q. 인테리어와 에너지 성능개선 공사를 함께 하면 전체가 지원되나요?**
 전체가 아니라 에너지 성능개선에 해당하는 부분만 지원 대상이 됩니다. 도배·바닥재 같은 미관 공사는 제외되므로, 계약서에서 항목별로 비용을 나눠 두면 신청과 정산이 수월합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 지원금·세제 혜택, 대상 조건 핵심 4가지](https://plainpedia.com/homesense/posts/home-repair-subsidy-tax-guide/)
+- [노후주택 vs 신축 지원금, 대상 조건 갈리는 기준](https://plainpedia.com/homesense/posts/old-vs-new-house-subsidy-criteria/)
+- [리모델링 세액공제, 받을 수 있는 조건 3가지](https://plainpedia.com/homesense/posts/remodeling-tax-credit-conditions/)
+- [지자체 집수리 지원사업, 지역마다 다른 조건 3가지](https://plainpedia.com/homesense/posts/local-home-repair-subsidy/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

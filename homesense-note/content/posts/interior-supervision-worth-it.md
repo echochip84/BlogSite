@@ -4,7 +4,7 @@ slug: "interior-supervision-worth-it"
 description: "소규모 주거 인테리어에 감리가 낭비라는 말은 절반만 맞습니다. 은폐 공정 하자 예방 효과와 감리 비용, 붙일 가치가 있는 판단 기준 3가지를 실제 수치로 정리했습니다."
 summary: "인테리어 감리는 공사 규모가 아니라 은폐 공정 포함 여부로 판단합니다. 방수·배관·전기가 들어가는 소규모 공사라면 감리비가 재시공비를 막아 줍니다."
 date: 2026-08-13T14:46:34+09:00
-lastmod: 2026-08-10
+lastmod: 2026-08-13
 draft: false
 categories: ["입문 교실"]
 tags: ["시공업체", "인테리어기초", "하자보수"]
@@ -151,6 +151,17 @@ disclaimer_type: "none"
 
 **Q. 시공사를 믿는다면 감리는 필요 없지 않나요?**
 신뢰와 별개로, 방수나 배관처럼 마감재로 덮이는 은폐 공정은 시공 당시가 아니면 확인할 방법이 없습니다. 감리는 시공사를 불신하는 장치가 아니라, 나중에 되돌릴 수 없는 공정을 그 시점에 한 번 더 확인해 두는 안전장치에 가깝습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 공사 중 자재 변경, 추가비 커지는 순간 4가지](https://plainpedia.com/homesense/posts/material-change-extra-cost/)
+- [인테리어 조명 계획, 밝기보다 먼저 볼 기준 3가지](https://plainpedia.com/homesense/posts/lighting-plan-key-criteria/)
+- [인테리어 자재 직접 구매, 사급·관급 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/owner-supplied-material-criteria/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

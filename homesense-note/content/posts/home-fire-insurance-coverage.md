@@ -4,7 +4,7 @@ slug: "home-fire-insurance-coverage"
 description: "주택 화재보험이 돈 낭비인지 고민된다면, 내 집보다 이웃으로 번진 불의 배상책임부터 봐야 합니다. 실화책임법과 실제 판례, 꼭 확인할 핵심 보장과 자가·전세별 가입 판단 기준을 정리했습니다."
 summary: "화재보험의 실제 가치는 내 집 피해보다 이웃에게 번진 불의 배상 책임에 있습니다. 2009년 개정된 실화책임법상 경미한 실수로 낸 불도 이웃 피해를 배상해야 하므로, 자가·전세 모두 배상책임 보장을 기준으로 가입을 판단하는 편이 안전합니다."
 date: 2026-11-27T01:33:52+09:00
-lastmod: 2026-11-05
+lastmod: 2026-11-27
 draft: false
 categories: ["기타"]
 tags: ["계약·분쟁", "비용·견적"]
@@ -155,6 +155,17 @@ disclaimer_type: "financial_info"
 **Q. 화재보험에서 꼭 챙겨야 할 특약은 무엇인가요?**
 
 자기 건물·가재도구 손해 보장 외에 이웃 재산을 물어주는 대물배상, 이웃의 부상·사망을 보장하는 대인(신체손해)배상, 전세라면 임차인배상책임 특약을 함께 확인하는 것이 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집 유지비·관리·안전, 오래 살수록 갈리는 기준 10가지](https://plainpedia.com/homesense/posts/home-upkeep-cost-standards/)
+- [난방비, 설정 온도 1도로 갈리는 절감법 5가지](https://plainpedia.com/homesense/posts/heating-cost-cut-one-degree/)
+- [트렌드 따라야 세련될까? 유행과 본질 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/interior-trend-vs-timeless/)
+- [새집증후군, 환기 3일이면 진짜 없어질까? 베이크아웃 실제 효과](https://plainpedia.com/homesense/posts/sick-house-syndrome-bakeout/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

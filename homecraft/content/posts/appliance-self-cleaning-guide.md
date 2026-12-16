@@ -4,7 +4,7 @@ slug: "appliance-self-cleaning-guide"
 description: "에어컨 냉각핀 깊은 곳과 세탁조 내벽은 업체 영역이지만, 필터·고무패킹·내벽 곰팡이는 대부분 직접 관리할 수 있습니다. 4대 가전을 셀프 구간과 업체 구간으로 나누는 기준과 과탄산소다·베이킹소다 사용 원리를 근거와 함께 정리한 입문 안내입니다."
 summary: "가전 청소는 전문 업체만 하는 일이 아니라 부위를 나누면 대부분 직접 끝낼 수 있습니다. 표면·필터·패킹은 셀프, 내부 분해가 필요한 냉각핀 안쪽과 세탁조만 업체에 맡기는 것이 비용을 줄이는 기준입니다."
 date: 2026-07-27T10:40:52+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-27
 draft: false
 categories: ["청소 노하우"]
 tags: ["살림도구", "기초살림"]
@@ -199,6 +199,17 @@ disclaimer_type: "none"
 
 **그럼 업체 청소는 아예 필요 없나요?**
 그렇지는 않습니다. 에어컨 송풍팬과 냉각핀 깊은 곳, 세탁조 바깥면처럼 분해해야 닿는 부위는 2~3년에 한 번 전문 분해청소가 필요합니다. 셀프 관리는 그 주기를 늘려 총비용을 줄이는 역할입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [에어컨 필터 셀프 청소, 모델별 분리법과 건조 실수 3가지](https://plainpedia.com/homecraft/posts/aircon-filter-diy-drying-mistakes/)
+- [에어컨 청소 셀프 vs 업체, 7만원 차이가 합리적인 조건 3가지](https://plainpedia.com/homecraft/posts/aircon-cleaning-diy-vs-pro/)
+- [로봇청소기 vs 무선청소기, 반려동물 가정에서 답이 달라지는 이유](https://plainpedia.com/homecraft/posts/robot-vs-cordless-pet-hair/)
+- [레인지후드 기름때, 필터까지 녹이는 순서 3단계](https://plainpedia.com/homecraft/posts/range-hood-grease-filter-cleaning/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

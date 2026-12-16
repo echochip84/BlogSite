@@ -4,7 +4,7 @@ slug: "defect-repair-deposit-claim"
 description: "하자보수 보증금 반환을 받으려면 순서가 중요합니다. 서면 청구부터 보증서 발급기관 지급 청구까지 3단계 절차와, 반환과 지급 청구의 결정적 차이를 공식 기준으로 정리했습니다."
 summary: "하자보수 보증금은 서면 하자보수 청구, 사업주체 미이행 확인, 보증서 발급기관 지급 청구의 3단계로 회수합니다. 입주민이 받는 것은 반환이 아니라 지급 청구라는 점부터 구분해야 절차가 꼬이지 않습니다."
 date: 2026-07-21T08:33:28+09:00
-lastmod: 2026-07-18
+lastmod: 2026-07-21
 draft: false
 categories: ["하자 대응"]
 tags: ["정부지원", "하자보수"]
@@ -167,6 +167,17 @@ disclaimer_type: "legal_info"
 **10년이 지나면 보증금은 전부 반환되나요?**
 
 사용검사일부터 2년·3년·5년·10년 경과 시점에 각각 100분의 15·40·25·20이 순차 반환되지만, 이미 하자보수에 사용한 보증금은 반환 계산에는 포함되되 실제로 돌려주지는 않습니다. 하자가 많았던 단지는 반환액이 크게 줄 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [하자보수 지연될 때, 지체상금 청구하는 절차 3단계](https://plainpedia.com/homesense/posts/defect-repair-delay-claim/)
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [하자보수 책임 기간, 공정마다 다른 이유 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-by-trade/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

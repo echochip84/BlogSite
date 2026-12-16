@@ -4,7 +4,7 @@ slug: "detergent-ph-cleaning-guide"
 description: "세제 종류가 헷갈린다면 pH 하나만 잡으면 됩니다. 오염 성질과 세제 pH 궁합이 세정력을 결정하는 원리, 산성·중성·알칼리 세제의 용도와 선택 기준을 계면활성제 구조부터 실전 매칭까지 정리했습니다."
 summary: "세정력은 세제 가격이 아니라 오염 성질과 세제 pH의 궁합이 결정합니다. 산성 오염엔 알칼리 세제, 알칼리성 오염엔 산성 세제로 맞추는 원리 하나면 종류별 용도가 정리됩니다."
 date: 2026-07-26T09:47:35+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-26
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림", "세탁관리"]
@@ -207,6 +207,17 @@ pH를 이해하면 세정력만 좋아지는 게 아니라 안전도 지킬 수 
 
 **세제 뒷면의 액성 표시는 어디서 확인하나요?**
 제품 뒷면 표시사항의 '액성' 또는 '성상' 항목에 산성·중성·약알칼리성 등으로 표기돼 있습니다. 식품용 기구·용기 세척제(주방세제)는 위생용품의 기준 및 규격에 따라 pH 6.0~10.5 범위로 관리되며, 이 표시만 확인해도 그 세제가 어떤 오염에 맞는지 대략 판단할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [베이킹소다·구연산·과탄산소다, 섞으면 안 되는 조합과 이유](https://plainpedia.com/homecraft/posts/natural-cleaner-mixing/)
+- [면·합성·울·린넨, 소재별 세탁 온도와 세제가 다른 이유](https://plainpedia.com/homecraft/posts/fabric-care-wash-temperature/)
+- [기름때는 알칼리, 물때는 산성 — 오염 종류별 세제 선택 기준 5가지](https://plainpedia.com/homecraft/posts/detergent-by-stain-type/)
+- [곰팡이 제거 후 재발하는 집, 원인은 환기가 아닐 수 있다](https://plainpedia.com/homecraft/posts/mold-recurrence-root-cause/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "silicone-lifespan-mold-signs"
 description: "욕실 실리콘 곰팡이를 락스로 닦아도 다시 번진다면 이미 침투 착색일 수 있습니다. 실리콘 수명과 노화 원리, 표면과 침투를 구분하는 점검 신호 4가지, 교체 판단 기준까지 정리했습니다."
 summary: "실리콘 곰팡이가 겉 착색을 넘어 내부까지 침투하면 어떤 세제로도 뿌리를 뽑을 수 없습니다. 락스 반응 테스트로 표면과 침투를 구분해 청소로 버틸지 교체할지 판단하는 신호 4가지를 정리합니다."
 date: 2026-11-19T03:43:30+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-19
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["곰팡이습기", "기초살림"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 **Q. 방곰팡이(바이오) 실리콘을 쓰면 교체가 필요 없나요?**
 바이오형은 항균제를 넣어 초기 곰팡이 발생을 늦출 뿐 영구적이지 않습니다. 항균 성분은 시간이 지나며 서서히 방출·소진되고, 물때와 비누막이 실리콘을 덮으면 곰팡이는 그 유기물 층에서 자랍니다. 관리 없이 방치하면 일반 실리콘과 결국 비슷한 경로를 밟습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 관리의 구조, 습기·물때·배수 3축으로 잡는 루틴 설계법](https://plainpedia.com/homecraft/posts/bathroom-care-routine-design/)
+- [욕실 실리콘 셀프 재시공, 순서에서 실패하는 원인 4가지](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-mistakes/)
+- [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
+- [욕실 타일 줄눈 변색, 곰팡이인지 때인지 구분하고 대응하는 판단 기준](https://plainpedia.com/homecraft/posts/grout-mold-or-stain/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

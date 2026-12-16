@@ -145,6 +145,17 @@ disclaimer_type: "legal_info"
 **계약할 때 정한 금액 외에 추가비용을 요구받으면 어떻게 하나요?**
 이사화물 표준약관은 계약 시 정한 비용 외 어떤 명목의 추가비용도 청구할 수 없도록 하고 있습니다. 방문 견적으로 톤수·인원을 미리 확정하고 계약서에 명시하면 분쟁을 줄일 수 있으며, 부당한 요구는 한국소비자원에 상담할 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [붙박이장 vs 시스템장, 전월세엔 뭐가 맞을까](https://plainpedia.com/tidylab/posts/builtin-vs-system-wardrobe-rental/)
+- [수납 리모델링 전 점검 체크리스트 8가지](https://plainpedia.com/tidylab/posts/storage-remodel-prep-checklist/)
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 확인일
 
 아래 자료는 본문의 제도·비용·기준 수치를 확인한 출처입니다. 최종 확인일은 2026-07-21입니다.

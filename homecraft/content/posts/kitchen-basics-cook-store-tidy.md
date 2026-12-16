@@ -4,7 +4,7 @@ slug: "kitchen-basics-cook-store-tidy"
 description: "자취나 결혼으로 주방을 처음 맡았다면, 주방 살림 기본기는 조리·보관·정리 세 축으로 나눠 잡는 것이 가장 빠릅니다. 불 조절 3단계와 냉장 보관 온도, 교차오염 차단까지 초보가 먼저 익힐 7가지를 공식 기준과 실제 비용 계산으로 정리했습니다."
 summary: "주방 살림은 요리 실력이 아니라 조리·보관·정리 세 축의 시스템으로 굴러갑니다. 불 조절 3단계, 냉장 5도·냉동 영하 18도 보관, 도마·행주 위생까지 초보가 먼저 잡을 기본기 7가지를 공식 기준과 함께 짚습니다."
 date: 2026-08-17T13:49:15+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-17
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -191,6 +191,17 @@ disclaimer_type: "none"
 **자취 주방을 처음 차리는데 도구를 한 번에 다 사야 하나요?**
 
 그럴 필요는 없습니다. 칼 한 자루, 도마, 냄비 하나, 코팅 프라이팬 하나, 뒤집개·국자 정도의 최소 세트로 시작해 실제 조리 빈도를 확인한 뒤 단계적으로 늘리는 편이 낭비가 적습니다. 자주 쓰는 도구부터 좋은 것으로 바꾸는 순서가 초보에게 가장 경제적입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [요리 직후 5분 정리, 기름 튐·국물 자국이 굳기 전에 잡는 순서](https://plainpedia.com/homecraft/posts/post-cooking-cleanup-order/)
+- [식용유 산패 확인법 3가지, 냄새·거품·색으로 교체 시점 판단](https://plainpedia.com/homecraft/posts/cooking-oil-rancidity-check/)
+- [잎채소가 이틀 만에 시드는 집, 키친타월·밀폐·온도 3가지 점검](https://plainpedia.com/homecraft/posts/leafy-greens-keep-fresh/)
+- [식기세척기 vs 손설거지, 물·전기·시간 비용에서 답이 갈리는 조건](https://plainpedia.com/homecraft/posts/dishwasher-vs-handwash-cost/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

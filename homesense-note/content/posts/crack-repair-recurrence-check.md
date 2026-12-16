@@ -4,7 +4,7 @@ slug: "crack-repair-recurrence-check"
 description: "균열을 보수했는데 다시 갈라졌다면 보수가 실패한 것이 아니라 활동성·근본원인·공법 세 가지를 확인하지 않은 경우가 대부분입니다. 국토교통부 하자판정기준과 콘크리트 공학 자료로 재발 균열을 진단하는 기준 3가지를 정리했습니다."
 summary: "균열이 재발했다면 균열이 아직 진행 중인지, 누수·침하 같은 원인이 남았는지, 폭과 깊이에 맞는 공법을 썼는지 세 가지를 먼저 확인해야 합니다. 이 중 하나라도 놓치면 어떤 재료로 다시 메워도 같은 자리가 또 갈라집니다."
 date: 2026-07-20T14:54:31+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-20
 draft: false
 categories: ["하자 대응"]
 tags: ["하자보수"]
@@ -139,6 +139,17 @@ disclaimer_type: "none"
 
 **보수 후 재발한 균열도 하자보수를 청구할 수 있나요?**
 하자담보책임기간이 남아 있고 시공 원인이 확인되면 청구 대상이 될 수 있습니다. 공동주택 기준 콘크리트 구조체는 5년, 미장·도장 마감은 2년이 기준이며, 관통균열이나 누수를 동반한 균열은 폭과 무관하게 하자로 판정될 수 있습니다. 개별 사안은 관리사무소나 하자심사분쟁조정위원회에 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [곰팡이 또 생겼다면, 재점검할 원인 3가지](https://plainpedia.com/homesense/posts/mold-recurrence-recheck-causes/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [결로 원인 3가지, 근본적으로 해결하는 법](https://plainpedia.com/homesense/posts/condensation-causes-root-solution/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

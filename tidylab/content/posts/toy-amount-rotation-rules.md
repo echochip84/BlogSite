@@ -174,6 +174,17 @@ disclaimer_type: "none"
 **Q. 안 쓰는 장난감을 중고로 팔 때 주의할 점은 무엇입니까?**
 어린이제품은 KC 안전인증이 없으면 중고 거래와 중개가 제한됩니다. 인증 표시가 없는 제품은 판매를 피하고, 봉제·플라스틱 완구는 세척·소독 후 상태를 정확히 고지하는 것이 안전합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [장난감 사기 vs 빌리기, 총량 관리엔 뭐가 나을까](https://plainpedia.com/tidylab/posts/toy-buy-vs-rent/)
+- [장난감 수납, 바구니 vs 서랍 뭐가 맞을까](https://plainpedia.com/tidylab/posts/toy-basket-vs-drawer/)
+- [안 쓰는 장난감 처분법, 도서관·기부·중고](https://plainpedia.com/tidylab/posts/toy-disposal-donate-reuse/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인
 
 - [The influence of the number of toys in the environment on toddlers' play](https://www.sciencedirect.com/science/article/abs/pii/S0163638317301613) — Infant Behavior and Development (Dauch et al., 2018)

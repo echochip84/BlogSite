@@ -179,3 +179,14 @@ disclaimer_type: "none"
 - [KS F 3117 창 세트 규격](https://standard.go.kr/KSCI/standardIntro/getStandardSearchView.do?ksNo=KSF3117) — 국가기술표준원
 - [창세트 에너지소비효율 등급 기준](https://eep.energy.or.kr/business_introduction/effi_summary.aspx) — 한국에너지공단
 - [공동주택 세대내 발코니 유형별 창호의 냉난방 에너지 성능 분석 연구](https://www.auric.or.kr/user/rdoc/DocRdoc.aspx?returnVal=RD_R&dn=206380) — 대한건축학회
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [무몰딩 vs 일반몰딩, 시공비 차이는 얼마나 날까?](https://plainpedia.com/homesense/posts/frameless-molding-cost-compare/)
+- [강마루 vs 강화마루, 반려동물 있는 집이면 답이 바뀐다](https://plainpedia.com/homesense/posts/gangmaru-vs-ganghwamaru-pet-home/)
+- [실크벽지 vs 합지벽지, 가격 2배 차이 나는 이유](https://plainpedia.com/homesense/posts/silk-vs-hanji-wallpaper-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

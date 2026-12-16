@@ -4,7 +4,7 @@ slug: "lego-block-piece-storage"
 description: "블록 레고 수납만 하면 왜 늘 조각이 사라질까요. 깊은 통 대신 납작 트레이와 놀이매트 겸용 주머니로 되돌리기 동선을 줄이고, 세트별·색깔별·모양별 분류 기준을 우리 집 나이와 목적에 맞게 고르는 법을 비용과 안전 기준까지 정리했습니다."
 summary: "블록·레고 조각을 안 잃는 핵심은 통을 키우는 것이 아니라 납작하게 펼쳐 한눈에 보이게 하고 놀이매트가 곧 수납 주머니가 되게 만드는 것입니다. 분류는 세트별·색깔별·모양별 중 아이 나이와 목적에 맞춰 하나만 골라야 아이 스스로 되돌리기가 쉬워집니다."
 date: 2026-07-20T10:08:36+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-20
 draft: false
 categories: ["아이방 정리법"]
 tags: ["아이방정리"]
@@ -160,6 +160,17 @@ disclaimer_type: "none"
 **Q. 조각을 잃어버려 세트가 안 맞으면 새로 사야 하나요**?
 
 세트를 통째로 다시 살 필요는 없습니다. 레고 공식 부품 교체 서비스나 낱개 부품 판매처에서 빠진 조각만 따로 구할 수 있습니다. 다만 배송비와 시간이 드므로, 애초에 분실을 줄이는 수납이 비용상 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [아이 눈높이 수납이란? 스스로 치우는 첫 조건](https://plainpedia.com/tidylab/posts/kids-eye-level-storage/)
+- [오픈 수납 원리, 뚜껑 없애야 아이가 치운다](https://plainpedia.com/tidylab/posts/kids-open-storage-no-lid/)
+- [인형·피규어 넘치는 방, 선별과 전시 수납](https://plainpedia.com/tidylab/posts/doll-figure-display-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

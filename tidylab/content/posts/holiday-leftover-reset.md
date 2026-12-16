@@ -4,7 +4,7 @@ slug: "holiday-leftover-reset"
 description: "명절 후 남은 음식과 선물이 처치 곤란이라면, 72시간 분류 기준과 선물 4갈래 판단법으로 해결합니다. 식약처 보관 기준과 실제 비용 계산까지 사례로 짚어 드립니다."
 summary: "남은 음식은 72시간 안에 '버틸 것과 못 버틸 것'을 갈라 소분하고, 선물은 받은 주에 교환·기부·중고·보관 네 갈래로 분류합니다. 30대 부부의 명절 후 2주를 시간순으로 따라가며 각 결정의 수치와 선택지를 보여 드립니다."
 date: 2026-11-30T05:55:54+09:00
-lastmod: 2026-11-03
+lastmod: 2026-11-30
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "주방정리"]
@@ -134,6 +134,17 @@ disclaimer_type: "none"
 
 **안 쓰는 선물은 어떻게 처분하는 게 가장 이득인가요?**
 회수액만 보면 상품권 교환이 가장 크고, 중고 판매는 보통 정가의 절반 안팎입니다. 유통기한이 임박했거나 1인 가구라 소비가 어렵다면 전국푸드뱅크 기부로 세제 혜택을 받는 선택지도 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- [김장·제철식품 몰릴 때 냉장고 자리 만드는 법](https://plainpedia.com/tidylab/posts/kimjang-fridge-space-reset/)
+- [현관 우산·우비, 장마철 안 젖고 안 쓰러지게 두는 법](https://plainpedia.com/tidylab/posts/wet-umbrella-entrance-care/)
+- [환절기 먼지 알레르기, 침구·필터부터 잡는 정리 순서](https://plainpedia.com/tidylab/posts/seasonal-dust-allergy-cleaning-order/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

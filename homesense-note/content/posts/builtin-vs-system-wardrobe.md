@@ -4,7 +4,7 @@ slug: "builtin-vs-system-wardrobe"
 description: "붙박이장 시스템옷장 비교의 핵심은 제품 이름이 아니라 천장 활용과 외벽 결로입니다. 자가·전월세, 거주기간, 벽 위치로 갈리는 선택 기준과 3평 방 비용 계산을 정리했습니다."
 summary: "수납 효율은 제품 종류가 아니라 천장까지 짜 넣었는지와 외벽 결로를 피했는지에서 갈립니다. 자가·장기·내벽이면 붙박이장, 전월세·단기·외벽이면 시스템옷장이 유리한 경우가 많습니다."
 date: 2026-07-13T09:03:00+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-13
 draft: false
 categories: ["제품 추천"]
 tags: ["공간인테리어"]
@@ -159,6 +159,17 @@ disclaimer_type: "none"
 
 **Q. 시스템옷장은 조립식이라 금방 흔들리지 않나요?**
 천장과 바닥 사이를 압력봉으로 지지하거나 벽면에 최소한으로 고정하는 방식이라, 규격에 맞게 설치하면 일상 사용에서 흔들림은 거의 없습니다. 다만 봉 하중 한계가 있어 무거운 겨울옷을 한쪽에 몰아 걸면 처질 수 있어 하중 분산이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- [대리석 vs 인조대리석, 주방 상판 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/marble-vs-engineered-stone-kitchen-countertop/)
+- [인덕션 vs 가스레인지, 주방 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/induction-gas-range-choice/)
+- [오래된 가구, 필름 vs 도장 리폼 갈리는 기준](https://plainpedia.com/homesense/posts/furniture-film-vs-paint/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

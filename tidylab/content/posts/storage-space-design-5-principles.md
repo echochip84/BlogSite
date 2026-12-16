@@ -264,3 +264,15 @@ Q. 수납 용량의 70~80%만 채우라는데, 나머지는 낭비 아닌가요?
 - [1인당 생활계폐기물 발생량](https://www.index.go.kr/unify/idx-info.do?idxCd=5097) — 환경부 국가지표체계
 
 최종 확인일: 이 글 최종 확인일 기준
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [벽면 수납 늘리기, 못 안 박고 공간 만들기](https://plainpedia.com/tidylab/posts/no-drill-wall-storage-guide/)
+- [붙박이장 vs 시스템장, 전월세엔 뭐가 맞을까](https://plainpedia.com/tidylab/posts/builtin-vs-system-wardrobe-rental/)
+- [기성 수납장 vs 맞춤 제작, 비용·공간 비교](https://plainpedia.com/tidylab/posts/ready-made-vs-custom-storage-cost/)
+- [침대 밑 데드스페이스, 습기 없이 쓰는 법](https://plainpedia.com/tidylab/posts/under-bed-storage-moisture/)
+- [현관이 좁은 집, 신발·우산 수납 늘리는 법](https://plainpedia.com/tidylab/posts/small-entryway-shoe-storage/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

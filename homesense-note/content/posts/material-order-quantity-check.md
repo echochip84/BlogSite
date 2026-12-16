@@ -4,7 +4,7 @@ slug: "material-order-quantity-check"
 description: "자재 발주 체크리스트의 핵심은 도면 면적이 아니라 로스율을 더한 실발주량입니다. 타일·벽지·바닥재·페인트의 로스율과 규격 착각, 색상 로트, 납기까지 발주 전 확인할 4가지를 계산 예시로 정리했습니다."
 summary: "자재는 도면 면적(정미량)이 아니라 로스율을 더한 실발주량으로 시켜야 부족하지 않습니다. 규격·로스율·색상 로트·납기 4가지를 발주 전에 확인하면 재주문 손해를 막을 수 있습니다."
 date: 2026-07-21T09:08:28+09:00
-lastmod: 2026-07-12
+lastmod: 2026-07-21
 draft: false
 categories: ["입문 교실"]
 tags: ["시공업체", "자재선택", "인테리어기초"]
@@ -144,6 +144,17 @@ disclaimer_type: "none"
 
 **Q. 남은 자재는 반품이 되나요?**
 미개봉 정품 박스는 반품되는 경우가 많지만, 사이즈 재단품·주문 제작품·수입 특판은 반품 불가인 경우가 흔합니다. 발주 전에 반품 조건과 개봉 여부 기준을 판매처에 반드시 확인해 두어야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [원목가구 vs MDF가구, 10년 쓰면 갈리는 차이](https://plainpedia.com/homesense/posts/solid-wood-vs-mdf-furniture/)
+- [인테리어 공사 중 자재 변경, 추가비 커지는 순간 4가지](https://plainpedia.com/homesense/posts/material-change-extra-cost/)
+- [인테리어 일정 계획, 공정 겹쳐 늘어지는 실수 4가지 점검](https://plainpedia.com/homesense/posts/renovation-schedule-overlap-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

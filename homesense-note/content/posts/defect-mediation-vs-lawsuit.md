@@ -4,7 +4,7 @@ slug: "defect-mediation-vs-lawsuit"
 description: "업체가 하자보수를 거부했을 때 공적 조정과 민사 소송 중 무엇이 유리한지, 실제 입주자 사례로 신청 수수료 1만 원과 감정비 수백만 원, 60일과 2년의 차이를 비교해 판단 기준을 정리했습니다."
 summary: "하자 다툼은 무조건 소송이 이기는 게임이 아닙니다. 34평 입주자의 실제 결정 과정을 따라가며 조정과 소송의 시간·비용·집행력을 축별로 비교합니다."
 date: 2026-08-10T19:38:53+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-10
 draft: false
 categories: ["하자 대응"]
 tags: ["계약·분쟁", "하자보수"]
@@ -142,6 +142,17 @@ A씨의 사례를 자신의 상황에 대입할 수 있도록, 두 절차 사이
 신청 대상은 아파트, 다세대·연립주택 등 공동주택에 한정됩니다. 오피스텔과 상가는 대상에서 제외되므로 이 경우에는 민사 절차를 검토해야 합니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [누수부터 균열까지, 하자 책임 갈리는 기준 4가지](https://plainpedia.com/homesense/posts/defect-liability-four-criteria/)
+- [하자보수 지연될 때, 지체상금 청구하는 절차 3단계](https://plainpedia.com/homesense/posts/defect-repair-delay-claim/)
+- [건물 하자 vs 시공 하자, 구분하는 기준 3가지](https://plainpedia.com/homesense/posts/defect-type-check-criteria/)
+- [입주 사전점검, 대행 맡길까 셀프로 할까 기준 3가지](https://plainpedia.com/homesense/posts/move-in-inspection-agency-vs-self/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

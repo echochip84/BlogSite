@@ -182,6 +182,17 @@ LED는 저전압 구동이라 고전압을 만드는 형광등 안정기와 맞�
 
 아래 금액은 공식 평균이 아니라 2026년 7월 기준 숨고·미소 등에서 확인한 전등 교체 시세와 온라인 등기구 판매가를 정리한 값입니다. 업체는 기본 출장비가 대략 2만~2만5천 원부터 시작하고 전기수리 출장비로 10만 원을 청구한 사례도 있으며, 등 개수·천장 구조·배선 변경 여부로 가산됩니다. 셀프 자재는 LED 방등 등기구가 온라인 2만~5만 원대, 거실 평판·시스템등이 3만~8만 원대입니다. 등 하나만 놓고 보면 셀프와 업체의 격차가 크지 않을 수 있으므로, 무리해서 아끼기보다 여러 개를 한 번에 바꿀 때나 안전 절차를 지킬 자신이 있을 때 셀프의 실익이 큽니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [전등 교체, 전기기사 꼭 불러야 할까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/light-fixture-replace-diy/)
+- [콘센트 교체, 전기기사 안 불러도 될까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/outlet-switch-self-replacement/)
+- [수전 물이 안 잠긴다면, 카트리지 셀프 교체 5단계](https://plainpedia.com/homesense/posts/faucet-cartridge-replacement/)
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인
 
 - [전기공사업법 시행령 제5조(경미한 전기공사)](https://www.law.go.kr/) — 국가법령정보센터

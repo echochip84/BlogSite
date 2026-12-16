@@ -4,7 +4,7 @@ slug: "self-vs-pro-repair-cost"
 description: "셀프 수리가 항상 싸다는 통념을 공구비·최소 자재비·재시공 위험까지 넣어 다시 계산했습니다. 소규모 작업에서 업체가 오히려 저렴해지는 손익분기 구간과 셀프 유불리 작업 분류 기준을 정리합니다."
 summary: "셀프 수리는 공구비와 최소 자재비가 고정비로 걸려 1회성 소규모 작업에서는 업체가 더 쌀 수 있습니다. 비용이 역전되는 3가지 경우와 손익분기 계산법을 제시합니다."
 date: 2026-12-05T03:52:01+09:00
-lastmod: 2026-11-13
+lastmod: 2026-12-05
 draft: false
 categories: ["셀프 수리"]
 tags: ["비용·견적", "셀프수리", "시공업체"]
@@ -155,3 +155,14 @@ disclaimer_type: "legal_info"
 - [전기공사업법 시행령 제5조(경미한 전기공사)](https://www.law.go.kr) — 국가법령정보센터
 - [누수 보수 비용 가이드 — 원인·부위별 단가](https://ohou.se/advices/12567) — 오늘의집
 - [LED등 교체 셀프 vs 업체 비용 비교](https://glasswallet.com/calculate/led-lighting-cost/self-vs-pro-install/) — 글래스월렛
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- [셀프로 하면 무조건 쌀까? 실패 시 재시공 비용 정리](https://plainpedia.com/homesense/posts/self-repair-failure-cost/)
+- [콘센트 교체, 전기기사 안 불러도 될까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/outlet-switch-self-replacement/)
+- [전등 교체, 전기기사 꼭 불러야 할까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/light-fixture-replace-diy/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

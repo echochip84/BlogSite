@@ -4,7 +4,7 @@ slug: "clothes-rack-vs-drawer"
 description: "원룸 옷 수납에서 행거 서랍장 비교가 늘 어려운 이유는 옷 종류를 먼저 세지 않기 때문입니다. 걸 옷과 접을 옷의 비율, 방 습도, 예산 배분까지 실제 수치로 따져 어디에 돈을 써야 하는지 판단 기준을 정리했습니다."
 summary: "원룸 옷 수납의 정답은 행거냐 서랍장이냐가 아니라 옷 구성에 맞춘 조합입니다. 걸 옷과 접을 옷의 비율을 먼저 세면 두 가구에 예산을 어떻게 나눌지가 정해집니다."
 date: 2026-07-21T08:50:46+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-21
 draft: false
 categories: ["옷장 정리실"]
 tags: ["옷장정리", "정리기초"]
@@ -148,6 +148,17 @@ disclaimer_type: "none"
 
 **행거와 서랍장을 같이 사면 옷장 하나보다 비싸지 않나요?**
 대개 더 쌉니다. 보조 행거봉 1만~2만 원대와 3단 서랍장을 조합해도 10만 원 안팎이면 구성이 가능해, 폭 넓은 기성 옷장이나 붙박이장보다 초기 비용이 낮습니다. 이사할 때 분해·이동이 쉬운 것도 원룸 생활에서는 실질적인 이득입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [스탠드 행거 vs 붙박이 옷장, 전셋집이면 선택은](https://plainpedia.com/tidylab/posts/hanger-vs-built-in-closet/)
+- [압축팩 vs 수납상자, 계절옷 보관 비교](https://plainpedia.com/tidylab/posts/seasonal-clothes-storage-compare/)
+- [옷 압축팩 vs 부직포 커버, 패딩엔 답이 갈린다](https://plainpedia.com/tidylab/posts/compression-bag-vs-cover/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

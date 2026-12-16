@@ -4,7 +4,7 @@ slug: "bidet-integrated-vs-separate"
 description: "일체형 비데와 분리형 비데는 위생과 디자인, 교체 비용, 설치 난이도에서 크게 갈립니다. 욕실 크기와 콘센트 유무, 수압 조건까지 함께 따져 우리 집에 맞는 비데를 고르는 판단 기준과 종류별 실제 비용을 계산 예시로 정리했습니다. 설치 전 반드시 확인할 변기 규격도 담았습니다."
 summary: "좁은 욕실이나 콘센트가 없는 집은 분리형이 현실적이고, 넓은 욕실에서 위생과 디자인을 우선한다면 일체형이 어울립니다. 선택은 취향이 아니라 변기 규격과 콘센트, 수압이라는 세 조건이 먼저 정합니다."
 date: 2026-11-08T16:40:29+09:00
-lastmod: 2026-08-21
+lastmod: 2026-11-08
 draft: false
 categories: ["제품 추천"]
 tags: ["가전제품", "비용·견적"]
@@ -147,6 +147,17 @@ disclaimer_type: "none"
 **Q. 수압이 약한 오래된 집도 비데를 달 수 있나요?**
 
 가능합니다. 급수 수압이 0.5kgf/㎠ 미만으로 낮다면 가압 펌프가 내장된 비데를 고르면 분사 세기를 보완할 수 있습니다. 다만 저수압 환경에서는 저장식보다 직수식이 온수 안정성에서 유리한 경우가 있으므로, 제품 사양의 최소 사용 수압 표기를 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [LED 조명 vs 일반 조명, 전기료 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/led-vs-regular-lighting-cost/)
+- [히든도어 vs 일반도어, 비용 차이로 갈리는 선택](https://plainpedia.com/homesense/posts/hidden-door-cost-compare/)
+- [시스템 에어컨 vs 벽걸이, 인테리어에서 갈리는 기준](https://plainpedia.com/homesense/posts/system-vs-wall-aircon-interior/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

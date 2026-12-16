@@ -177,6 +177,17 @@ MDF를 굳이 만드는 데는 분명한 이유가 있습니다. 원목은 옹�
 
 하중을 오래 받는 가구일수록 원목이 유리합니다. MDF는 같은 두께의 원목보다 잘 휘어서, 무거운 책을 채운 긴 선반은 몇 년 뒤 가운데가 처지기 쉽습니다. 짧은 폭 선반이나 가벼운 물건 수납이라면 MDF로도 충분합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [세라믹타일 vs 포세린타일, 흡수율로 갈리는 차이](https://plainpedia.com/homesense/posts/ceramic-vs-porcelain-tile-absorption/)
+- [강마루 vs 강화마루, 반려동물 있는 집이면 답이 바뀐다](https://plainpedia.com/homesense/posts/gangmaru-vs-ganghwamaru-pet-home/)
+- [실크벽지 vs 합지벽지, 가격 2배 차이 나는 이유](https://plainpedia.com/homesense/posts/silk-vs-hanji-wallpaper-cost/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [목재제품의 규격과 품질기준(국립산림과학원 고시 제2025-3호)](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000219510) — 국가법령정보센터

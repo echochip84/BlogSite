@@ -4,7 +4,7 @@ slug: "faucet-cartridge-replacement"
 description: "수전에서 물이 똑똑 떨어지거나 레버가 헐거워졌다면 수전 교체가 아니라 카트리지 교체가 먼저입니다. 급수 차단부터 규격 확인, 셀프 교체 5단계와 비용 비교까지 집에서 바로 따라 할 수 있게 정리했습니다."
 summary: "수전 누수의 상당수는 내부 카트리지 마모가 원인이라 부품만 바꾸면 해결됩니다. 급수 차단, 분해, 규격 확인, 교체, 누수 점검 순서와 셀프·업체 비용 차이를 정리했습니다."
 date: 2026-12-16T03:26:45+09:00
-lastmod: 2026-11-30
+lastmod: 2026-12-16
 draft: false
 categories: ["셀프 수리"]
 tags: ["셀프수리"]
@@ -146,6 +146,17 @@ disclaimer_type: "none"
 
 **Q. 셀프 교체 후에도 물이 계속 새면 무엇을 확인해야 하나요?**
 카트리지 방향이 틀렸거나 하단 고무 오링이 눌리지 않고 끼었을 가능성이 큽니다. 고정 너트를 다시 풀어 돌기 위치를 맞추고 오링을 바르게 안착시킵니다. 규격이 미세하게 달라 헐겁다면 부품을 다시 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [유튜브만 보면 다 될까? 셀프 인테리어 가능한 범위 3가지](https://plainpedia.com/homesense/posts/diy-interior-scope-limits/)
+- [콘센트 교체, 전기기사 안 불러도 될까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/outlet-switch-self-replacement/)
+- [전등 교체, 전기기사 꼭 불러야 할까? 셀프 가능 조건 3가지](https://plainpedia.com/homesense/posts/light-fixture-replace-diy/)
+- [셀프 조명 교체 전, 안전 체크 4가지](https://plainpedia.com/homesense/posts/light-replacement-safety-check/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

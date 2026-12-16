@@ -4,7 +4,7 @@ slug: "cleaning-routine-by-frequency"
 description: "청소 주기를 빈도가 아니라 지연 비용으로 나누면 답이 명확해집니다. 미루면 제거비가 배로 뛰는 5가지 항목과 매일·주간·월간 배치 기준, 1~2인 가구 연간 비용까지 정리했습니다."
 summary: "청소 주기는 얼마나 자주가 아니라 지금 안 닦으면 나중에 몇 배 힘든가로 정해야 합니다. 미루면 제거비가 급증하는 5가지 항목만 주기에 고정하면 나머지는 몰아서 해도 됩니다."
 date: 2026-11-09T16:38:43+09:00
-lastmod: 2026-07-17
+lastmod: 2026-11-09
 draft: false
 categories: ["살림의 기초"]
 tags: ["청소루틴", "기초살림"]
@@ -152,6 +152,17 @@ disclaimer_type: "none"
 **곰팡이는 락스로 지우면 되는데 왜 미리 막아야 하나요?**
 
 락스는 표면에 드러난 균사와 색소만 지웁니다. 다공질 소재(실리콘 줄눈·석고보드) 속으로 뿌리내린 균사와 포자는 남아 재발하고, 심하면 실리콘을 뜯어 재시공해야 합니다. 그래서 지운 뒤 관리하는 것보다, 매일 환기와 물기 제거로 애초에 습도를 낮춰 생기지 않게 막는 쪽이 훨씬 쌉니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- [도마·행주·수세미, 주방 3대 세균원의 관리 주기와 교체 신호](https://plainpedia.com/homecraft/posts/kitchen-tool-replacement-cycle/)
+- [첫 살림 시작 전 갖춰야 할 청소도구 9가지 체크리스트](https://plainpedia.com/homecraft/posts/starter-cleaning-toolkit-checklist/)
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -161,3 +161,14 @@ C씨는 입주 시점에 찍어둔 사진을 근거로, 시트지와 타일 스�
 - 대법원 2017다268142 판결 — 대법원 종합법률정보
 - 임대차 원상복구 의무의 범위 — 국가법령정보센터
 - 전월세 원상복구 분쟁 상담 사례 — 한국소비자원
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [대리석 vs 인조대리석, 주방 상판 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/marble-vs-engineered-stone-kitchen-countertop/)
+- [인테리어 A/S 기간, 계약 전 확인할 보증 범위 3가지](https://plainpedia.com/homesense/posts/interior-as-warranty-basics/)
+- [인테리어 전 집 상태 점검, 공사 범위 갈리는 6가지](https://plainpedia.com/homesense/posts/pre-remodel-home-inspection/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

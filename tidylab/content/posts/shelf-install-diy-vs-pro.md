@@ -4,7 +4,7 @@ slug: "shelf-install-diy-vs-pro"
 description: "선반·붙박이 수납을 셀프로 할지 업체에 맡길지, 벽 종류와 하중, 하자보상 기준으로 나눠 판단하는 방법을 실제 시공 비용과 공정위 기준으로 정리했습니다."
 summary: "셀프와 업체를 가르는 진짜 기준은 손재주가 아니라 벽 종류와 올릴 하중, 그리고 하자 책임의 소재입니다. 셀프로 아낀 인건비가 하자 발생 시 자기부담으로 되돌아오는 구조를 비용에 환산해 판단선을 제시합니다."
 date: 2026-11-22T01:22:32+09:00
-lastmod: 2026-08-11
+lastmod: 2026-11-22
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["공간활용"]
@@ -147,6 +147,17 @@ disclaimer_type: "legal_info"
 
 **Q. 무타공 선반이면 벽 손상 걱정 없이 셀프해도 되나요?**
 벽 손상 위험은 크게 줄지만 하중 한계는 오히려 더 보수적으로 봐야 합니다. 무타공 방식은 접착·압착·돌출 봉의 마찰력에 의존하므로 표시된 허용 하중을 넘기면 어느 순간 한꺼번에 떨어질 수 있습니다. 가벼운 소품 위주라면 적합하고, 무거운 짐은 타공 고정이나 업체 시공을 검토하는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [기성 수납장 vs 맞춤 제작, 비용·공간 비교](https://plainpedia.com/tidylab/posts/ready-made-vs-custom-storage-cost/)
+- [붙박이장 vs 시스템장, 전월세엔 뭐가 맞을까](https://plainpedia.com/tidylab/posts/builtin-vs-system-wardrobe-rental/)
+- [붙박이장 시공 후 하자 점검, 보수 받는 6가지](https://plainpedia.com/tidylab/posts/built-in-wardrobe-defect-check/)
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

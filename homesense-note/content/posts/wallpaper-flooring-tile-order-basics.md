@@ -138,3 +138,14 @@ disclaimer_type: "none"
 - 타일 시공 방법 (타일학개론) — 비트즈
 - 공동주택하자의 조사·보수비용 산정 및 하자판정기준 — 국토교통부
 - 방수공사의 하자분석 및 저감방안에 관한 연구 — 한국과학기술정보연구원(KISTI) ScienceON
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- [인테리어 디자인 vs 시공, 업체 역할 갈리는 기준](https://plainpedia.com/homesense/posts/design-vs-construction-roles-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

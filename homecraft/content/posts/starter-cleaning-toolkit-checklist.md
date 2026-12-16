@@ -4,7 +4,7 @@ slug: "starter-cleaning-toolkit-checklist"
 description: "첫 살림 청소도구 체크리스트를 예산 2만원대로 완성하는 법을 정리합니다. 꼭 필요한 9가지 도구와 오염 5종을 세제 3종으로 커버하는 구매 기준, 실제 가격표까지 한 번에 확인하세요."
 summary: "첫 살림 청소도구는 밀대·극세사 걸레 등 9가지면 2만원대로 충분합니다. 세제는 pH 원리에 따라 산성·중성·산소계 3종만 있으면 생활 오염 대부분을 감당합니다."
 date: 2026-12-02T01:12:10+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-02
 draft: false
 categories: ["살림의 기초"]
 tags: ["기초살림"]
@@ -163,6 +163,17 @@ disclaimer_type: "none"
 **수세미와 걸레는 얼마나 자주 바꿔야 하나요?**
 
 수세미는 1~2주, 행주는 2~3주가 통상 권장 주기이며, 냄새나 변색이 생기면 즉시 교체합니다. 끓는 물에 10분 삶거나 젖은 상태로 전자레인지에 2~3분 가열해 살균하면 교체 주기를 조금 늘릴 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [살림 초보가 가장 먼저 익힐 청소·세탁·주방 기본기 7가지](https://plainpedia.com/homecraft/posts/household-basics-for-beginners/)
+- [매일·주간·월간 청소 루틴, 빠지면 나중에 배로 드는 항목 체크](https://plainpedia.com/homecraft/posts/cleaning-routine-by-frequency/)
+- [세제의 원리, pH로 이해하면 종류별 용도가 한눈에 보인다](https://plainpedia.com/homecraft/posts/detergent-ph-cleaning-guide/)
+- [베이킹소다·구연산·과탄산소다, 섞으면 안 되는 조합과 이유](https://plainpedia.com/homecraft/posts/natural-cleaner-mixing/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

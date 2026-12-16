@@ -148,6 +148,17 @@ disclaimer_type: "none"
 
 물기가 많은 곳은 도장 철제보다 스테인리스나 특수 코팅 제품이 녹에 강합니다. 스테인리스는 304 이상을 기본으로 보고, 염분이나 습기가 특히 심한 환경이라면 몰리브덴이 들어간 316 계열이 내식성이 더 좋습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [무타공 선반 vs 타공 선반, 전월세엔 뭐가](https://plainpedia.com/tidylab/posts/no-drill-vs-drill-shelf/)
+- [이케아 vs 무인양품 수납, 모듈 궁합 비교](https://plainpedia.com/tidylab/posts/ikea-muji-storage-modular/)
+- [스틸 선반 vs 원목 선반, 하중·녹·습기로 갈리는 선택](https://plainpedia.com/tidylab/posts/steel-vs-wood-shelf/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [트롤리·이동식 카트 (로스코그 규격·가격)](https://www.ikea.com/kr/ko/cat/trolleys-fu005/) — 이케아코리아

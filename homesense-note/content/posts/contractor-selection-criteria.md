@@ -4,7 +4,7 @@ slug: "contractor-selection-criteria"
 description: "시공업체를 고를 때 가장 낮은 견적을 택하면 이득처럼 보이지만, 철거·폐기물·전기 증설 같은 항목이 빠져 있으면 총비용이 오히려 커집니다. 시공업체 선정 기준을 탈락 기준과 비교 기준으로 나눠, 면허 확인부터 견적 완결성·하자보증까지 6가지로 정리했습니다."
 summary: "업체 선정의 핵심은 견적 총액이 아니라 항목이 모두 담긴 완결된 견적과 하자보증까지 포함한 실제 총비용입니다. 하나라도 어긋나면 후보에서 빼는 탈락 기준과 점수로 비교하는 기준을 나누면 판단이 훨씬 빨라집니다."
 date: 2026-07-20T12:18:48+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-20
 draft: false
 categories: ["업체 견적"]
 tags: ["인테리어기초", "비용·견적", "시공업체"]
@@ -194,6 +194,18 @@ A 업체는 최초 견적이 540만 원 낮았지만, 빠져 있던 네 항목 7
 꼭 그렇지는 않습니다. 대형·브랜드 업체는 보증 체계가 안정적이지만 본사-대리점-외주 구조라 현장 품질 편차가 생길 수 있고, 소규모 업체는 대표가 직접 대응해 처리가 빠른 대신 폐업 위험이 있습니다. 공사의 규모와 성격에 맞춰 고르는 것이 규모 자체보다 중요합니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계약금 많이 낼수록 안전할까? 적정 비율 10~30% 기준](https://plainpedia.com/homesense/posts/interior-contract-deposit-ratio/)
+- [인테리어 업체 연락 두절, 대응 순서 4단계](https://plainpedia.com/homesense/posts/contractor-disappearance-response-steps/)
+- [공사 지연돼도 어쩔 수 없을까? 위약금 청구 기준 정리](https://plainpedia.com/homesense/posts/construction-delay-penalty-claim/)
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- [시공 중간 점검, 방문 타이밍과 확인할 3가지](https://plainpedia.com/homesense/posts/renovation-midway-inspection-timing/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "cheap-flooring-odor-dent-causes"
 description: "저가 장판을 깔았다가 가구 눌림 자국과 냄새로 후회하는 실제 사례를 따라가며, 두께·가소제·펫트 시공이라는 세 가지 원인과 2.2T 교체 시 비용까지 계산해 드립니다."
 summary: "싼 장판의 냄새와 눌림은 두께 부족, 저가 PVC 가소제, 펫트식 부실 시공 세 가지에서 옵니다. 24평 전셋집 사례로 원인과 교체 비용을 짚어 봅니다."
 date: 2026-12-06T04:12:00+09:00
-lastmod: 2026-11-14
+lastmod: 2026-12-06
 draft: false
 categories: ["제품 추천"]
 tags: ["비용·견적", "자재선택"]
@@ -146,6 +146,17 @@ PVC는 원래 딱딱한 소재라, 장판처럼 유연하게 만들려면 가소
 
 **Q. 기존 펫트 장판 위에 새 장판을 덧깔아도 되나요?**
 권장하지 않습니다. 비접착으로 떠 있는 펫트 장판 위에 덧깔면 사이에 습기가 갇혀 곰팡이와 들뜸이 생기기 쉽습니다. 기존 장판을 걷어 내고 바닥 상태를 확인한 뒤 새로 시공하는 편이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [싼 수전 골랐다가 물 새는 이유 3가지](https://plainpedia.com/homesense/posts/cheap-faucet-leak-causes/)
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- [수납가구 사이즈, 잘못 재면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/furniture-size-measuring-mistakes/)
+- [자재는 저렴한 걸 써도 될까? 후회하는 사례 3가지](https://plainpedia.com/homesense/posts/cheap-material-regret-cases/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

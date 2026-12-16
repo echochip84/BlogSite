@@ -175,3 +175,14 @@ disclaimer_type: "none"
 - [대형폐기물 배출절차 안내](https://www.sdm.go.kr/civil/print/waste.do) — 서울특별시 서대문구청
 
 최종 확인일: 2026-07-09 | 대형폐기물 수수료와 신고 절차는 지자체 조례 개정에 따라 변경될 수 있으므로, 배출 전 반드시 관할 구청 홈페이지에서 최신 기준을 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [대형폐기물 수수료와 과태료, 무단투기 100만원](https://plainpedia.com/tidylab/posts/bulky-waste-fee-penalty/)
+- [계절가전 보관 기초, 다음 해 바로 쓰는 법](https://plainpedia.com/tidylab/posts/seasonal-appliance-storage-basics/)
+- [계절가전 처분 vs 보관, 오래된 가전 판단 기준](https://plainpedia.com/tidylab/posts/seasonal-appliance-keep-or-toss/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

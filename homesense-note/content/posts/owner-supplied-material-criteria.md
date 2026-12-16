@@ -4,7 +4,7 @@ slug: "owner-supplied-material-criteria"
 description: "인테리어 자재를 직접 사는 사급과 업체 일괄의 관급, 어느 쪽이 이득인지 자재 성격·하자 책임·시공 협조 3가지 기준으로 나눠 판단합니다. 로스율 함정과 하자 책임 공백, 30평 타일·조명 사급 계산까지 실제 수치로 짚어 드립니다."
 summary: "자재를 직접 사는 사급은 규격 완제품에서는 이득이지만, 로스가 큰 재단 자재나 하자 원인이 얽히는 공정에서는 오히려 손해가 됩니다. 자재 성격, 하자 원인 규명 난이도, 업체 시공 협조라는 3가지 기준으로 자재마다 따로 판단해야 합니다."
 date: 2026-11-03T10:51:16+09:00
-lastmod: 2026-08-17
+lastmod: 2026-11-03
 draft: false
 categories: ["입문 교실"]
 tags: ["비용·견적", "자재선택"]
@@ -166,6 +166,17 @@ disclaimer_type: "legal_info"
 모델명이 확정된 규격 완제품이면서, 나중에 그 부분만 따로 교체할 수 있는 자재가 가장 안전합니다. 조명 기구, 수전, 콘센트·스위치, 주방·욕실 액세서리, 가전 등이 여기 해당합니다. 반대로 방수·타일 접착처럼 시공과 자재가 한 덩어리로 붙는 공정은 사급을 피하는 편이 낫습니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 예산 빠듯할 때, 먼저 돈 쓸 곳 5가지](https://plainpedia.com/homesense/posts/interior-budget-priority-spending/)
+- [목공사·전기공사·설비공사, 역할 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/carpentry-electric-plumbing-roles/)
+- [인테리어 디자인 vs 시공, 업체 역할 갈리는 기준](https://plainpedia.com/homesense/posts/design-vs-construction-roles-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

@@ -4,7 +4,7 @@ slug: "interior-info-gathering-order"
 description: "인테리어를 처음 결심했다면 정보 수집에도 순서가 있습니다. 현황 파악부터 계약까지 6단계 로드맵과 각 단계가 끝났는지 판정하는 산출물, 광고성 정보와 실사용 후기를 가르는 5가지 신호, 34평 예산 배분 예시까지 완전 초보 눈높이로 정리했습니다."
 summary: "인테리어 정보 수집은 현황 파악→예산 범위→사례·자재 리서치→업체 후보→상담·견적→계약의 6단계 순서로 밟아야 시행착오와 돈 낭비를 줄입니다. 각 단계마다 다음으로 넘어갈 산출물을 손에 쥐었는지 확인하는 것이 초보가 흔들리지 않는 핵심입니다."
 date: 2026-11-15T12:19:52+09:00
-lastmod: 2026-08-22
+lastmod: 2026-11-15
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초"]
@@ -170,6 +170,17 @@ disclaimer_type: "legal_info"
 
 **Q. 계약 직전 반드시 확인할 것은 무엇인가요?**
 사업자등록증과 계약 주체가 일치하는지, 공정거래위원회 표준계약서에 준하는 서면인지, 공정별 견적서가 첨부됐는지를 봅니다. 대금은 계약금·중도금·잔금으로 나누고 잔금은 준공 검수 뒤에 치르는 조건인지 확인하는 것이 핵심입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [인테리어 공사 기간, 30평 기준 공정별로 며칠 걸릴까](https://plainpedia.com/homesense/posts/interior-renovation-timeline/)
+- [전용면적 공급면적 차이, 34평이 25평 되는 이유](https://plainpedia.com/homesense/posts/exclusive-supply-area-gap/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

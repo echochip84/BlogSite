@@ -182,3 +182,14 @@ disclaimer_type: "none"
 - [Life at Home in the Twenty-First Century (CELF 연구)](https://newsroom.ucla.edu/magazine/center-everyday-lives-families-suburban-america) — UCLA Newsroom
 
 최종 확인일: 2026-07-08. 이사업체 견적 금액과 대형폐기물 수수료는 지역·시점·업체에 따라 달라지므로, 실제 이사 전 방문 견적과 거주지 지자체 안내로 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [정리 대행 vs 셀프 정리, 어떤 집에 맞을까](https://plainpedia.com/tidylab/posts/organizing-service-vs-self/)
+- [버릴 물건 고르는 기준 6가지, 3초 판단법](https://plainpedia.com/tidylab/posts/declutter-what-to-toss/)
+- [주말 2시간 정리 플랜, 초보용 순서 체크리스트](https://plainpedia.com/tidylab/posts/weekend-2hour-tidy-plan/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

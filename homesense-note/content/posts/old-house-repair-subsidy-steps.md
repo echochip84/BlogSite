@@ -167,6 +167,17 @@ disclaimer_type: "financial_info"
 
 수선유지급여는 현금 지급이 아니라 공사비를 보조하는 방식입니다. 서울 안심 집수리는 소유자가 먼저 공사비를 지출한 뒤 서류·사진 심사를 거쳐 보조금을 계좌로 정산받습니다. 어느 쪽이든 신청만 하면 현금이 통장에 먼저 들어오는 구조가 아니라는 점을 알아두시기 바랍니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [그린리모델링 보조금, 신청 절차 4단계](https://plainpedia.com/homesense/posts/green-remodeling-subsidy-steps/)
+- [인테리어 세액공제, 신청 절차 4단계](https://plainpedia.com/homesense/posts/interior-tax-credit-steps/)
+- [단열 지원사업, 신청 방법과 대상 조건 3가지](https://plainpedia.com/homesense/posts/insulation-support-apply-guide/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 아래 자료는 이 글에 사용한 공식 출처이며, 제도와 금액은 최종 확인일 기준입니다. 지원 금액·신청 기간·대상 조건은 매년 고시와 지자체 공고에 따라 달라질 수 있으므로, 신청 전 해당 기관에서 최신 내용을 다시 확인하시기 바랍니다.

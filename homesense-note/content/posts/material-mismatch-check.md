@@ -4,7 +4,7 @@ slug: "material-mismatch-check"
 description: "인테리어 자재 견적 상이 대응은 세 가지만 확인하면 방향이 정해집니다. 계약서 특정 여부, 동질·동가 판정, 사전 동의 유무로 원상복구·차액 환급·계약 다툼 중 무엇을 청구할지 판단하는 기준을 정리했습니다."
 summary: "시공 중 계약과 다른 자재를 발견하면 계약서 자재 특정 여부, 동질·동가 여부, 사전 동의 유무 세 가지를 먼저 확인해야 합니다. 이 세 가지가 원상복구·차액 환급·계약 다툼 중 무엇을 청구할 수 있는지를 결정합니다."
 date: 2026-07-18T09:36:58+09:00
-lastmod: 2026-07-17
+lastmod: 2026-07-18
 draft: false
 categories: ["업체 견적"]
 tags: ["비용·견적", "하자보수", "자재선택"]
@@ -166,6 +166,17 @@ disclaimer_type: "legal_info"
 생활에 지장이 없는 마감재라면 차액 환급이 현실적이고, 안전·성능에 직결되거나 눈에 계속 거슬리는 부분이라면 재시공을 요구하는 편이 낫습니다. 재시공은 철거·재시공 비용과 거주 불편이 따르므로, 남은 잔금 규모와 하자 정도를 함께 놓고 판단하시기 바랍니다.
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [시공 중간 점검, 방문 타이밍과 확인할 3가지](https://plainpedia.com/homesense/posts/renovation-midway-inspection-timing/)
+- [인테리어 업체 폐업 대비, 계약 전 확인할 3가지](https://plainpedia.com/homesense/posts/contractor-closure-prep-check/)
+- [인테리어 업체 연락 두절, 대응 순서 4단계](https://plainpedia.com/homesense/posts/contractor-disappearance-response-steps/)
+- [후기 평점 높으면 안전할까? 조작 후기 걸러내는 기준 3가지](https://plainpedia.com/homesense/posts/spot-fake-reviews/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

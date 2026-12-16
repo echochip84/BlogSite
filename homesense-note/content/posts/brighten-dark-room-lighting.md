@@ -4,7 +4,7 @@ slug: "brighten-dark-room-lighting"
 description: "채광 부족한 방을 밝게 만드는 핵심은 더 센 전구가 아니라 반사율·조명 분산·거울·자연광 4가지 레버입니다. 원인별 진단 기준과 3평 방 개선 비용까지 정리했습니다."
 summary: "어두운 방의 원인은 빛의 양보다 빛의 반사와 분포입니다. 반사율·조명·거울·자연광 네 가지 레버를 원인에 맞게 조합하는 것이 가장 적은 비용으로 방을 밝히는 방법입니다."
 date: 2026-07-21T08:58:28+09:00
-lastmod: 2026-07-14
+lastmod: 2026-07-21
 draft: false
 categories: ["공간 인테리어"]
 tags: ["인테리어기초", "공간인테리어"]
@@ -181,6 +181,17 @@ disclaimer_type: "none"
 **어두운 방 개선에 비용은 얼마나 드나요?**
 
 밝은 페인트와 스탠드, 거울 위주로 직접 손보면 20만~40만 원대에서도 체감 개선이 가능합니다. 천장 배선을 바꾸고 간접조명을 시공하는 공사까지 가면 조명 인테리어 평균이 약 126만 원 수준으로 올라갑니다. 거주 기간과 소유 형태를 함께 보고 결정하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 수납 부족, 해결하는 아이디어 4가지](https://plainpedia.com/homesense/posts/kitchen-storage-shortage-ideas/)
+- [현관 신발 수납 부족, 해결 아이디어 4가지](https://plainpedia.com/homesense/posts/entryway-shoe-storage-ideas/)
+- [원룸 분리형 구조, 만드는 방법 3가지](https://plainpedia.com/homesense/posts/studio-room-divider-methods/)
+- [부모님 집 안전 인테리어, 필수 계획 4가지](https://plainpedia.com/homesense/posts/parents-home-safety-plan/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

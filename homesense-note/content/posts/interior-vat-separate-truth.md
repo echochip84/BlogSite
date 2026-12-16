@@ -4,7 +4,7 @@ slug: "interior-vat-separate-truth"
 description: "견적서에 인테리어 부가세 별도라고 적혀 있으면 공사비의 10%를 무조건 더 내야 할까요. 대법원은 약정과 거래관행이 없으면 실제 세율로 계산하라고 판시했습니다. 간이과세 건설업의 실효 세율 3%까지 계산 예시로 짚습니다."
 summary: "부가세 별도라고 총액에 10%를 더하는 계산은 상대 사업자가 일반과세자일 때만 맞습니다. 간이과세 건설업자와의 거래에서는 명시 약정이나 관행이 없으면 실효 세율 3% 상당액만 청구할 수 있다는 것이 대법원의 판단입니다."
 date: 2026-08-10T19:36:53+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-10
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "비용·견적"]
@@ -145,6 +145,17 @@ disclaimer_type: "legal_info"
 
 **Q. 현금영수증과 세금계산서 중 무엇을 받아야 하나요?**
 부가세를 실제로 부담했다는 증빙과 향후 분쟁 대비를 생각하면 세금계산서가 유리합니다. 다만 간이과세자는 세금계산서 발급이 제한되므로, 이 경우 현금영수증이나 계좌이체 내역과 계약서로 지급 근거를 남겨두시는 것이 안전합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 계약 해지, 계약금 다 날릴까? 환불 기준 3가지](https://plainpedia.com/homesense/posts/interior-contract-cancellation-refund/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- [셀프 인테리어가 무조건 싸다고요? 재시공 비용까지 따져야 하는 이유](https://plainpedia.com/homesense/posts/diy-vs-contractor-choice-guide/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

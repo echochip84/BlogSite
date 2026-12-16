@@ -4,7 +4,7 @@ slug: "abs-vs-membrane-bathroom-door"
 description: "abs도어 멤브레인도어 비교가 욕실문 앞에서는 결론이 뒤집힙니다. 소재 구조·흡습 팽윤 수치·10년 생애비용을 직접 계산해 네 가지 질문으로 내 문짝에 맞는 답을 고르는 판단 프레임을 드립니다."
 summary: "욕실문은 디자인·가격이 아니라 습기 노출도가 먼저입니다. ABS는 PVC 표면이라 물에 강하고, 멤브레인은 MDF 심재라 습한 욕실에서 생애비용이 더 비싸질 수 있습니다."
 date: 2026-11-26T03:42:10+09:00
-lastmod: 2026-11-04
+lastmod: 2026-11-26
 draft: false
 categories: ["제품 추천"]
 tags: ["인테리어기초", "자재선택"]
@@ -133,6 +133,17 @@ disclaimer_type: "none"
 
 **방문(거실·침실문)도 ABS가 더 좋나요?**
 건조한 실내문이라면 꼭 그렇지는 않습니다. 멤브레인은 색상·질감 선택지가 넓어 인테리어 통일성에서 강점이 있어, 습기가 없는 공간에서는 디자인을 우선해도 하자 위험이 낮습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [롤스크린 vs 블라인드, 공간에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/roll-screen-vs-blind-choice/)
+- [발포벽지 vs 합지벽지, 벽 상태에 따라 답이 바뀐다](https://plainpedia.com/homesense/posts/foam-paper-wallpaper-by-wall/)
+- [강마루 vs 강화마루, 반려동물 있는 집이면 답이 바뀐다](https://plainpedia.com/homesense/posts/gangmaru-vs-ganghwamaru-pet-home/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 확인일
 

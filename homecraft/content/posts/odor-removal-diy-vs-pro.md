@@ -4,7 +4,7 @@ slug: "odor-removal-diy-vs-pro"
 description: "집 냄새를 셀프로 없앨지 전문 업체를 부를지 고민된다면, 향으로 덮이는 냄새와 자재에 밴 냄새를 가르는 기준부터 확인하세요. 셀프 탈취 비용과 업체 공법·견적을 실제 숫자로 비교해 판단이 갈리는 세 가지 조건을 정리했습니다."
 summary: "발생원이 꺼낼 수 있는 물건에 있으면 셀프 탈취로 충분하지만, 냄새가 벽지·콘크리트 같은 자재에 배거나 곰팡이가 원인이면 전문 업체가 유리합니다. 셀프는 3만~5만 원대, 업체는 평균 9만 5천 원 안팎이라 재발 여부까지 따져 판단해야 합니다."
 date: 2026-08-03T10:12:39+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-03
 draft: false
 categories: ["냄새 얼룩 해결"]
 tags: ["기초살림"]
@@ -174,6 +174,17 @@ disclaimer_type: "none"
 
 **업체를 불렀는데 냄새가 다시 나면 어떻게 하나요?**
 발생원을 제거하지 않고 탈취만 한 경우 재방출됩니다. 견적 단계에서 원인 진단과 재발 시 재작업 조건을 문서로 확인하고, 곰팡이·누수 같은 근본 원인이 있으면 탈취 전에 그 부분부터 해결하도록 요청해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집안 냄새가 환기로 안 잡힐 때, 공간·원인별 탈취 순서 5단계](https://plainpedia.com/homecraft/posts/home-odor-removal-by-cause/)
+- [소파 냄새가 베이킹소다로 안 빠질 때, 소재별 탈취 3단계](https://plainpedia.com/homecraft/posts/sofa-odor-removal-by-material/)
+- [산소계 표백제 vs 염소계 표백제, 얼룩·소재 조건에서 선택이 갈린다](https://plainpedia.com/homecraft/posts/oxygen-chlorine-bleach-choice/)
+- [에어컨 청소 셀프 vs 업체, 7만원 차이가 합리적인 조건 3가지](https://plainpedia.com/homecraft/posts/aircon-cleaning-diy-vs-pro/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

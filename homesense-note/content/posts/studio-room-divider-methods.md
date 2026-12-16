@@ -4,7 +4,7 @@ slug: "studio-room-divider-methods"
 description: "원룸을 침실·생활공간으로 나누고 싶다면 커튼·가구·시공 세 층위부터 구분하세요. 방식별 실비와 계약·창문 조건까지, 후회 없는 공간 분리 기준을 정리합니다."
 summary: "원룸 공간 분리는 커튼 같은 가림형, 책장 같은 가구형, 목공 가벽 같은 시공형 세 층위로 나뉩니다. 계약 형태와 창문 위치가 어떤 방법이 유리한지를 결정합니다."
 date: 2026-07-21T08:59:28+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["공간 인테리어"]
 tags: ["공간인테리어"]
@@ -154,6 +154,17 @@ disclaimer_type: "legal_info"
 **가벽 시공 비용은 원룸 기준 어느 정도인가요?**
 
 2026년 시장 평균으로 석고보드 가벽은 평당 15만~25만원, 유리 가벽은 30만~50만원 선입니다. 문을 달면 개당 30만~50만원, 콘센트는 개당 5만~10만원이 추가되고, 나중 철거는 평당 3만~5만원이 듭니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [좁은 거실, 넓어 보이게 만드는 배치 3가지](https://plainpedia.com/homesense/posts/narrow-living-room-layout-tips/)
+- [채광 부족한 방, 밝게 만드는 방법 4가지](https://plainpedia.com/homesense/posts/brighten-dark-room-lighting/)
+- [통풍 안 되는 욕실, 개선하는 방법 3가지](https://plainpedia.com/homesense/posts/bathroom-ventilation-improvement/)
+- [다용도실 인테리어, 공간 활용법 3가지](https://plainpedia.com/homesense/posts/utility-room-space-ideas/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

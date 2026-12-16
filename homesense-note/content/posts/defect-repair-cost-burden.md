@@ -4,7 +4,7 @@ slug: "defect-repair-cost-burden"
 description: "하자보수 비용 부담 주체는 시공사 하나가 아닙니다. 시공하자·사용과실·노후 세 원인과 담보책임기간에 따라 시공사·세대·관리주체로 갈리는 귀속 기준을 사례로 정리했습니다."
 summary: "하자보수 비용은 원인과 담보책임기간에 따라 부담 주체가 갈립니다. 시공하자면 사업주체, 사용과실이면 세대 자기부담, 공용부분 노후면 장기수선충당금으로 처리됩니다."
 date: 2026-08-21T21:14:57+09:00
-lastmod: 2026-08-11
+lastmod: 2026-08-21
 draft: false
 categories: ["하자 대응"]
 tags: ["계약·분쟁", "비용·견적", "하자보수"]
@@ -164,3 +164,14 @@ disclaimer_type: "legal_info"
 최종 확인일: 2026-08-11
 
 > 본 글은 법률 자문이 아닌 일반 정보이며, 개별 분쟁·계약 사안은 변호사 등 전문가의 확인이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자는 발견 즉시 신고해야 할까? 담보기간별 청구 기준](https://plainpedia.com/homesense/posts/defect-warranty-period-claim/)
+- [세입자 집 하자, 집주인이 고쳐줘야 할 경우 4가지](https://plainpedia.com/homesense/posts/landlord-repair-obligation-cases/)
+- [하자보수 책임 기간, 공정마다 다른 이유 3가지](https://plainpedia.com/homesense/posts/defect-liability-period-by-trade/)
+- [업체가 하자보수 거부, 대응 순서 4단계](https://plainpedia.com/homesense/posts/defect-repair-refusal-response/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

@@ -4,7 +4,7 @@ slug: "youth-future-savings-switch"
 description: "청년도약계좌 신규가입이 끝났어도 후속 청년미래적금으로 이어갈 수 있습니다. 자취 청년이 갈아타기 전 확인할 소득·연령·시한·순서 조건 4가지와 유불리 판단 기준을 공식 자료로 정리했습니다."
 summary: "청년도약계좌 신규가입은 2025년 12월 끝났지만 후속 청년미래적금으로 조건이 맞으면 이어갈 수 있습니다. 갈아타기는 소득·연령 요건, 도약계좌 보유, 신청 회차 시한, 신청 순서 4가지를 모두 충족해야 성립합니다."
 date: 2026-12-04T03:24:31+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-04
 draft: false
 categories: ["생활비 관리법"]
 tags: ["자취기초"]
@@ -149,6 +149,17 @@ B씨는 남은 도약계좌 만기가 30개월이고 월 70만원 납입에 무�
 
 **Q. 월 납입 여력이 70만원인데도 갈아타는 게 이득인가요?**
 꼭 그렇지는 않습니다. 청년미래적금 월 납입한도는 50만원이라 도약계좌의 70만원보다 낮습니다. 5년 만기를 유지할 여력과 계획이 있다면 도약계좌를 유지하는 편이 최종 목돈 규모가 더 클 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [자취 생활비, 월급 3등분으로 안 새게 관리하기](https://plainpedia.com/soloroom/posts/solo-living-budget-split/)
+- [자취 고정비, 매달 빠져나가는 5만원 줄이는 법](https://plainpedia.com/soloroom/posts/solo-fixed-cost-cut/)
+- [자취 실비보험, 20대 1인 가구 필요한 경우 3가지](https://plainpedia.com/soloroom/posts/solo-health-insurance-need-check/)
+- [체크카드 vs 신용카드, 자취 첫 카드 뭐가 이득](https://plainpedia.com/soloroom/posts/check-vs-credit-first-card/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

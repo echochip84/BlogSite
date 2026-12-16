@@ -4,7 +4,7 @@ slug: "guilt-free-gift-decluttering"
 description: "받은 선물이라 버리기 미안해 서랍에 쌓아두셨나요? 물건과 마음을 분리하는 심리 원리부터 선물 기념품 정리를 죄책감 없이 끝내는 3갈래 분류법, 사진 기록과 기부·나눔 순환 채널, 세액공제 활용까지 근거와 함께 정리했습니다."
 summary: "받은 선물을 정리하는 것은 준 사람의 마음까지 버리는 일이 아닙니다. 마음은 건네받은 순간 이미 전해졌으니, 남은 물건은 죄책감·추억·실용 세 갈래로 나눠 사진으로 남기거나 기부·나눔으로 순환시키면 됩니다."
 date: 2026-07-27T12:10:54+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-27
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 **물품을 기부하면 세금 혜택이 정말 있나요?**
 아름다운가게 같은 지정기부금 단체에 기부하면 상태와 수량에 따라 가액을 책정해 기부금영수증을 발급하고, 연말정산에서 세액공제를 받을 수 있습니다. 국세청 기준(2026년 7월 21일 확인) 지정기부금은 1천만 원 이하분에 대해 15% 세액공제가 적용되며, 아름다운가게는 이월공제 기간이 10년입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [안 쓰는 물건 기부하고 세액공제 받는 법](https://plainpedia.com/tidylab/posts/donation-tax-deduction-guide/)
+- [추억 물건 비우기, 사진으로 남기는 기준](https://plainpedia.com/tidylab/posts/sentimental-declutter-photo/)
+- [공짜로 받은 사은품, 집을 채우는 함정 3가지](https://plainpedia.com/tidylab/posts/freebie-clutter-trap/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

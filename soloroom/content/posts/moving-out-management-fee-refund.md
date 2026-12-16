@@ -4,7 +4,7 @@ slug: "moving-out-management-fee-refund"
 description: "이사 관리비 정산할 때 세입자가 낸 장기수선충당금은 원칙적으로 소유자에게 돌려받는 대납금입니다. 공동주택관리법 근거, 면적·거주기간별 반환액 계산, 오피스텔·특약 예외까지 정리했습니다."
 summary: "세입자가 낸 장기수선충당금은 소유자가 반환해야 할 대납금입니다. 이사일에 관리사무소에서 납부확인서를 받아 집주인에게 청구하면 되고, 이미 나갔어도 10년 안에는 소급 청구할 수 있습니다."
 date: 2026-12-06T05:21:50+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-06
 draft: false
 categories: ["이사 준비 체크"]
 tags: ["생활비·예산", "방구하기·이사"]
@@ -165,6 +165,17 @@ disclaimer_type: "legal_info"
 **관리비 정산은 이사 나가는 날 기준으로 하나요?**
 
 네, 관리비와 공과금은 실제 사용일 기준 일할 계산이 원칙입니다. 이사 당일 오전에 관리사무소에 들러 그날까지의 관리비를 정산하고, 장기수선충당금 납부확인서도 함께 발급받는 것이 한 번에 처리하는 방법입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 이사 비용, 30만원 아끼는 절약 포인트 6가지](https://plainpedia.com/soloroom/posts/studio-moving-cost-save/)
+- [퇴거 보증금 안 주는 집주인, 돌려받는 절차 5단계](https://plainpedia.com/soloroom/posts/deposit-return-legal-steps/)
+- [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
+- [이사 인터넷, 해지하면 위약금 이전하면 0원인 기준](https://plainpedia.com/soloroom/posts/moving-internet-transfer-fee/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

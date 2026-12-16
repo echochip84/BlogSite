@@ -144,3 +144,14 @@ E1은 국내 법적 최소 기준(KC인증기준)을 충족한다는 뜻일 뿐,
 - 친환경 건축자재 단체표준인증 운영규정 (HB마크) — 한국공기청정협회
 - 환경표지대상제품 및 인증기준 — 국가법령정보센터
 - 가구 관련 환경성 표시·광고 위반 사례 — 공정거래위원회
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [대형 업체 vs 소규모 업체, 하자 A/S에서 갈리는 차이](https://plainpedia.com/homesense/posts/large-vs-small-contractor-as-difference/)
+- [인테리어 자재 직접 구매, 사급·관급 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/owner-supplied-material-criteria/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

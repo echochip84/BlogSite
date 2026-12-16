@@ -4,7 +4,7 @@ slug: "bathroom-care-routine-design"
 description: "욕실 관리 루틴 설계는 매일 청소가 아니라 습기·물때·배수 세 축을 나눠 잡는 데서 시작합니다. 곰팡이·물때·냄새가 왜 생기는지 원리부터 주기 배분까지 입문자용 지도를 정리했습니다."
 summary: "욕실 관리의 핵심은 청소 횟수가 아니라 습기 제거 루틴입니다. 습기·물때·배수 3축으로 나누면 무엇을 매일·주간·월간으로 해야 하는지가 정리됩니다."
 date: 2026-08-23T12:52:54+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-23
 draft: false
 categories: ["욕실 관리 루틴"]
 tags: ["기초살림", "청소루틴", "곰팡이습기"]
@@ -182,6 +182,18 @@ disclaimer_type: "none"
 **관리를 셀프로 하다가 언제 업체를 불러야 하나요?**
 
 일상 습기·물때·배수 관리는 셀프 영역이지만, 실리콘 곰팡이가 안쪽까지 번졌거나 배수가 구조적으로 막힌 경우는 업체 영역입니다. 원인이 표면 밖에 있으면 표면 청소로 해결되지 않으니, 이럴 때는 사진을 찍어 두세 곳에서 동일 조건으로 견적을 비교하는 것이 좋습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [욕실 습기가 곰팡이로 바뀌는 시간, 샤워 후 20분이 갈림길인 이유](https://plainpedia.com/homecraft/posts/bathroom-humidity-mold-timing/)
+- [욕실 실리콘 수명과 관리, 곰팡이 침투 전에 점검할 신호 4가지](https://plainpedia.com/homecraft/posts/silicone-lifespan-mold-signs/)
+- [변기 물탱크 세균·분홍때, 뚜껑 열어본 적 없다면 확인할 3가지](https://plainpedia.com/homecraft/posts/toilet-tank-pink-stain-serratia/)
+- [샤워부스 유리문 물때, 구연산 농도·시간·도구 조건별 제거 3단계](https://plainpedia.com/homecraft/posts/shower-glass-limescale-citric/)
+- [욕실 실리콘 셀프 재시공, 순서에서 실패하는 원인 4가지](https://plainpedia.com/homecraft/posts/silicone-recaulk-diy-mistakes/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

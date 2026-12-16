@@ -173,6 +173,17 @@ disclaimer_type: "legal_info"
 **Q. 석고보드 벽인데 무거운 걸 꼭 올려야 하면 방법이 없나요?**
 몰리볼트나 토글 앵커처럼 보드 뒤에서 날개가 펼쳐지는 앵커를 쓰면 석고보드에서도 상당한 하중을 지탱합니다. 가능하면 벽 속 스터드 위치를 찾아 나사를 직결하는 것이 가장 안전합니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [무타공 선반이 자꾸 떨어질 때, 하중의 진실](https://plainpedia.com/tidylab/posts/no-drill-shelf-load-limit/)
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- [트롤리 vs 붙박이 선반, 좁은 집 이동 수납](https://plainpedia.com/tidylab/posts/trolley-vs-shelf-storage/)
+- [스틸 선반 vs 원목 선반, 하중·녹·습기로 갈리는 선택](https://plainpedia.com/tidylab/posts/steel-vs-wood-shelf/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처와 최종 확인일
 
 - [민법 제615조·제654조 임차인의 원상회복의무](https://casenote.kr/법령/민법/제615조) — 국가법령정보센터

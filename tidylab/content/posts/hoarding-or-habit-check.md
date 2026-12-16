@@ -4,7 +4,7 @@ slug: "hoarding-or-habit-check"
 description: "물건을 못 버리는 게 병인지 습관인지 헷갈리시나요? 저장강박 자가진단의 핵심은 물건의 양이 아니라 공간 기능과 고통·자각입니다. DSM-5 임상 기준을 일상 질문 세 축으로 옮겨 스스로 점검하는 법을 정리했습니다."
 summary: "물건이 많다는 사실 하나만으로는 저장강박이라 부르지 않습니다. 습관과 강박을 가르는 임상 기준은 공간의 기능 손상과 버릴 때의 고통·자각 여부입니다."
 date: 2026-11-06T10:47:57+09:00
-lastmod: 2026-08-16
+lastmod: 2026-11-06
 draft: false
 categories: ["미니멀 라이프"]
 tags: ["미니멀라이프"]
@@ -143,6 +143,17 @@ disclaimer_type: "medical_info"
 
 **Q. 혼자 자가진단만으로 판단해도 되나요?**
 자가점검은 상담이 필요한지 가늠하는 참고용일 뿐 진단이 아닙니다. 저장강박은 스스로 문제를 자각하지 못하는 경우가 많아 자가 판단이 어긋나기 쉽습니다. 생활에 지장이 크다면 정신건강의학과나 정신건강복지센터 상담으로 확인하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [미니멀 유지가 3개월 못 가는 이유 5가지](https://plainpedia.com/tidylab/posts/minimalism-maintenance-failure-reasons/)
+- [언젠가 쓸까 봐 못 버리는 물건 판단법](https://plainpedia.com/tidylab/posts/just-in-case-items-declutter/)
+- [미니멀 라이프 흔한 오해, 다 버리는 게 아니다](https://plainpedia.com/tidylab/posts/minimalism-common-myths/)
+- [물건에 미련 남는 이유와 놓아주는 3단계](https://plainpedia.com/tidylab/posts/let-go-of-belongings/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

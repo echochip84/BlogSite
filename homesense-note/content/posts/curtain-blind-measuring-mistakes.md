@@ -4,7 +4,7 @@ slug: "curtain-blind-measuring-mistakes"
 description: "커튼 블라인드 치수는 창을 재는 게 아니라 겉치수와 딱치수를 구분하는 데서 갈립니다. 가로 좌우 여유, 세로 바닥 여유, 주름 배수 계산까지 실측 규칙과 흔한 실수 3가지를 정리했습니다."
 summary: "커튼·블라인드 치수의 핵심은 창 크기가 아니라 어디를 기준으로 재고 어디에 여유를 두느냐입니다. 겉치수와 딱치수를 구분하고 가로·세로 여유 규칙만 지키면 실측 실수 대부분을 막을 수 있습니다."
 date: 2026-07-26T10:14:16+09:00
-lastmod: 2026-07-22
+lastmod: 2026-07-26
 draft: false
 categories: ["제품 추천"]
 tags: ["공간인테리어", "시공업체"]
@@ -165,6 +165,17 @@ disclaimer_type: "none"
 **Q. 어린이가 있는 집은 블라인드 치수 외에 무엇을 더 봐야 하나요?**
 
 치수보다 줄 안전이 먼저입니다. 국가기술표준원 안전기준은 만 9세 이하 어린이 공간에서 줄을 바닥 기준 160cm 이상 높이에 고정하거나 무줄 제품을 쓰도록 권고합니다. 치수를 정할 때 줄 처리 방식까지 함께 결정하시기 바랍니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 자재 선택, 가격대별 갈리는 기준 5가지](https://plainpedia.com/homesense/posts/interior-material-price-tiers/)
+- [조명 밝기 잘못 고르면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/lighting-brightness-mistakes/)
+- [수납가구 사이즈, 잘못 재면 생기는 문제 3가지](https://plainpedia.com/homesense/posts/furniture-size-measuring-mistakes/)
+- [가전제품 구매 전, 사이즈 실수 막는 체크 4가지](https://plainpedia.com/homesense/posts/appliance-size-check-before-buying/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

@@ -4,7 +4,7 @@ slug: "compression-bag-vs-cover"
 description: "압축팩이 부직포 커버보다 무조건 공간 효율이 좋다는 건 얇은 옷 얘기입니다. 패딩·니트는 소재와 보관 기간에 따라 압축팩이 오히려 손해인 이유와 소재별 선택 기준을 실측 수치로 정리했습니다."
 summary: "압축팩은 얇은 화섬·면옷에서만 확실히 이깁니다. 다운 패딩과 니트는 6개월 넘게 압축하면 복원되지 않아, 부피 대신 소재와 보관 기간으로 방법을 갈라야 합니다."
 date: 2026-10-28T19:44:28+09:00
-lastmod: 2026-08-08
+lastmod: 2026-10-28
 draft: false
 categories: ["옷장 정리실"]
 tags: ["계절정리", "수납용품", "옷장정리"]
@@ -147,6 +147,17 @@ disclaimer_type: "none"
 
 **Q. 얇은 여름옷은 무엇에 넣는 게 낫나요?**
 면·폴리에스터 같은 얇은 옷은 압축팩이 가장 효율적입니다. 충전재가 없어 눌려도 손상이 없고, 부피만 크게 줄어들기 때문입니다. 압축팩의 장점이 온전히 살아나는 유일한 구간입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [터지는 옷장, 옷 안 버리고 공간 만드는 5원리](https://plainpedia.com/tidylab/posts/wardrobe-space-five-principles/)
+- [압축팩 vs 수납상자, 계절옷 보관 비교](https://plainpedia.com/tidylab/posts/seasonal-clothes-storage-compare/)
+- [행거 vs 서랍장, 원룸 옷 수납엔 뭐가 맞나](https://plainpedia.com/tidylab/posts/clothes-rack-vs-drawer/)
+- [스탠드 행거 vs 붙박이 옷장, 전셋집이면 선택은](https://plainpedia.com/tidylab/posts/hanger-vs-built-in-closet/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

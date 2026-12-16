@@ -4,7 +4,7 @@ slug: "storage-remodel-prep-checklist"
 description: "붙박이장·맞춤 수납 공사 계약 전 벽면 결로, 실측, 전기, 자재 등급, 견적 추가비용, 품질보증기간까지 놓치면 하자로 이어지는 8가지 점검 항목을 공식 기준과 함께 정리했습니다."
 summary: "수납 리모델링은 가구를 고르는 일이 아니라 벽·전기·계약을 먼저 점검하는 공사입니다. 계약 전 확인해야 할 8가지 항목을 국토교통부와 소비자분쟁해결기준을 근거로 짚었습니다."
 date: 2026-07-21T09:00:46+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-21
 draft: false
 categories: ["수납 공간 설계"]
 tags: ["공간활용", "정리기초"]
@@ -163,6 +163,17 @@ disclaimer_type: "none"
 **석고보드 벽에도 붙박이장을 고정할 수 있나요?**
 
 가능하지만 고정 방식이 달라집니다. 석고보드는 나사 지지력이 약해 보드 뒤 목상이나 벽체 구조에 앵커를 잡아야 하중을 버팁니다. 시공 전 벽체 종류를 확인하지 않으면 무거운 옷·수납물을 넣은 뒤 장이 처지거나 이탈할 수 있습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [기성 수납장 vs 맞춤 제작, 비용·공간 비교](https://plainpedia.com/tidylab/posts/ready-made-vs-custom-storage-cost/)
+- [이사 집 수납 설계, 배치 순서 체크리스트](https://plainpedia.com/tidylab/posts/moving-storage-layout-order/)
+- [붙박이장 시공 후 하자 점검, 보수 받는 6가지](https://plainpedia.com/tidylab/posts/built-in-wardrobe-defect-check/)
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

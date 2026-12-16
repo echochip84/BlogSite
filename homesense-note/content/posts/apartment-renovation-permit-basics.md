@@ -152,3 +152,14 @@ D씨는 부랴부랴 신고 서류를 준비해 제출했지만, 관리사무소
 - 공동주택관리법 제35조 (행위허가 기준 등) — 국가법령정보센터
 - 건축법 시행령 (대수선의 범위) — 국가법령정보센터
 - 공동주택 인테리어 공사 신고 절차 안내 — 국토교통부
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [집수리 처음이라면, 공사 순서 5단계부터 알아야 한다](https://plainpedia.com/homesense/posts/home-repair-types-order-guide/)
+- [시스템창호 vs 일반창호, 단열 성능 차이 얼마나 날까?](https://plainpedia.com/homesense/posts/system-window-vs-standard-comparison/)
+- [인테리어 공사 종류, 처음이라면 헷갈리는 용어 6가지](https://plainpedia.com/homesense/posts/interior-construction-terms-basics/)
+- [리모델링 vs 인테리어, 공사 범위로 갈리는 차이](https://plainpedia.com/homesense/posts/remodeling-vs-interior-difference/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->

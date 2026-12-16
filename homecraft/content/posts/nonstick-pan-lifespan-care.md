@@ -4,7 +4,7 @@ slug: "nonstick-pan-lifespan-care"
 description: "코팅 프라이팬이 1년도 못 가 벗겨진다면 팬 탓이 아니라 습관 탓일 수 있습니다. 과열·금속 도구·급냉 등 수명을 깎는 다섯 가지 습관과 교정법, 교체 신호까지 공식 자료로 정리했습니다."
 summary: "코팅팬 수명은 소모품이라는 팔자가 아니라 매일의 습관 다섯 가지가 좌우합니다. 과열·금속 도구·급냉을 피하면 같은 팬을 몇 년 더 쓸 수 있습니다."
 date: 2026-07-30T12:34:09+09:00
-lastmod: 2026-07-15
+lastmod: 2026-07-30
 draft: false
 categories: ["주방 살림 기술"]
 tags: ["기초살림", "주방위생"]
@@ -137,6 +137,17 @@ disclaimer_type: "none"
 
 **Q. 뜨거운 팬을 바로 찬물로 헹구면 왜 안 되나요?**
 달궈진 금속과 코팅층이 찬물에 닿으면 급격히 수축하면서 코팅막에 미세한 균열이 생길 수 있습니다. 이를 열충격이라고 합니다. 조리 후에는 팬이 완전히 식은 뒤 부드러운 스펀지로 세척하시는 것이 코팅을 오래 유지하는 기본입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [조리도구 소재별 특성과 관리법, 코팅·스테인리스·무쇠 비교 입문](https://plainpedia.com/homecraft/posts/cookware-material-comparison-guide/)
+- [스테인리스 vs 코팅 vs 무쇠, 요리 스타일별 냄비·팬 선택 기준](https://plainpedia.com/homecraft/posts/cookware-material-by-cooking-style/)
+- [요리 직후 5분 정리, 기름 튐·국물 자국이 굳기 전에 잡는 순서](https://plainpedia.com/homecraft/posts/post-cooking-cleanup-order/)
+- [주방 살림 입문, 조리·보관·정리 3축으로 잡는 기본기 7가지](https://plainpedia.com/homecraft/posts/kitchen-basics-cook-store-tidy/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

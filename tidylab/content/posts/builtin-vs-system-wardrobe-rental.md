@@ -198,6 +198,17 @@ KB경영연구소의 분석에 따르면, 원상복구 분쟁을 줄이려면 �
 
 한국소비자원 소비자분쟁해결기준에 따르면 가구류 내용연수는 20년이며, 감가상각은 정액법으로 월할 계산합니다. 공식은 세입자 부담 비용 = 수선비용 - (사용연수 / 내용연수) x 수선비용입니다. 예를 들어 5년 사용한 붙박이장의 수선비가 100만 원이라면, 세입자 부담분은 100만 - (5/20) x 100만 = 75만 원입니다. 사용 기간이 길수록 부담 비율은 줄어들지만, 전월세 거주 기간이 짧은 경우 감가상각 혜택이 크지 않습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납 부족한 집, 공간을 2배로 쓰는 설계 5원리](https://plainpedia.com/tidylab/posts/storage-space-design-5-principles/)
+- [기성 수납장 vs 맞춤 제작, 비용·공간 비교](https://plainpedia.com/tidylab/posts/ready-made-vs-custom-storage-cost/)
+- [선반 수납 셀프 vs 업체, 비용·하자 갈리는 기준](https://plainpedia.com/tidylab/posts/shelf-install-diy-vs-pro/)
+- [붙박이장 시공 후 하자 점검, 보수 받는 6가지](https://plainpedia.com/tidylab/posts/built-in-wardrobe-defect-check/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [민법 제615조·제654조 (임차인 원상회복의무)](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%AF%BC%EB%B2%95/%EC%A0%9C654%EC%A1%B0) — 국가법령정보센터

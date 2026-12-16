@@ -4,7 +4,7 @@ slug: "laundry-full-process-guide"
 description: "빨래를 대충 돌려온 초보를 위해 분류부터 건조까지 빨래 전 과정을 일곱 단계로 나누고, 각 단계에서 무엇을 기준으로 판단해야 하는지 공식 취급표시 기준과 실제 세탁비로 정리했습니다. 옷 수명과 재세탁 비용을 함께 지키는 순서를 확인해 보세요."
 summary: "세탁은 버튼 하나가 아니라 분류·취급표시·얼룩 선처리·세제·물온도와 양·탈수·건조로 이어지는 일곱 번의 판단입니다. 물에 넣기 전 세 단계에서 결과의 절반이 이미 정해지므로, 순서와 판단 기준을 알면 옷 손상과 재세탁 비용을 함께 줄일 수 있습니다."
 date: 2026-08-13T13:49:57+09:00
-lastmod: 2026-07-16
+lastmod: 2026-08-13
 draft: false
 categories: ["세탁 관리법"]
 tags: ["세탁관리", "기초살림"]
@@ -193,6 +193,18 @@ disclaimer_type: "none"
 
 **Q. 탈수는 무조건 세게 오래 돌리는 게 좋은가요?**
 면·합성 등 튼튼한 소재는 강한 탈수가 건조 시간을 줄여 유리하지만, 울·니트·실크 같은 섬세한 소재나 물을 머금는 패딩은 강한 탈수의 원심력이 모양을 무너뜨리거나 섬유를 상하게 합니다. 섬세한 옷은 약한 탈수 뒤 마른 수건으로 눌러 물기를 빼고 평평하게 말리는 편이 안전하며, 소재에 따라 탈수 강도를 나누는 것이 옷 수명을 좌우합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [분리세탁 기준 4가지, 색상·소재·오염도·용도로 나누는 원칙](https://plainpedia.com/homecraft/posts/laundry-sorting-four-rules/)
+- [드럼 vs 통돌이, 세탁력·물 사용량·옷감 손상 기준 비교](https://plainpedia.com/homecraft/posts/drum-vs-toploader-washer/)
+- [니트·울 세탁, 늘어남 없이 돌리는 온도·코스·건조 조건 4가지](https://plainpedia.com/homecraft/posts/knit-wool-wash-no-stretch/)
+- [건조기에 넣으면 안 되는 옷 12가지, 라벨 기호와 소재별 판단 기준](https://plainpedia.com/homecraft/posts/dryer-unsafe-clothes-check/)
+- [세탁소 vs 집세탁, 비용·품질 기준으로 판단이 갈리는 옷 5종](https://plainpedia.com/homecraft/posts/laundry-shop-vs-home-wash/)
+- **무료 도구**: [가전 전기료·5년 총소유비용(TCO) 계산기 — 누진제 유지비 비교하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [정리수납 연구소 — 주방·욕실·옷장 공간별 수납 설계 가이드](https://plainpedia.com/tidylab/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

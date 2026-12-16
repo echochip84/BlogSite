@@ -4,7 +4,7 @@ slug: "winter-home-inspection-checklist"
 description: "겨울 오기 전 집 점검, 창문·문풍지부터 결로·동파까지 10곳을 보온·습기·안전 3축으로 나눠 점검하는 겨울맞이 집 점검 체크리스트와 비용·절감 계산을 정리했습니다."
 summary: "겨울 집 점검은 보온·습기·안전 세 가지를 나눠 봐야 놓치지 않습니다. 창문 단열부터 결로 취약부, 난방가전, 수도 동파까지 10곳의 우선순위와 비용을 함께 짚었습니다."
 date: 2026-08-04T17:59:41+09:00
-lastmod: 2026-07-24
+lastmod: 2026-08-04
 draft: false
 categories: ["계절 정리법"]
 tags: ["계절정리", "습기관리"]
@@ -154,6 +154,17 @@ disclaimer_type: "none"
 **결로로 생긴 벽 곰팡이는 어떻게 처리하나요?**
 
 표면을 닦는 것으로 끝내지 말고 습도부터 낮춰야 재발을 막습니다. 곰팡이 포자는 호흡기 자극과 알레르기를 유발할 수 있어 방치하면 건강에도 영향을 줍니다. 곰팡이가 넓게 번지거나 반복된다면 벽체 단열·결로 원인 점검이 필요합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [계절마다 짐이 폭발하는 집, 순환 수납 5원리](https://plainpedia.com/tidylab/posts/seasonal-stuff-rotation-5-principles/)
+- [장마철 습기·곰팡이, 집안 물건 지키는 법](https://plainpedia.com/tidylab/posts/rainy-season-humidity-mold-protection/)
+- [여름나기 집 준비, 냉방·습기·해충 12가지 점검표](https://plainpedia.com/tidylab/posts/summer-home-prep-checklist/)
+- [계절 정리 기초, 1년 4번 순환의 원리](https://plainpedia.com/tidylab/posts/seasonal-organizing-cycle-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 업데이트
 

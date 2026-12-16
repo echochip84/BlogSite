@@ -4,7 +4,7 @@ slug: "declutter-by-room-vs-category"
 description: "방부터 훑을지 물건 종류부터 모을지 못 정한 정리 초보를 위해 공간별 품목별 정리 비교를 완주율·초보 적합성·소요시간 세 축으로 풀었습니다. 결정피로 연구와 원룸 시뮬레이션으로 언제 어느 쪽이 유리한지 판단 기준을 정리했습니다."
 summary: "정리 초보에게는 대개 오늘 끝낼 수 있는 작은 공간부터 비우는 공간별 접근이 완주율이 높습니다. 다만 옷·서류처럼 온 집에 흩어진 품목은 한데 모으는 품목별 방식이 중복 구매까지 잡아내므로, 둘을 조건에 맞게 섞는 것이 현실적입니다."
 date: 2026-10-26T20:55:42+09:00
-lastmod: 2026-08-08
+lastmod: 2026-10-26
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["정리기초"]
@@ -134,6 +134,17 @@ disclaimer_type: "none"
 
 **Q. 품목별로 하면 시간이 더 오래 걸리나요?**
 한 번에 몰아서 하는 품목별은 준비와 마무리에 시간이 크게 몰립니다. 옷 전체를 꺼내면 그날 안에 되돌려 놓지 못할 위험이 있어, 시간 블록이 짧은 사람에게는 15~30분 단위로 끊어지는 공간별이 소요시간 관리에 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [정리 대행 vs 셀프 정리, 어떤 집에 맞을까](https://plainpedia.com/tidylab/posts/organizing-service-vs-self/)
+- [보이는 수납 vs 숨김 수납, 초보 집에 맞는 선택은](https://plainpedia.com/tidylab/posts/open-vs-hidden-storage/)
+- [버리기 먼저 vs 수납 먼저, 순서 바꾸면 결과가 갈린다](https://plainpedia.com/tidylab/posts/declutter-before-storage-order/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

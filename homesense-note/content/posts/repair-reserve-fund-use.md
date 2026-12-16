@@ -4,7 +4,7 @@ slug: "repair-reserve-fund-use"
 description: "장기수선충당금을 어디에 쓸 수 있는지 헷갈리셨나요. 대상·성격·절차 세 가지 기준으로 사용 가능 여부를 스스로 판별하는 법과 세대별 산정·반환 계산까지 공식 근거로 정리했습니다."
 summary: "장기수선충당금은 장기수선계획에 반영된 공용부분을 자본적 지출로, 사용계획서와 입대의 의결을 거쳐 쓸 때만 적법합니다. 이 세 조건을 하나라도 빠뜨리면 수선유지비로 처리하거나 과태료 대상이 됩니다."
 date: 2026-07-17T09:41:04+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-17
 draft: false
 categories: ["최신 정보"]
 tags: ["공간인테리어", "정부지원"]
@@ -148,6 +148,17 @@ disclaimer_type: "legal_info"
 
 **Q. 장충금을 관리비 부족분에 잠깐 당겨 쓰면 안 되나요?**
 안 됩니다. 일반 관리비 부족분으로 일시 전용하는 것은 목적 외 사용에 해당해 과태료 부과 대상이 될 수 있습니다. 아무리 급해도 별도 절차 없이 다른 용도로 끌어다 쓰지 않는 것이 원칙입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [하자보수 관련 법, 최근 뭐가 바뀌었을까? 핵심 3가지](https://plainpedia.com/homesense/posts/defect-dispute-law-changes/)
+- [건축자재 친환경 인증, 최근 바뀐 기준 3가지](https://plainpedia.com/homesense/posts/green-building-material-cert-changes/)
+- [집수리 전 건축 규제, 꼭 확인할 허가 기준 5가지](https://plainpedia.com/homesense/posts/home-repair-permit-rules/)
+- [에너지 효율 등급, 리모델링 지원 받는 조건 3가지](https://plainpedia.com/homesense/posts/energy-grade-remodeling-support/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

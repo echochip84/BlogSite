@@ -4,7 +4,7 @@ slug: "pre-start-interior-prep-checklist"
 description: "인테리어 시작 전 체크리스트를 예산·예비비·실측·요구사항 등 준비물 7가지로 정리했습니다. 각 준비물을 빠뜨리면 어떤 후회와 추가 비용으로 이어지는지 실제 계산과 함께 확인하고, 공사 계약 전 무엇부터 챙길지 스스로 판단해 보세요."
 summary: "인테리어 후회의 상당 부분은 시공이 아니라 시작 전 준비 단계에서 갈립니다. 예산·예비비·실측·요구사항 우선순위 등 7가지 준비물을 계약 전에 갖추면 추가 비용과 재시공 위험을 크게 줄일 수 있습니다."
 date: 2026-07-21T09:10:28+09:00
-lastmod: 2026-07-16
+lastmod: 2026-07-21
 draft: false
 categories: ["입문 교실"]
 tags: ["인테리어기초"]
@@ -169,6 +169,17 @@ disclaimer_type: "none"
 **Q. 준비 없이 업체에 전부 맡기면 안 되나요?**
 
 가능하지만 손해를 감수해야 합니다. 업체가 알아서 해주는 것은 시공 기술이지 의뢰인의 생활 방식과 취향이 아닙니다. 요구사항과 예산을 쥐고 있지 않으면 견적 비교도, 시공 중 판단도 업체 기준에 끌려가기 쉽습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [천장에 물 자국, 방치해도 될까? 원인 갈리는 기준 3가지](https://plainpedia.com/homesense/posts/ceiling-water-stain-cause-check/)
+- [아파트 공사 신고 절차 3단계, 놓치면 과태료](https://plainpedia.com/homesense/posts/apartment-renovation-permit-basics/)
+- [셀프 인테리어 전, 다치지 않으려면 확인할 5가지](https://plainpedia.com/homesense/posts/diy-interior-safety-checklist/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

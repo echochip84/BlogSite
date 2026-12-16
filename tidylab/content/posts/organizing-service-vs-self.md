@@ -164,6 +164,17 @@ disclaimer_type: "none"
 **Q. 셀프로 하다가 안 되면 중간에 도움받는 방법도 있나요?**
 있습니다. 방문 실행형 외에도 막히는 부분만 실시간 문의하는 DIY 지원(월 2만~5만원대)이나 온라인 컨설팅(회당 3만~7만원대) 같은 절충형이 있어, 부담을 낮추면서 전문가의 판단을 빌릴 수 있습니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [공간별 정리 vs 품목별 정리, 초보에게 맞는 쪽은?](https://plainpedia.com/tidylab/posts/declutter-by-room-vs-category/)
+- [보이는 수납 vs 숨김 수납, 초보 집에 맞는 선택은](https://plainpedia.com/tidylab/posts/open-vs-hidden-storage/)
+- [버리기 먼저 vs 수납 먼저, 순서 바꾸면 결과가 갈린다](https://plainpedia.com/tidylab/posts/declutter-before-storage-order/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 확인일
 
 - [The causal effect of household chaos on stress and caregiving: An experimental study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9216699/) — Comprehensive Psychoneuroendocrinology (NCBI)

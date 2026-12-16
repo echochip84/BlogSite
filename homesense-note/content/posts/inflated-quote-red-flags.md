@@ -4,7 +4,7 @@ slug: "inflated-quote-red-flags"
 description: "인테리어 과다 견적 확인은 금액 크기가 아니라 견적서 구조로 합니다. 과다청구가 숨는 다섯 가지 신호와 두 견적을 뜯어보는 계산법을 발주자 눈높이로 정리했습니다."
 summary: "비싼 견적이 곧 고급 시공은 아닙니다. 과다청구는 자재 단가·수량 할증·인건비 표기 속에 숨으며, 견적서 구조를 읽는 다섯 신호로 걸러낼 수 있습니다."
 date: 2026-11-20T02:15:45+09:00
-lastmod: 2026-10-28
+lastmod: 2026-11-20
 draft: false
 categories: ["업체 견적"]
 tags: ["비용·견적", "계약·분쟁", "시공업체"]
@@ -153,6 +153,17 @@ disclaimer_type: "none"
 
 **Q. 견적서는 몇 곳에서 받아야 적정한지 알 수 있나요?**
 최소 세 곳 이상에서 같은 공사 범위로 받아 비교하는 것을 권합니다. 유독 한 곳만 크게 비싸거나 싸다면 그 차이가 자재 규격·공정 범위 때문인지, 근거 없는 금액 때문인지를 항목 단위로 물어 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 견적 3곳 받을 때, 비교 기준 5가지](https://plainpedia.com/homesense/posts/compare-three-interior-quotes/)
+- [인테리어 표준계약서, 서명 전 확인할 조항 5가지](https://plainpedia.com/homesense/posts/standard-contract-clauses-check/)
+- [인테리어 견적서, 받자마자 확인할 5가지](https://plainpedia.com/homesense/posts/interior-estimate-checklist/)
+- [인테리어 업체 검증, 계약 전 확인할 5가지](https://plainpedia.com/homesense/posts/verify-interior-contractor/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

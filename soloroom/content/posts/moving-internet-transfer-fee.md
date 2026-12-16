@@ -4,7 +4,7 @@ slug: "moving-internet-transfer-fee"
 description: "이사 인터넷 이전설치는 약정이 유지돼 위약금 0원, 설치비만 든다는 사실부터 해지 후 신규가 유리해지는 잔여 약정 기준까지 통신 3사 실제 비용으로 따져봅니다."
 summary: "약정이 남았다면 이전설치는 위약금 0원에 설치비만 들어 대개 유리합니다. 다만 약정 잔여가 짧으면 신규 가입 사은품이 위약금을 덮어 해지가 이득이 되는 구간이 생깁니다."
 date: 2026-12-16T01:21:16+09:00
-lastmod: 2026-07-17
+lastmod: 2026-12-16
 draft: false
 categories: ["이사 준비 체크"]
 tags: ["생활비·예산", "방구하기·이사"]
@@ -161,3 +161,14 @@ disclaimer_type: "none"
 - [통신서비스 분야별 맞춤형 피해구제 기준연구](https://www.kmcc.go.kr/download.do?fileSeq=48425) — 방송통신위원회·통신분쟁조정위원회
 - [이사할 때 인터넷 이전 설치 가이드](https://skbcable.com/blog/moving-internet-transfer.html) — SK브로드밴드
 - [이사 시 TV·인터넷 해지 위약금 면제 받는 법](https://moveuniversity.kr/ko/tips/detail/move/이사-시-TV인터넷-해지-위약금-면제-받는-법-2026년-최신-가이드-eu4m7y) — 이사대학
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 이사 비용, 30만원 아끼는 절약 포인트 6가지](https://plainpedia.com/soloroom/posts/studio-moving-cost-save/)
+- [원룸 이사 준비, 한 달 전부터 순서대로 할 8가지](https://plainpedia.com/soloroom/posts/studio-move-prep-timeline/)
+- [퇴거 보증금 안 주는 집주인, 돌려받는 절차 5단계](https://plainpedia.com/soloroom/posts/deposit-return-legal-steps/)
+- [이사 관리비 정산, 2년치 장기수선충당금 돌려받는 법](https://plainpedia.com/soloroom/posts/moving-out-management-fee-refund/)
+- **무료 도구**: [월세 세액공제 환급액 계산기 — 2026년 기준 예상 환급금 계산하기](https://plainpedia.com/soloroom/tools/rent-tax-credit-calculator/)
+- **연관 섹션**: [홈센스 노트 — 자취방 셀프 수리·결로·누수·하자 대응 가이드](https://plainpedia.com/homesense/)
+<!-- AUTO_INTERNAL_LINKS_END -->

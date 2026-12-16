@@ -150,6 +150,17 @@ disclaimer_type: "none"
 **Q. 무엇부터 정리하는 것이 좋은가요?**
 판단이 쉬운 범주부터 시작하는 것이 좋습니다. 사용 여부가 명확한 옷과 생활용품을 앞쪽에 두고, 감정이 얽힌 사진과 편지는 가장 뒤쪽에 두면 중간에 멈출 확률이 줄어듭니다. 새로운 습관이 자리 잡는 데 평균 두 달가량 걸린다는 연구도 있으니, 한 번에 끝내려 하기보다 공간을 나눠 꾸준히 이어가는 편이 지속됩니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [정리 처음이라면, 시작부터 유지까지 7단계 로드맵](https://plainpedia.com/tidylab/posts/organizing-start-order-roadmap/)
+- [집 정리 어디부터? 초보는 이 3곳부터 시작한다](https://plainpedia.com/tidylab/posts/where-to-start-organizing-3-spots/)
+- [좁은 집이 더 잘 어질러지는 이유와 해결 순서](https://plainpedia.com/tidylab/posts/small-home-organizing-order/)
+- [정리했는데 좁아 보이는 집, 시선 정리 실수 3가지](https://plainpedia.com/tidylab/posts/make-home-look-spacious/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 최종 확인일
 
 - [No Place Like Home: Home Tours Correlate With Daily Patterns of Mood and Cortisol](https://journals.sagepub.com/doi/10.1177/0146167209352864) — UCLA CELF, Saxbe & Repetti (2010)

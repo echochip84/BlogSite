@@ -4,7 +4,7 @@ slug: "interior-contract-cancellation-refund"
 description: "인테리어 계약 해지 시 계약금을 무조건 날린다는 건 오해입니다. 착공 전후 시점·귀책 사유·계약서 위약금 문구, 이 3가지 축으로 환불 범위를 직접 판정하는 프레임과 3,000만 원 기준 계산을 정리했습니다."
 summary: "인테리어 계약 해지에서 계약금 전액을 날리는 경우는 정해진 조건에서만 발생합니다. 착공 전후 시점, 누구 귀책인지, 계약서 위약금 문구 세 축을 조합하면 돌려받을 금액이 달라집니다."
 date: 2026-08-12T05:38:31+09:00
-lastmod: 2026-08-08
+lastmod: 2026-08-12
 draft: false
 categories: ["입문 교실"]
 tags: ["계약·분쟁", "비용·견적"]
@@ -150,6 +150,17 @@ disclaimer_type: "legal_info"
 
 **Q. 업체가 공사를 미루거나 하자를 방치하면 제 돈은 어떻게 되나요?**
 업체 귀책 사유이므로 계약을 해제·해지하고 낸 돈의 환급과 손해배상을 청구할 수 있습니다. 다만 이미 진행된 기성 부분은 정산 대상입니다. 하자보수 미이행은 한국소비자원 피해구제 접수 사유 1위이므로 증거를 모아 두는 것이 유리합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [인테리어 예산, 예쁜 것부터 고르면 정말 모자랄까?](https://plainpedia.com/homesense/posts/interior-budget-priority-basics/)
+- [인테리어 A/S 기간, 계약 전 확인할 보증 범위 3가지](https://plainpedia.com/homesense/posts/interior-as-warranty-basics/)
+- [인테리어 조명 계획, 밝기보다 먼저 볼 기준 3가지](https://plainpedia.com/homesense/posts/lighting-plan-key-criteria/)
+- [인테리어 감리, 소규모 공사엔 낭비일까? 필요 기준 3가지](https://plainpedia.com/homesense/posts/interior-supervision-worth-it/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

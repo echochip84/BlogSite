@@ -139,6 +139,17 @@ disclaimer_type: "none"
 
 여기까지 읽으셨다면, 이제 옷장이든 주방이든 물건을 집었을 때 **"어느 줄이지?"라는 질문 하나로 판단을 시작하실 수 있습니다.** 기준이 흔들려 늘 되돌리던 습관은, 물건마다 맞는 자를 갈아 끼우는 이 한 단계로 대부분 정리됩니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [안 쓰는 물건 처분 3가지 길, 기부·중고·폐기 기준](https://plainpedia.com/tidylab/posts/unused-item-disposal-routes/)
+- [버릴 물건 고르는 기준 6가지, 3초 판단법](https://plainpedia.com/tidylab/posts/declutter-what-to-toss/)
+- [물건을 자꾸 못 찾는 집, 정리 규칙 없는 탓 3가지](https://plainpedia.com/tidylab/posts/cant-find-things-at-home/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 확인일
 
 아래 근거는 본문 작성 시점(이 글 최종 확인일 2026-07-08) 기준으로 확인한 자료입니다. 수치·기준은 원문에서 직접 대조했습니다.

@@ -174,6 +174,17 @@ disclaimer_type: "none"
 
 러그 자체가 문제가 아니라 크기 선택이 문제입니다. 소파 앞다리만 살짝 걸치는 정도의 러그를 깔고, 러그 바깥으로 바닥재가 15cm 이상 보이게 남겨두면 바닥 경계선이 시선을 벽까지 유도해 오히려 넓어 보입니다.
 
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [원룸 분리형 구조, 만드는 방법 3가지](https://plainpedia.com/homesense/posts/studio-room-divider-methods/)
+- [다용도실 인테리어, 공간 활용법 3가지](https://plainpedia.com/homesense/posts/utility-room-space-ideas/)
+- [채광 부족한 방, 밝게 만드는 방법 4가지](https://plainpedia.com/homesense/posts/brighten-dark-room-lighting/)
+- [통풍 안 되는 욕실, 개선하는 방법 3가지](https://plainpedia.com/homesense/posts/bathroom-ventilation-improvement/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
+
 ## 출처 및 업데이트
 
 - [Bright paint makes interior-space surfaces appear farther away](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0201976) — PLOS One (2018)

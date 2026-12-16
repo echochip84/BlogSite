@@ -4,7 +4,7 @@ slug: "appliance-rebate-purchase-conditions"
 description: "으뜸효율 가전 환급은 에너지효율 1등급 제품을 사면 구매가의 10퍼센트, 1인당 최대 30만 원을 돌려주는 제도입니다. 대상 품목·등급·신청기간·서류까지 고효율 가전 환급을 실제로 받는 조건 네 가지를 한국에너지공단 기준으로 정리했습니다."
 summary: "고효율 가전 환급은 지정 품목의 에너지소비효율 1등급 제품을 대상 기간에 사면, 만 19세 이상 국민이면 소득과 무관하게 구매가의 10퍼센트(최대 30만 원)를 현금으로 돌려받는 제도입니다. 품목·등급·기간·서류 네 조건 중 하나라도 어긋나면 환급이 거부되므로 구매 결제 전에 확인해야 합니다."
 date: 2026-08-11T12:15:15+09:00
-lastmod: 2026-08-07
+lastmod: 2026-08-11
 draft: false
 categories: ["제품 추천"]
 tags: ["가전제품", "비용·견적", "정부지원"]
@@ -172,6 +172,17 @@ disclaimer_type: "none"
 
 **Q. 중고나 렌탈·구독 제품도 환급되나요?**
 중고 제품은 대상이 아닙니다. 렌탈·구독 제품은 계약서를 거래내역서로 인정하는 경우가 있으나 연도별 공고에 따라 조건이 다르므로, 계약 전에 해당 연도 공고에서 인정 여부를 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [바닥재 잘못 고르면 생기는 문제 4가지](https://plainpedia.com/homesense/posts/flooring-choice-mistakes/)
+- [벽지 선택, 초보자가 가장 많이 하는 실수 4가지](https://plainpedia.com/homesense/posts/wallpaper-selection-mistakes/)
+- [붙박이 가구, 맞추기 전 놓치기 쉬운 점 4가지](https://plainpedia.com/homesense/posts/built-in-furniture-order-mistakes/)
+- [가전제품 구매 전, 사이즈 실수 막는 체크 4가지](https://plainpedia.com/homesense/posts/appliance-size-check-before-buying/)
+- **무료 도구**: [평형·공정별 인테리어 견적 계산기 — 내 집 예상 시공비 바로 산출하기](https://plainpedia.com/homesense/tools/interior-cost-calculator/)
+- **연관 섹션**: [살림의 정석 — 입주·시공 후 청소·곰팡이·욕실 관리 가이드](https://plainpedia.com/homecraft/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

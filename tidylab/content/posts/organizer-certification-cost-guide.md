@@ -4,7 +4,7 @@ slug: "organizer-certification-cost-guide"
 description: "정리수납전문가 자격증은 국가공인일까요? 자격기본법상 민간자격이라는 사실부터 2급·1급·강사 등급별 교육비, 실제 활용처와 취득 총비용 회수 계산까지 신청 전 확인 기준을 정리했습니다."
 summary: "정리수납전문가는 국가공인이 아니라 한국직업능력연구원에 등록된 민간자격입니다. 등급별 교육비와 활용처를 따져 목적에 맞는지부터 판단해야 돈과 시간을 낭비하지 않습니다."
 date: 2026-07-24T08:29:27+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-24
 draft: false
 categories: ["수납용품 비교"]
 tags: ["수납용품", "정리기초"]
@@ -140,6 +140,17 @@ disclaimer_type: "none"
 
 **무료로 교육받고 자격증을 딸 수 있다는 광고는 사실인가요?**
 여성인력개발센터나 직업훈련포털(HRD-NET) 등 공공 과정에서 수강료·검정료를 지원받는 경우는 실제로 있습니다. 다만 민간 업체의 무료 광고는 교재비·검정료·연회비가 별도로 청구되거나 국가공인처럼 오인하게 만드는 경우가 있으므로, 총비용과 등록 여부를 반드시 사전에 확인해야 합니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [수납용품 고르는 기초, 실패 없는 5가지 기준](https://plainpedia.com/tidylab/posts/storage-product-selection-basics/)
+- [서랍형 vs 뚜껑형 정리함, 물건별 선택 기준](https://plainpedia.com/tidylab/posts/drawer-vs-lid-storage-box/)
+- [다이소 vs 브랜드 수납함, 가격값 하는 기준](https://plainpedia.com/tidylab/posts/daiso-vs-brand-storage-box/)
+- [대표 수납용품 8종 비교, 상황별 정답](https://plainpedia.com/tidylab/posts/storage-product-comparison-guide/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인
 

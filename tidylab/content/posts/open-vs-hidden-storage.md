@@ -4,7 +4,7 @@ slug: "open-vs-hidden-storage"
 description: "보이는 수납과 숨김 수납을 무작정 하나로 정하지 마세요. 사용빈도와 가족 구성 두 축으로 나누는 판단 기준과 청소 시간 비교로, 초보 집에 실패가 적은 조합을 찾는 실전 가이드입니다."
 summary: "매일 꺼내 쓰는 물건은 보이는 수납, 어쩌다 쓰는 물건은 숨김 수납이 초보에게 가장 안전합니다. 사용빈도와 가족 구성 두 축으로 우리 집 비율을 정하는 방법을 알려드립니다."
 date: 2026-11-24T01:06:11+09:00
-lastmod: 2026-08-13
+lastmod: 2026-11-24
 draft: false
 categories: ["정리의 첫걸음"]
 tags: ["수납용품", "정리기초"]
@@ -179,3 +179,14 @@ disclaimer_type: "none"
 - [각 공간별 효과적인 수납방법](https://www.homify.co.kr/ideabooks/178645/각-공간별-효과적인-수납방법) — 호미파이 homify
 - [공간 활용도를 극대화하는 수납 팁](https://www.lxzin.com/styling/style-guide/detail/5840) — LX Z:IN
 - [Open Shelving vs. Closed Cabinets: Pros and Cons](https://www.lilyanncabinets.com/cabinet-articles/open-shelving-vs-closed-cabinets/) — Lily Ann Cabinets
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [치워도 다시 어질러지는 집, 근본 원인 5가지](https://plainpedia.com/tidylab/posts/clutter-rebound-causes/)
+- [정리 대행 vs 셀프 정리, 어떤 집에 맞을까](https://plainpedia.com/tidylab/posts/organizing-service-vs-self/)
+- [공간별 정리 vs 품목별 정리, 초보에게 맞는 쪽은?](https://plainpedia.com/tidylab/posts/declutter-by-room-vs-category/)
+- [버리기 먼저 vs 수납 먼저, 순서 바꾸면 결과가 갈린다](https://plainpedia.com/tidylab/posts/declutter-before-storage-order/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->

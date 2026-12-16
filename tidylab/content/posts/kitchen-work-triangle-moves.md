@@ -4,7 +4,7 @@ slug: "kitchen-work-triangle-moves"
 description: "주방 삼각동선은 공사해야 바꾸는 게 아닙니다. 냉장고·싱크·화구 세 변의 합을 재고, 물건을 쓰는 지점에 귀속시키는 순서만 바꿔도 한 끼 동작이 3분의 1 줄어드는 재배열법을 수치로 풀었습니다."
 summary: "삼각동선이 줄이는 것은 거리가 아니라 지점 사이를 오가는 동작 수입니다. 배치를 뜯어고치지 않고 물건의 보관 위치만 세 지점에 맞춰 재배열해도 한 끼당 걸음을 눈에 띄게 줄일 수 있습니다."
 date: 2026-12-10T04:17:11+09:00
-lastmod: 2026-11-12
+lastmod: 2026-12-10
 draft: false
 categories: ["주방 수납법"]
 tags: ["공간활용", "주방정리"]
@@ -164,6 +164,17 @@ disclaimer_type: "none"
 **칼과 도마는 어느 지점 옆에 두는 게 좋나요?**
 
 씻고 다듬는 작업이 싱크에서 끝나므로 칼·도마·채반은 싱크 바로 옆이 기본입니다. 다만 썰어서 바로 끓이는 조리가 잦다면 싱크와 화구 사이 조리대에 두어 두 지점을 모두 가깝게 만드는 편이 왕복을 줄입니다. 물건이 두 지점에서 쓰일 때는 더 자주 쓰는 쪽으로 기울이는 것이 원칙입니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [주방 골든존 배치, 매일 쓰는 것부터 손닿는 높이로](https://plainpedia.com/tidylab/posts/kitchen-golden-zone-layout/)
+- [냉장고 칸별 배치, 문칸에 두면 안 되는 것](https://plainpedia.com/tidylab/posts/fridge-zone-food-placement/)
+- [냉장고 정리 체크리스트, 버릴 식품 7가지](https://plainpedia.com/tidylab/posts/fridge-cleanout-checklist/)
+- [주방 수납 기초, 3구역으로 나눠 자리 잡기](https://plainpedia.com/tidylab/posts/kitchen-storage-zone-basics/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 

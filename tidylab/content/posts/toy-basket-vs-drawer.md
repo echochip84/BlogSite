@@ -4,7 +4,7 @@ slug: "toy-basket-vs-drawer"
 description: "장난감 바구니와 서랍, 뭐가 맞을까요. 아이가 스스로 치우게 하려면 정리 동작 수와 발달 단계로 골라야 합니다. 연령별 선택 기준과 실제 비용 시나리오까지 정리했습니다."
 summary: "아이 자립이 목표라면 만 5세 이전에는 뚜껑 없는 오픈 바구니가 서랍보다 유리합니다. 분류가 필요한 물건과 6세 이후에는 얕은 서랍을 섞는 것이 정답에 가깝습니다."
 date: 2026-07-24T09:19:25+09:00
-lastmod: 2026-07-21
+lastmod: 2026-07-24
 draft: false
 categories: ["아이방 정리법"]
 tags: ["수납용품", "아이방정리"]
@@ -166,6 +166,17 @@ disclaimer_type: "none"
 
 **바구니 방식이 서랍보다 비용이 적게 드나요?**
 일반적으로 그렇습니다. 뚜껑 없는 수납 바구니는 개당 수천 원대부터 시작하고, 낮은 오픈 선반과 조합하면 서랍장 한 개 값으로 여러 범주를 나눌 수 있습니다. 다만 이미 있는 서랍장이나 중고 수납함을 먼저 활용하는 편이 새로 사는 것보다 낫습니다.
+
+<!-- AUTO_INTERNAL_LINKS_START -->
+## 함께 보면 좋은 가이드 · 계산기
+
+- [오픈 수납 원리, 뚜껑 없애야 아이가 치운다](https://plainpedia.com/tidylab/posts/kids-open-storage-no-lid/)
+- [5분 만에 다시 어질러지는 아이방, 원인 5가지](https://plainpedia.com/tidylab/posts/kids-room-clutter-rebound-causes/)
+- [장난감 사기 vs 빌리기, 총량 관리엔 뭐가 나을까](https://plainpedia.com/tidylab/posts/toy-buy-vs-rent/)
+- [아이 책장, 전면 책장 vs 일반 책장 비교](https://plainpedia.com/tidylab/posts/kids-bookshelf-front-vs-standard/)
+- **무료 도구**: [살림 가전 전기료·회수기간(TCO) 계산기 — 공간·비용 손익분기 확인하기](https://plainpedia.com/homecraft/tools/appliance-tco-calculator/)
+- **연관 섹션**: [자취 생활 백서 — 원룸 공간 활용·생활비·계약 체크리스트](https://plainpedia.com/soloroom/)
+<!-- AUTO_INTERNAL_LINKS_END -->
 
 ## 출처 및 최종 확인일
 
